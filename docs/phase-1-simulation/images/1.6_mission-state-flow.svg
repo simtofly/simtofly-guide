@@ -117,7 +117,7 @@
   
   <!-- Arrow RTL to Descending -->
   <path d="M 460 377 L 380 377" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow3)"/>
-  <text x="420" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#4a5568" text-anchor="middle">Climbs to 15m</text>
+  <text x="420" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#4a5568" text-anchor="middle">Returns at 20m</text>
   
   <!-- State 7: Descending -->
   <rect x="240" y="350" width="130" height="55" rx="8" fill="#e2e8f0" stroke="#a0aec0" stroke-width="2" filter="url(#shadow3)"/>

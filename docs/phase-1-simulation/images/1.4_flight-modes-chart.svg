@@ -99,7 +99,7 @@
   <text x="260" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#718096" text-anchor="middle">Fly home + land</text>
   <text x="440" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#38a169" text-anchor="middle">Yes (GPS)</text>
   <text x="580" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#e53e3e" text-anchor="middle">Automatic</text>
-  <text x="580" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#718096" text-anchor="middle">(climbs to 15m first)</text>
+  <text x="580" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#718096" text-anchor="middle">(climbs to 15m if lower)</text>
   <text x="760" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#4a5568" text-anchor="middle">Emergency return</text>
   <text x="760" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#e53e3e" text-anchor="middle">★ End of mission</text>
   

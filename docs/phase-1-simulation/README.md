@@ -78,7 +78,7 @@ Follow these in order:
 ---
 
 ### [1.5 Gazebo Simulation](1.5-gazebo-simulation.md)
-- Install Gazebo Garden
+- Install Gazebo Harmonic
 - Integrate with ArduPilot
 - Visualize your drone in 3D
 

@@ -2,8 +2,8 @@ site_name: SimToFly
 site_url: https://simtofly.github.io/simtofly-guide/
 site_author: Sidharth Mohan Nair
 site_description: >-
-  Complete beginner-friendly guide from ArduPilot SITL simulation to real 
-  drone flight with ROS2, MAVROS, and Gazebo
+  Step-by-step ArduPilot and ROS2 drone tutorial: SITL, Gazebo Harmonic,
+  MAVROS, Python flight control and RViz on Ubuntu 22.04
 
 repo_name: simtofly/simtofly-guide
 repo_url: https://github.com/simtofly/simtofly-guide
@@ -11,6 +11,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   
   logo: images/simtofly_logo_w.png
   favicon: images/simtofly_logo_w.png

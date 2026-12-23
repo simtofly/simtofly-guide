@@ -1,8 +1,11 @@
-# SimToFly - Drone Autonomy Guide
+---
+title: "SimToFly: ArduPilot and ROS2 Drone Tutorial"
+description: "SimToFly is an open-source, step-by-step ArduPilot and ROS2 tutorial: SITL, MAVProxy, Gazebo Harmonic, MAVROS, Python flight control, missions and RViz on Ubuntu 22.04."
+---
 
-**From Simulation to Flight**
+# SimToFly: ArduPilot and ROS2 Drone Tutorial
 
-Complete tutorials for autonomous drones with ROS2 and ArduPilot.
+Fly a drone with your own Python code. Start in simulation with **ArduPilot SITL** and **Gazebo Harmonic**, then control it from **ROS2 Humble** through **MAVROS**. Open source, step by step, and no drone needed for Phases 1 and 2.
 
 [Start Phase 1 →](phase-1-simulation/README.md){ .md-button .md-button--primary }
 [View on GitHub](https://github.com/simtofly/simtofly-guide){ .md-button }
@@ -10,8 +13,6 @@ Complete tutorials for autonomous drones with ROS2 and ArduPilot.
 ---
 
 ## Overview
-
-Learn autonomous drone development from simulation to real hardware using modern robotics tools.
 
 **What you'll learn:**
 
@@ -31,9 +32,9 @@ Learn autonomous drone development from simulation to real hardware using modern
 
 ## Tutorial Phases
 
-### Phase 1: Simulation Mastery
+### Phase 1: ArduPilot SITL and Gazebo
 
-Master drone fundamentals in safe virtual environment.
+Install the simulator and fly your first mission.
 
 **Content:**
 
@@ -49,9 +50,9 @@ Master drone fundamentals in safe virtual environment.
 
 ---
 
-### Phase 2: ROS2 Integration
+### Phase 2: ROS2 and MAVROS
 
-Connect ArduPilot to Robot Operating System.
+Control the same drone from your own ROS2 code.
 
 **Content:**
 
@@ -157,31 +158,6 @@ Phases 1 and 2 are tested in simulation on:
 
 ---
 
-## Features
-
-**Beginner-Friendly:**
-
-- Assumes zero prior knowledge
-- Step-by-step instructions with verification
-- Comprehensive troubleshooting sections
-- Video demonstrations for complex procedures
-
-**Complete Workflow:**
-
-- Starts in simulation, with real hardware planned
-- Modern stack (ROS2, not ROS1)
-- Every flight tested in ArduPilot SITL
-- Safety-first approach
-
-**Actively Maintained:**
-
-- Regular updates and improvements
-- Community-driven development
-- Responsive issue tracking
-- New content added regularly
-
----
-
 ## Community & Support
 
 ### Get Help
@@ -212,16 +188,6 @@ We welcome contributions:
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
-**Mission:** Make drone autonomy accessible to everyone, from complete beginners to experienced developers.
-
-**Project Goals:**
-
-- Provide complete learning path from simulation to hardware
-- Use modern, industry-standard tools
-- Test every tutorial before publishing it
-- Maintain beginner-friendly approach
-- Build active learning community
-
 **License:** MIT — Free to use for personal and commercial projects
 
 ---
@@ -236,10 +202,3 @@ Built with knowledge from:
 - Open-source robotics community
 
 Special thanks to everyone who contributes to open-source drone software.
-
----
-
-<p align="center">
-  <b>Ready to begin?</b><br>
-  <a href="phase-1-simulation/">Start Your Drone Autonomy Journey →</a>
-</p>

@@ -1,4 +1,9 @@
-# Phase 2: ROS2 Integration
+---
+title: "ArduPilot ROS2 Tutorial with MAVROS (Humble)"
+description: "Control an ArduPilot drone from ROS2 Humble with MAVROS: telemetry, takeoff, waypoint missions, RViz and rosbag, all with tested Python code."
+---
+
+# Phase 2: ArduPilot with ROS2 and MAVROS
 
 Connect ArduPilot to the ROS2 robotics ecosystem for programmable drone control.
 

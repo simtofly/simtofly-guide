@@ -1,3 +1,8 @@
+---
+title: "Real Drone Hardware (Planned)"
+description: "Planned SimToFly section: moving from ArduPilot simulation to a real drone."
+---
+
 # Phase 4: Real Hardware
 
 Coming Soon!

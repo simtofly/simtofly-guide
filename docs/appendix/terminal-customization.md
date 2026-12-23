@@ -1,3 +1,8 @@
+---
+title: "Terminal Customization on Ubuntu (Optional)"
+description: "Optional terminal setup used in the SimToFly drone tutorial screenshots."
+---
+
 # Appendix: Terminal Customization (Optional)
 
 Optional terminal enhancements for advanced users.

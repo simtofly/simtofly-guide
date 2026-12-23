@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{# Title, text and picture shown when a page is shared on LinkedIn, WhatsApp or a forum #}
+{% block htmltitle %}
+  {% if page and page.is_homepage %}<title>{{ page.meta.title }}</title>{% else %}{{ super() }}{% endif %}
+{% endblock %}
+
+{% block extrahead %}
+  {% set title = page.meta.title if page and page.meta and page.meta.title else config.site_name %}
+  {% set text = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  {% set image = config.site_url ~ "phase-2-ros2/images/2.6_rviz_live.png" %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ title | e }}">
+  <meta property="og:description" content="{{ text | e }}">
+  {% if page %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta property="og:image" content="{{ image }}">
+  <meta name="twitter:card" content="summary_large_image">
+{% endblock %}

@@ -1,3 +1,8 @@
+---
+title: "Install Ubuntu 22.04 for Drone Simulation"
+description: "Install Ubuntu 22.04 in a virtual machine, as dual-boot or natively, for ArduPilot, Gazebo and ROS2."
+---
+
 # Appendix: Ubuntu 22.04 Installation Guide
 
 Complete guide for installing Ubuntu 22.04 LTS for SimToFly tutorials.

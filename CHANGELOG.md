@@ -2,6 +2,18 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-24 – Phase 1 shortened, search titles added
+
+- 1.1 to 1.6: repeated and filler sections removed; all screenshots and working commands kept
+- 1.1: Phase 1 time is 4-6 hours, as on the other pages; WSL2 and Ubuntu 24.04 marked as not tested
+- 1.3: wrong folder in the compiler error fix corrected
+- 1.4: wait for the GPS after launch (about 40 seconds in our test)
+- 1.5: Gazebo Harmonic and Garden support status corrected
+- 1.6: distance per degree of longitude corrected for the SITL start point; mission items in the log are `CMD`, not `MISSION`
+- Every page has its own search title and description; page addresses are unchanged
+- Link previews with title and picture added for shared pages
+- README and home page shortened
+
 ## 2026-12-23 – Phase 2: 2.1 updated; 2.2 to 2.7 added
 
 MAVROS steps tested in SITL with ArduCopter 4.5.7 and MAVROS 2.14.0.

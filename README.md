@@ -1,10 +1,10 @@
-# SimToFly — Drone Autonomy Guide
+# SimToFly: ArduPilot and ROS2 Drone Tutorial
 
 ![SimToFly Cover](assets/images/cover_image.png)
 
 <p align="center">
   <b>From Simulation to Flight</b><br>
- Complete beginner-friendly tutorials for autonomous drones using ROS2 Humble, ArduPilot, and Gazebo Harmonic
+  Step-by-step beginner tutorial: ArduPilot SITL, MAVProxy, Gazebo Harmonic, ROS2 Humble, MAVROS and RViz on Ubuntu 22.04
 </p>
 
 <p align="center">
@@ -27,7 +27,9 @@
 
 ## Overview
 
-Learn autonomous drone development from simulation to real hardware deployment using modern tools: ROS2, ArduPilot SITL, and Gazebo Harmonic.
+Fly a drone with your own Python code. Start in simulation with ArduPilot SITL and Gazebo Harmonic, then control it from ROS2 Humble through MAVROS. No drone needed for Phases 1 and 2.
+
+**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/)
 
 **Who this is for:**
 - Beginners with no prior ROS or ArduPilot experience
@@ -48,15 +50,15 @@ Learn autonomous drone development from simulation to real hardware deployment u
 
 **[Visit Documentation Website](https://simtofly.github.io/simtofly-guide/)**
 
-Professional documentation with search, dark mode, mobile support, and video tutorials.
+The same tutorials with search, a menu and dark mode.
 
 ---
 
 ## Tutorial Phases
 
-### Phase 1: Simulation Mastery
+### Phase 1: ArduPilot SITL and Gazebo
 
-Master drone fundamentals in safe virtual environment.
+Install the simulator and fly your first mission.
 
 **Topics:**
 - Prerequisites and environment setup
@@ -71,9 +73,9 @@ Master drone fundamentals in safe virtual environment.
 
 ---
 
-### Phase 2: ROS2 Integration
+### Phase 2: ROS2 and MAVROS
 
-Connect ArduPilot to Robot Operating System.
+Control the same drone from your own ROS2 code.
 
 **Topics:**
 - ROS2 Humble installation and core concepts
@@ -142,9 +144,9 @@ Deploy complete system on actual drone.
 2. **Set up environment:** [Environment Setup](docs/phase-1-simulation/1.2-environment-setup.md)
 3. **Start learning:** [Phase 1 Overview](docs/phase-1-simulation/README.md)
 
-**[Begin Phase 1: Simulation Mastery](docs/phase-1-simulation/README.md)**
+**[Begin Phase 1](docs/phase-1-simulation/README.md)**
 
-Already have SITL running? Start with **[Phase 2: ROS2 Integration](docs/phase-2-ros2/README.md)**.
+Already have SITL running? Start with **[Phase 2: ROS2 and MAVROS](docs/phase-2-ros2/README.md)**.
 
 ---
 
@@ -223,24 +225,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-### Permissions
-
-- Commercial use
-- Modification
-- Distribution
-- Private use
-
-### Conditions
-
-- License and copyright notice must be included
-
-### Limitations
-
-- No Liability
-- No Warranty
-
-**Note:** While attribution is not legally required, it is appreciated and helps the project grow.
-
 ---
 
 ## Acknowledgments
@@ -258,27 +242,3 @@ Special thanks to everyone who contributes to open-source robotics and drone sof
 ## About
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
-
-**Project Goals:**
-- Make drone autonomy accessible to beginners
-- Provide complete workflow from simulation to hardware
-- Use modern tools (ROS2, latest ArduPilot)
-- Test every tutorial before publishing it
-- Maintain active documentation
-
-
-
----
-
-<p align="center">
-  <b>Ready to start your journey?</b><br>
-  <a href="docs/phase-1-simulation/README.md"> Begin Phase 1: Simulation Mastery</a>
-</p>
-
-<p align="center">
-  Made for the drone community<br>
-  <a href="https://github.com/simtofly">SimToFly</a> • 
-  <a href="https://github.com/sidharthmohannair">@sidharthmohannair</a>
-</p>
-
----

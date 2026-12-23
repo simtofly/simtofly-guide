@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Check the Ubuntu version, RAM, CPU and disk space you need to run ArduPilot SITL, Gazebo Harmonic and ROS2 Humble.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>1.1 Prerequisites - SimToFly</title>
+        <title>Requirements for ArduPilot SITL, Gazebo and ROS2 - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="Requirements for ArduPilot SITL, Gazebo and ROS2">
+  <meta property="og:description" content="Check the Ubuntu version, RAM, CPU and disk space you need to run ArduPilot SITL, Gazebo Harmonic and ROS2 Humble.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.1-prerequisites/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1.1 Prerequisites
+              Requirements for ArduPilot SITL, Gazebo and ROS2
             
           </span>
         </div>
@@ -573,17 +586,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#hardware-requirements" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -595,10 +597,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#software-requirements" class="md-nav__link">
+  <a href="#ubuntu-2204" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Software Requirements
+        Ubuntu 22.04
       
     </span>
   </a>
@@ -606,10 +608,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#time-commitment" class="md-nav__link">
+  <a href="#what-you-need-to-know" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Time Commitment
+        What You Need to Know
       
     </span>
   </a>
@@ -617,76 +619,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#knowledge-prerequisites" class="md-nav__link">
+  <a href="#check-your-computer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Knowledge Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tools-youll-need" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Tools You'll Need
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#verification-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#pre-flight-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Pre-Flight Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
+        Check Your Computer
       
     </span>
   </a>
@@ -1430,17 +1366,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#hardware-requirements" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1452,10 +1377,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#software-requirements" class="md-nav__link">
+  <a href="#ubuntu-2204" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Software Requirements
+        Ubuntu 22.04
       
     </span>
   </a>
@@ -1463,10 +1388,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#time-commitment" class="md-nav__link">
+  <a href="#what-you-need-to-know" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Time Commitment
+        What You Need to Know
       
     </span>
   </a>
@@ -1474,76 +1399,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#knowledge-prerequisites" class="md-nav__link">
+  <a href="#check-your-computer" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Knowledge Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tools-youll-need" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Tools You'll Need
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#verification-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#pre-flight-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Pre-Flight Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
+        Check Your Computer
       
     </span>
   </a>
@@ -1587,47 +1446,37 @@
 
 
 <h1 id="11-prerequisites-and-setup">1.1 Prerequisites and Setup<a class="headerlink" href="#11-prerequisites-and-setup" title="Permanent link">&para;</a></h1>
-<h2 id="what-youll-learn">What You'll Learn<a class="headerlink" href="#what-youll-learn" title="Permanent link">&para;</a></h2>
-<p>Before diving into drone simulation, we'll make sure you have:</p>
-<ul>
-<li>The right computer (hardware specifications)</li>
-<li>The right software (Ubuntu 22.04)</li>
-<li>Understanding of time commitment</li>
-<li>Proper expectations for the journey ahead</li>
-</ul>
-<p>This ensures a smooth learning experience without technical roadblocks.</p>
-<p><strong>Time:</strong> 15-20 minutes reading + setup time (if needed)</p>
+<p>Check that your computer can run ArduPilot SITL, Gazebo Harmonic and ROS2 Humble before you install anything.</p>
+<p><strong>Time:</strong> 15-20 minutes</p>
 <hr />
 <h2 id="hardware-requirements">Hardware Requirements<a class="headerlink" href="#hardware-requirements" title="Permanent link">&para;</a></h2>
-<h3 id="minimum-requirements">Minimum Requirements<a class="headerlink" href="#minimum-requirements" title="Permanent link">&para;</a></h3>
-<p>Your computer needs <strong>at least:</strong></p>
 <table>
 <thead>
 <tr>
 <th>Component</th>
 <th>Minimum</th>
 <th>Recommended</th>
-<th>Why?</th>
+<th>Why</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>OS</strong></td>
-<td>Ubuntu 22.04</td>
+<td>Ubuntu 22.04 (VM or native)</td>
 <td>Ubuntu 22.04 native</td>
-<td>ArduPilot SITL runs on Linux</td>
+<td>ROS2 Humble is made for it</td>
 </tr>
 <tr>
 <td><strong>CPU</strong></td>
 <td>4 cores, 2.0 GHz</td>
 <td>8 cores, 3.0 GHz+</td>
-<td>Gazebo simulation is CPU-intensive</td>
+<td>Gazebo uses a lot of CPU</td>
 </tr>
 <tr>
 <td><strong>RAM</strong></td>
 <td>8 GB</td>
 <td>16 GB+</td>
-<td>Gazebo + ROS2 + SITL use memory</td>
+<td>Gazebo, ROS2 and SITL run together</td>
 </tr>
 <tr>
 <td><strong>Storage</strong></td>
@@ -1639,282 +1488,101 @@
 <td><strong>GPU</strong></td>
 <td>Integrated graphics</td>
 <td>Dedicated GPU</td>
-<td>Better Gazebo visualization</td>
+<td>Smoother Gazebo</td>
 </tr>
 <tr>
 <td><strong>Internet</strong></td>
 <td>Stable connection</td>
 <td>High-speed</td>
-<td>Downloading packages</td>
+<td>About 10-15 GB of downloads</td>
 </tr>
 </tbody>
 </table>
-<h3 id="can-i-use-windows-or-macos">Can I Use Windows or macOS?<a class="headerlink" href="#can-i-use-windows-or-macos" title="Permanent link">&para;</a></h3>
-<p><strong>Short answer:</strong> Use Ubuntu 22.04 (VM, dual-boot, or native).</p>
-<p><strong>Why Ubuntu 22.04 specifically?</strong></p>
-<ul>
-<li>ArduPilot officially supports Ubuntu</li>
-<li>ROS2 Humble targets Ubuntu 22.04 LTS</li>
-<li>All our instructions tested on this version</li>
-<li>Strongest community support</li>
-</ul>
-<p><strong>Don't have Ubuntu 22.04?</strong> See <strong><a href="../../appendix/ubuntu-install/">Appendix: Ubuntu Installation</a></strong> for detailed setup guides (VM, dual-boot, or native).</p>
+<p>You don't need any drone hardware for Phases 1 and 2.</p>
 <hr />
-<h2 id="software-requirements">Software Requirements<a class="headerlink" href="#software-requirements" title="Permanent link">&para;</a></h2>
-<h3 id="operating-system">Operating System<a class="headerlink" href="#operating-system" title="Permanent link">&para;</a></h3>
-<p><strong>Required:</strong> Ubuntu 22.04 LTS (Jammy Jellyfish)</p>
+<h2 id="ubuntu-2204">Ubuntu 22.04<a class="headerlink" href="#ubuntu-2204" title="Permanent link">&para;</a></h2>
+<p>Every command in this guide was run on <strong>Ubuntu 22.04 LTS (Jammy Jellyfish)</strong>. Use the same version, because ROS2 Humble is built for it.</p>
+<table>
+<thead>
+<tr>
+<th>Your system</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ubuntu 22.04</td>
+<td>Continue</td>
+</tr>
+<tr>
+<td>Ubuntu 20.04</td>
+<td>Install 22.04. ROS2 Foxy, made for 20.04, has reached end of life</td>
+</tr>
+<tr>
+<td>Ubuntu 24.04</td>
+<td>Not tested here. It uses ROS2 Jazzy instead of Humble</td>
+</tr>
+<tr>
+<td>Windows or macOS</td>
+<td>Use a virtual machine or dual-boot</td>
+</tr>
+<tr>
+<td>WSL2</td>
+<td>Not tested here. USB and 3D graphics need extra setup</td>
+</tr>
+</tbody>
+</table>
 <p><strong>Download:</strong> https://ubuntu.com/download/desktop</p>
-<p><strong>Why this specific version?</strong></p>
-<ul>
-<li><strong>LTS (Long Term Support)</strong> — Stable, supported until 2027</li>
-<li><strong>ROS2 Humble</strong> officially supports it</li>
-<li><strong>ArduPilot SITL</strong> tested and documented for it</li>
-<li><strong>This tutorial</strong> verified on this version</li>
-</ul>
-<p><strong>Important:</strong> </p>
-<ul>
-<li>Don't use Ubuntu 20.04 (ROS2 Foxy is end-of-life)</li>
-<li>Don't use Ubuntu 24.04 (too new, compatibility issues)</li>
-<li>Other Linux distros (different package managers, untested)</li>
-</ul>
-<p><strong>Need help installing Ubuntu?</strong> See <strong><a href="../../appendix/ubuntu-install/">Appendix: Ubuntu Installation</a></strong> for step-by-step guides.</p>
+<p><strong>Installation steps:</strong> <a href="../../appendix/ubuntu-install/">Appendix: Ubuntu Installation</a></p>
 <hr />
-<h3 id="software-well-install-later-sections">Software We'll Install (Later Sections)<a class="headerlink" href="#software-well-install-later-sections" title="Permanent link">&para;</a></h3>
-<p>Don't install these now — we'll do it step-by-step together:</p>
-<p><strong>Phase 1 (Simulation):</strong></p>
-<ul>
-<li>ArduPilot SITL (Software In The Loop simulator)</li>
-<li>MAVProxy (Command-line ground control)</li>
-<li>Gazebo Harmonic (3D physics simulator)</li>
-</ul>
-<p><strong>Phase 2 (ROS2 Integration):</strong></p>
-<ul>
-<li>ROS2 Humble (Robot Operating System)</li>
-<li>MAVROS (MAVLink ↔ ROS2 bridge)</li>
-<li>RViz (ROS visualization tool)</li>
-</ul>
-<p><strong>Total download size:</strong> ~10-15 GB<br />
-<strong>Total disk space after install:</strong> ~25-30 GB</p>
+<h2 id="what-you-need-to-know">What You Need to Know<a class="headerlink" href="#what-you-need-to-know" title="Permanent link">&para;</a></h2>
+<p>You don't need any experience with ROS, ArduPilot or drones. Basic terminal commands (<code>cd</code>, <code>ls</code>, <code>mkdir</code>) and being able to read simple Python will help.</p>
+<p>Phase 1 takes 4-6 hours and Phase 2 takes 7-8 hours.</p>
+<p><strong>Don't buy hardware yet.</strong> Finish Phases 1 and 2 in simulation first.</p>
 <hr />
-<h2 id="time-commitment">Time Commitment<a class="headerlink" href="#time-commitment" title="Permanent link">&para;</a></h2>
-<p>Be realistic about time investment to avoid frustration:</p>
-<h3 id="phase-1-simulation-this-phase">Phase 1: Simulation (This Phase)<a class="headerlink" href="#phase-1-simulation-this-phase" title="Permanent link">&para;</a></h3>
-<p><strong>Estimated:</strong> 6-8 hours total</p>
-<p>Spread over multiple sessions — don't rush! Understanding matters more than speed. Each section builds on previous ones.</p>
-<p><strong>Suggested pace:</strong></p>
-<ul>
-<li><strong>Week 1:</strong> Sections 1.1-1.3 (environment + SITL)</li>
-<li><strong>Week 2:</strong> Sections 1.4-1.6 (control + Gazebo + missions)</li>
-</ul>
-<h3 id="full-tutorial-all-4-phases">Full Tutorial (All 4 Phases)<a class="headerlink" href="#full-tutorial-all-4-phases" title="Permanent link">&para;</a></h3>
-<p><strong>Estimated:</strong> 40-60 hours total</p>
-<ul>
-<li><strong>Phase 1:</strong> 6-8 hours (simulation)</li>
-<li><strong>Phase 2:</strong> 12-16 hours (ROS2 integration)</li>
-<li><strong>Phase 3:</strong> 8-12 hours (companion computer)</li>
-<li><strong>Phase 4:</strong> 12-16 hours (real hardware)</li>
-</ul>
-<p><strong>This assumes:</strong></p>
-<ul>
-<li>Following tutorials carefully</li>
-<li>Doing all verification steps</li>
-<li>Some troubleshooting time</li>
-<li>Not including hardware assembly</li>
-</ul>
-<p><strong>Take your time.</strong> Quality learning beats speed.</p>
-<hr />
-<h2 id="knowledge-prerequisites">Knowledge Prerequisites<a class="headerlink" href="#knowledge-prerequisites" title="Permanent link">&para;</a></h2>
-<h3 id="what-you-dont-need-to-know">What You DON'T Need to Know<a class="headerlink" href="#what-you-dont-need-to-know" title="Permanent link">&para;</a></h3>
-<p>You don't need prior experience with:</p>
-<ul>
-<li>ROS or ROS2</li>
-<li>ArduPilot or flight controllers</li>
-<li>Drone building or flying</li>
-<li>Advanced programming</li>
-</ul>
-<p><strong>We teach all of this from scratch.</strong></p>
-<hr />
-<h3 id="what-helps-but-not-required">What Helps (But Not Required)<a class="headerlink" href="#what-helps-but-not-required" title="Permanent link">&para;</a></h3>
-<p>Nice to have, but we'll teach as we go:</p>
-<ul>
-<li>Basic Linux terminal commands (<code>cd</code>, <code>ls</code>, <code>mkdir</code>)</li>
-<li>Basic Python reading (not writing complex code)</li>
-<li>Understanding of 3D coordinates (x, y, z)</li>
-<li>Patience and willingness to troubleshoot</li>
-</ul>
-<p><strong>Never used Linux terminal?</strong> That's okay! We explain every command.</p>
-<hr />
-<h3 id="essential-mindset">Essential Mindset<a class="headerlink" href="#essential-mindset" title="Permanent link">&para;</a></h3>
-<p>What you <strong>DO</strong> need:</p>
-<ul>
-<li><strong>Patience</strong> to follow step-by-step instructions</li>
-<li><strong>Attention to detail</strong> (typos break things)</li>
-<li><strong>Willingness to read error messages</strong> (they tell you what's wrong)</li>
-<li><strong>Comfort with trial and error</strong> (part of learning)</li>
-<li><strong>Safety-first attitude</strong> (especially for Phase 4 with real hardware)</li>
-</ul>
-<p><strong>Approach:</strong> Treat this as a journey, not a race. Every expert was once a beginner.</p>
-<hr />
-<h2 id="tools-youll-need">Tools You'll Need<a class="headerlink" href="#tools-youll-need" title="Permanent link">&para;</a></h2>
-<h3 id="for-phase-1-now">For Phase 1 (Now)<a class="headerlink" href="#for-phase-1-now" title="Permanent link">&para;</a></h3>
-<p>You need right now:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Computer meeting hardware requirements</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Ubuntu 22.04 installed</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Text editor (gedit, nano, or VS Code)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Terminal application (built into Ubuntu)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Stable internet connection</li>
-</ul>
-<p><strong>That's it for now!</strong> Everything else we'll install together in upcoming sections.</p>
-<hr />
-<h3 id="for-later-phases">For Later Phases<a class="headerlink" href="#for-later-phases" title="Permanent link">&para;</a></h3>
-<p><strong>Don't buy hardware yet!</strong> Complete Phases 1-2 in simulation first.</p>
-<p><strong>Phase 3 (Companion Computer):</strong></p>
-<ul>
-<li>Raspberry Pi 4 (4GB+ RAM recommended)</li>
-<li>MicroSD card (32GB+)</li>
-<li>USB cable or network connection</li>
-</ul>
-<p><strong>Phase 4 (Real Hardware):</strong></p>
-<ul>
-<li>Flight controller (Pixhawk/Cube Orange)</li>
-<li>Drone frame and components</li>
-<li>RC transmitter and receiver</li>
-<li>Battery and charger</li>
-<li>Safety equipment</li>
-<li>Open outdoor space for testing</li>
-</ul>
-<p>We'll provide detailed lists when you reach those phases.</p>
-<hr />
-<h2 id="verification-steps">Verification Steps<a class="headerlink" href="#verification-steps" title="Permanent link">&para;</a></h2>
-<p><img alt="Ubuntu Varification Output" src="../images/1.1_ubuntu_verification.png" /></p>
-<h3 id="check-your-ubuntu-version">Check Your Ubuntu Version<a class="headerlink" href="#check-your-ubuntu-version" title="Permanent link">&para;</a></h3>
-<p>Open terminal (Ctrl+Alt+T) and run:
+<h2 id="check-your-computer">Check Your Computer<a class="headerlink" href="#check-your-computer" title="Permanent link">&para;</a></h2>
+<p><img alt="Ubuntu version, RAM, CPU and disk check in the terminal" src="../images/1.1_ubuntu_verification.png" /></p>
+<h3 id="ubuntu-version">Ubuntu Version<a class="headerlink" href="#ubuntu-version" title="Permanent link">&para;</a></h3>
+<p>Open a terminal (Ctrl+Alt+T) and run:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>lsb_release<span class="w"> </span>-a
-</span></code></pre></div></p>
-<p><strong>Expected output:</strong>
+</span></code></pre></div>
+<p><strong>Expected output:</strong></p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Distributor ID: Ubuntu
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Description:    Ubuntu 22.04.x LTS
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>Release:        22.04
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Codename:       jammy
-</span></code></pre></div></p>
-<p><strong>Success:</strong> Shows Ubuntu 22.04<br />
-<strong>Wrong version:</strong> Install Ubuntu 22.04 before continuing</p>
-<hr />
-<h3 id="check-system-resources">Check System Resources<a class="headerlink" href="#check-system-resources" title="Permanent link">&para;</a></h3>
-<p><strong>Check RAM:</strong>
+</span></code></pre></div>
+<h3 id="ram">RAM<a class="headerlink" href="#ram" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>free<span class="w"> </span>-h
-</span></code></pre></div></p>
-<p><strong>Look for:</strong> <code>Mem:</code> line shows total RAM<br />
-<strong>Success:</strong> Shows 8GB or more<br />
-<strong>Warning:</strong> Less than 8GB will be slow</p>
-<hr />
-<p><strong>Check CPU:</strong>
+</span></code></pre></div>
+<p>The <code>Mem:</code> line should show about 8 GB or more.</p>
+<h3 id="cpu">CPU<a class="headerlink" href="#cpu" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>lscpu<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s2">&quot;^CPU\(s\)|Model name&quot;</span>
-</span></code></pre></div></p>
-<p><strong>Success:</strong> Shows 4+ CPUs<br />
-<strong>Warning:</strong> Fewer cores will be slower</p>
-<hr />
-<p><strong>Check Disk Space:</strong>
+</span></code></pre></div>
+<p>You need 4 CPUs or more.</p>
+<h3 id="disk-space">Disk Space<a class="headerlink" href="#disk-space" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>df<span class="w"> </span>-h<span class="w"> </span>/
-</span></code></pre></div></p>
-<p><strong>Look for:</strong> <code>/</code> filesystem available space<br />
-<strong>Success:</strong> 30GB+ available<br />
-<strong>Insufficient:</strong> Free up space before continuing</p>
-<hr />
-<h3 id="test-internet-connection">Test Internet Connection<a class="headerlink" href="#test-internet-connection" title="Permanent link">&para;</a></h3>
+</span></code></pre></div>
+<p>You need 30 GB or more in the <code>Avail</code> column.</p>
+<h3 id="internet">Internet<a class="headerlink" href="#internet" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>ping<span class="w"> </span>-c<span class="w"> </span><span class="m">4</span><span class="w"> </span>google.com
 </span></code></pre></div>
-<p><strong>Expected output:</strong> Shows response times (e.g., "time=15.2 ms")<br />
-<strong>Success:</strong> Receives 4 packets<br />
-<strong>Fail:</strong> Check your network connection</p>
-<hr />
-<h2 id="pre-flight-checklist">Pre-Flight Checklist<a class="headerlink" href="#pre-flight-checklist" title="Permanent link">&para;</a></h2>
-<p>Before moving to next section, verify:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Ubuntu 22.04 LTS installed and running</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> System meets minimum requirements (8GB RAM, 4 cores, 30GB space)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Internet connection working</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comfortable opening terminal (Ctrl+Alt+T)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Realistic time expectations set</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Ready to learn patiently</li>
-</ul>
-<p><strong>All checked?</strong> You're ready to proceed! </p>
-<hr />
-<h2 id="what-you-accomplished">What You Accomplished<a class="headerlink" href="#what-you-accomplished" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Understood hardware and software requirements</li>
-<li>Confirmed Ubuntu 22.04 is installed (or know how to install it)</li>
-<li>Verified system meets requirements</li>
-<li>Set realistic expectations for journey ahead</li>
-<li>Prepared mindset for learning</li>
-</ul>
-<hr />
-<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
-<p>Continue to <strong><a href="../1.2-environment-setup/">1.2 Environment Setup</a></strong> where we'll:</p>
-<ul>
-<li>Update your system to latest packages</li>
-<li>Install essential development tools</li>
-<li>Configure your terminal (optional)</li>
-<li>Setup your workspace directory structure</li>
-<li>Prepare your system for ArduPilot SITL</li>
-</ul>
-<hr />
-<h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
-<h3 id="q-can-i-use-ubuntu-in-wsl2-windows-subsystem-for-linux">Q: Can I use Ubuntu in WSL2 (Windows Subsystem for Linux)?<a class="headerlink" href="#q-can-i-use-ubuntu-in-wsl2-windows-subsystem-for-linux" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Not recommended. WSL2 has issues with:</p>
-<ul>
-<li>USB device access (needed later for flight controller)</li>
-<li>GUI applications (Gazebo, RViz need 3D graphics)</li>
-<li>Real-time performance</li>
-</ul>
-<p>Use VM or dual-boot instead.</p>
-<hr />
-<h3 id="q-i-have-ubuntu-2004-do-i-need-to-upgrade">Q: I have Ubuntu 20.04, do I need to upgrade?<a class="headerlink" href="#q-i-have-ubuntu-2004-do-i-need-to-upgrade" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes. ROS2 Foxy (for Ubuntu 20.04) reached end-of-life. This tutorial uses ROS2 Humble which requires Ubuntu 22.04.</p>
-<hr />
-<h3 id="q-can-i-use-a-more-powerful-computer-for-better-performance">Q: Can I use a more powerful computer for better performance?<a class="headerlink" href="#q-can-i-use-a-more-powerful-computer-for-better-performance" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Absolutely! More RAM and CPU cores = smoother Gazebo simulation and faster builds. Recommended specs will give you the best experience.</p>
-<hr />
-<h3 id="q-will-this-work-on-ubuntu-2404">Q: Will this work on Ubuntu 24.04?<a class="headerlink" href="#q-will-this-work-on-ubuntu-2404" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Not yet. Wait for ROS2 Jazzy to mature and ArduPilot to officially support it. Stick with Ubuntu 22.04 for now (LTS until 2027).</p>
-<hr />
-<h3 id="q-im-stuck-on-installation-where-can-i-get-help">Q: I'm stuck on installation. Where can I get help?<a class="headerlink" href="#q-im-stuck-on-installation-where-can-i-get-help" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> </p>
-<ol>
-<li>Check <strong><a href="../../appendix/ubuntu-install/">Appendix: Ubuntu Installation</a></strong> for detailed guides</li>
-<li>Search Ubuntu installation guides: https://ubuntu.com/tutorials/install-ubuntu-desktop</li>
-<li>Search our issues: https://github.com/simtofly/simtofly-guide/issues</li>
-<li>Open new issue with your specific problem</li>
-</ol>
+<p>You should see 4 replies.</p>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
-<h3 id="virtual-machine-is-very-slow">Virtual Machine is Very Slow<a class="headerlink" href="#virtual-machine-is-very-slow" title="Permanent link">&para;</a></h3>
-<p><strong>Solutions:</strong></p>
+<h3 id="virtual-machine-is-very-slow">Virtual machine is very slow<a class="headerlink" href="#virtual-machine-is-very-slow" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Allocate more RAM (8GB → 12GB if host allows)</li>
-<li>Allocate more CPU cores (2 → 4+ if available)</li>
-<li>Enable 3D acceleration in VM settings</li>
-<li>Close other applications on host machine</li>
-<li>Consider dual-boot for better performance</li>
+<li>Give it more RAM (8 GB or more, if your computer has enough)</li>
+<li>Give it 4 or more CPU cores</li>
+<li>Turn on 3D acceleration in the VM settings</li>
+<li>If it is still slow, use dual-boot</li>
 </ol>
-<hr />
-<h3 id="ubuntu-wont-boot-after-dual-boot-install">Ubuntu Won't Boot After Dual-Boot Install<a class="headerlink" href="#ubuntu-wont-boot-after-dual-boot-install" title="Permanent link">&para;</a></h3>
-<p><strong>Solutions:</strong></p>
+<h3 id="ubuntu-wont-start-after-a-dual-boot-install">Ubuntu won't start after a dual-boot install<a class="headerlink" href="#ubuntu-wont-start-after-a-dual-boot-install" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Check BIOS boot order (Ubuntu should be first)</li>
-<li>Repair GRUB bootloader (search: "repair grub ubuntu")</li>
-<li>If stuck, seek help on Ubuntu forums with your specific setup</li>
+<li>Check the boot order in the BIOS (Ubuntu should be first)</li>
+<li>Repair the GRUB bootloader (search for "repair grub ubuntu")</li>
 </ol>
-<hr />
-<h3 id="system-requirements-not-met">System Requirements Not Met<a class="headerlink" href="#system-requirements-not-met" title="Permanent link">&para;</a></h3>
-<p><strong>Solutions:</strong></p>
-<ol>
-<li><strong>Low RAM:</strong> Add more RAM to computer, or use lighter VM settings</li>
-<li><strong>Low disk space:</strong> Free up space, uninstall unused programs</li>
-<li><strong>Slow CPU:</strong> Be patient, or consider upgrading hardware</li>
-<li><strong>No dedicated GPU:</strong> Gazebo will work, just slower</li>
-</ol>
+<p>Still stuck? <a href="https://github.com/simtofly/simtofly-guide/issues">Open an issue</a> with your Ubuntu version and the full error message.</p>
 <hr />
 <p><a href="../">← Back to Phase 1 Overview</a> | <a href="../1.2-environment-setup/">Next: 1.2 Environment Setup →</a></p>
 
@@ -1923,6 +1591,9 @@
 
 
 
+
+  
+  
 
 
 
@@ -1952,7 +1623,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Phase 1: Simulation Mastery">
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: ArduPilot SITL and Gazebo Harmonic Tutorial">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1962,7 +1633,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Phase 1: Simulation Mastery
+                ArduPilot SITL and Gazebo Harmonic Tutorial
               </div>
             </div>
           </a>

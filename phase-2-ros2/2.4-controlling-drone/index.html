@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Arm, take off, fly to points and land an ArduPilot drone from a ROS2 Python node with MAVROS. Shows why the drone arms but does not take off.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>2.4 Controlling the Drone - SimToFly</title>
+        <title>ArduPilot Takeoff from ROS2: Python and MAVROS - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="ArduPilot Takeoff from ROS2: Python and MAVROS">
+  <meta property="og:description" content="Arm, take off, fly to points and land an ArduPilot drone from a ROS2 Python node with MAVROS. Shows why the drone arms but does not take off.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -80,7 +93,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#24-controlling-the-drone" class="md-skip">
+        <a href="#24-arm-take-off-and-fly-from-ros2-with-python" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2.4 Controlling the Drone
+              ArduPilot Takeoff from ROS2: Python and MAVROS
             
           </span>
         </div>
@@ -1520,7 +1533,7 @@
   
 
 
-<h1 id="24-controlling-the-drone">2.4 Controlling the Drone<a class="headerlink" href="#24-controlling-the-drone" title="Permanent link">&para;</a></h1>
+<h1 id="24-arm-take-off-and-fly-from-ros2-with-python">2.4 Arm, Take Off and Fly from ROS2 with Python<a class="headerlink" href="#24-arm-take-off-and-fly-from-ros2-with-python" title="Permanent link">&para;</a></h1>
 <p>Your node can read the drone. Now it will fly it: arm, take off, visit three points and land, without typing anything in MAVProxy.</p>
 <p><strong>You will:</strong></p>
 <ul>
@@ -1578,7 +1591,7 @@
 </tbody>
 </table>
 <p>This is the same order you used in Phase 1: <code>mode GUIDED</code>, <code>arm throttle</code>, <code>takeoff 5</code>.</p>
-<h3 id="why-is-there-a-separate-takeoff-step">Why Is There a Separate Takeoff Step?<a class="headerlink" href="#why-is-there-a-separate-takeoff-step" title="Permanent link">&para;</a></h3>
+<h3 id="why-the-drone-arms-but-does-not-take-off">Why the Drone Arms but Does Not Take Off<a class="headerlink" href="#why-the-drone-arms-but-does-not-take-off" title="Permanent link">&para;</a></h3>
 <p>A common mistake is to arm and then only send a position 5 m above the drone. In ArduPilot this does not work. While the drone is on the ground, position setpoints do not start a takeoff. The motors arm, nothing happens, and after 10 seconds the drone disarms.</p>
 <p>We tested it. The code waited at <code>Taking off to 5.0m</code>, and MAVProxy showed only:</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ARMED
@@ -1810,6 +1823,9 @@
 
 
 
+
+  
+  
 
 
 

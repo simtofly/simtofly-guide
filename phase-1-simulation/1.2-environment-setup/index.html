@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Prepare Ubuntu 22.04 for drone development: build tools, a workspace for ArduPilot and ROS2, and a script that checks your setup.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>1.2 Environment Setup - SimToFly</title>
+        <title>Set Up Ubuntu 22.04 for ArduPilot and ROS2 - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="Set Up Ubuntu 22.04 for ArduPilot and ROS2">
+  <meta property="og:description" content="Prepare Ubuntu 22.04 for drone development: build tools, a workspace for ArduPilot and ROS2, and a script that checks your setup.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.2-environment-setup/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1.2 Environment Setup
+              Set Up Ubuntu 22.04 for ArduPilot and ROS2
             
           </span>
         </div>
@@ -601,28 +614,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#update-your-system" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -660,50 +651,6 @@
     <span class="md-ellipsis">
       
         System Check and Verification
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#final-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Final Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
       
     </span>
   </a>
@@ -1419,28 +1366,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#update-your-system" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1485,50 +1410,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#final-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Final Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#troubleshooting" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1565,35 +1446,10 @@
 
 
 <h1 id="12-environment-setup">1.2 Environment Setup<a class="headerlink" href="#12-environment-setup" title="Permanent link">&para;</a></h1>
-<h2 id="what-youll-learn">What You'll Learn<a class="headerlink" href="#what-youll-learn" title="Permanent link">&para;</a></h2>
-<p>Prepare your Ubuntu system for drone development:</p>
-<ul>
-<li>Update system to latest packages</li>
-<li>Install essential development tools</li>
-<li>Create organized workspace structure  </li>
-<li>Verify everything is ready for ArduPilot SITL</li>
-</ul>
+<p>Update Ubuntu, install the build tools and create the <code>~/simtofly_ws</code> workspace used in every later section.</p>
 <p><strong>Time:</strong> 15-20 minutes</p>
 <hr />
-<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
-<p>Before starting, you must have completed:</p>
-<ul>
-<li><a href="../1.1-prerequisites/">1.1 Prerequisites and Setup</a></li>
-<li>Ubuntu 22.04 LTS installed and booted</li>
-<li>Internet connection working</li>
-<li>System meets minimum requirements</li>
-</ul>
-<hr />
 <h2 id="update-your-system">Update Your System<a class="headerlink" href="#update-your-system" title="Permanent link">&para;</a></h2>
-<h3 id="why-update-first">Why Update First?<a class="headerlink" href="#why-update-first" title="Permanent link">&para;</a></h3>
-<p>Before installing anything, ensure your system has:</p>
-<ul>
-<li>Latest security patches</li>
-<li>Updated package repositories</li>
-<li>Bug fixes and improvements</li>
-</ul>
-<p><strong>This prevents compatibility issues later.</strong></p>
-<hr />
 <h3 id="update-commands">Update Commands<a class="headerlink" href="#update-commands" title="Permanent link">&para;</a></h3>
 <p>Open terminal (Ctrl+Alt+T) and run:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
@@ -1606,7 +1462,6 @@
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Reading package lists... Done
 </span></code></pre></div></p>
 <p><strong>Success:</strong> No errors, shows "Reading package lists... Done"</p>
-<hr />
 <p>Now upgrade installed packages:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>upgrade<span class="w"> </span>-y
 </span></code></pre></div></p>
@@ -1622,15 +1477,13 @@
 </span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>Setting up [package names]...
 </span></code></pre></div></p>
 <p><strong>Success:</strong> Completes without errors</p>
-<hr />
 <h3 id="clean-up">Clean Up<a class="headerlink" href="#clean-up" title="Permanent link">&para;</a></h3>
 <p>Remove unnecessary packages:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>autoremove<span class="w"> </span>-y
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>autoclean
 </span></code></pre></div></p>
 <p><strong>What this does:</strong> Frees disk space by removing unused packages.</p>
-<hr />
-<h3 id="reboot-important">Reboot (Important!)<a class="headerlink" href="#reboot-important" title="Permanent link">&para;</a></h3>
+<h3 id="reboot">Reboot<a class="headerlink" href="#reboot" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>sudo<span class="w"> </span>reboot
 </span></code></pre></div>
 <p><strong>Why reboot?</strong> Kernel updates require restart to take effect.</p>
@@ -1673,7 +1526,6 @@
 </span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>...
 </span></code></pre></div></p>
 <p><strong>Success:</strong> All packages installed without errors</p>
-<hr />
 <h3 id="verify-installation">Verify Installation<a class="headerlink" href="#verify-installation" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>gcc<span class="w"> </span>--version
 </span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>git<span class="w"> </span>--version
@@ -1692,21 +1544,12 @@
 <p><strong>Success:</strong> All tools show version numbers</p>
 <hr />
 <h2 id="create-workspace-structure">Create Workspace Structure<a class="headerlink" href="#create-workspace-structure" title="Permanent link">&para;</a></h2>
-<h3 id="why-organized-workspace">Why Organized Workspace?<a class="headerlink" href="#why-organized-workspace" title="Permanent link">&para;</a></h3>
-<p>Having a clear structure prevents:</p>
-<ul>
-<li>Files scattered everywhere</li>
-<li>Forgetting where you saved things</li>
-<li>Conflicts between different projects</li>
-</ul>
-<p>All SimToFly work will be in one place: <code>~/simtofly_ws/</code></p>
-<hr />
+<p>All SimToFly work goes in one folder: <code>~/simtofly_ws/</code>.</p>
 <h3 id="create-main-workspace">Create Main Workspace<a class="headerlink" href="#create-main-workspace" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>~/simtofly_ws
 </span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws
 </span></code></pre></div>
 <p><strong>What this creates:</strong> Main folder for all SimToFly work.</p>
-<hr />
 <h3 id="create-subdirectories">Create Subdirectories<a class="headerlink" href="#create-subdirectories" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>logs<span class="w"> </span>missions<span class="w"> </span>scripts<span class="w"> </span>ros2_ws
 </span></code></pre></div>
@@ -1718,7 +1561,6 @@
 <li><code>ros2_ws/</code> — ROS2 workspace (Phase 2)</li>
 </ul>
 <p><strong>Note:</strong> We'll create the <code>ardupilot/</code> folder in Section 1.3 when we clone ArduPilot repository.</p>
-<hr />
 <h3 id="verify-structure">Verify Structure<a class="headerlink" href="#verify-structure" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>tree<span class="w"> </span>-L<span class="w"> </span><span class="m">1</span><span class="w"> </span>~/simtofly_ws
 </span></code></pre></div>
@@ -1733,14 +1575,12 @@
 </span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>4 directories, 0 files
 </span></code></pre></div>
 <p><strong>Success:</strong> Four directories created</p>
-<hr />
 <h3 id="add-workspace-environment-variable">Add Workspace Environment Variable<a class="headerlink" href="#add-workspace-environment-variable" title="Permanent link">&para;</a></h3>
 <p>Make it easy to access workspace from anywhere:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;export SIMTOFLY_WS=~/simtofly_ws&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
 </span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
 </span></code></pre></div></p>
 <p><strong>What this does:</strong> Creates a shortcut variable to your workspace.</p>
-<hr />
 <h3 id="test-workspace-variable">Test Workspace Variable<a class="headerlink" href="#test-workspace-variable" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$SIMTOFLY_WS</span>
 </span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="nb">cd</span><span class="w"> </span><span class="nv">$SIMTOFLY_WS</span>
@@ -1754,7 +1594,7 @@
 <hr />
 <h2 id="system-check-and-verification">System Check and Verification<a class="headerlink" href="#system-check-and-verification" title="Permanent link">&para;</a></h2>
 <h3 id="create-verification-script">Create Verification Script<a class="headerlink" href="#create-verification-script" title="Permanent link">&para;</a></h3>
-<p>Let's create a script to check everything is ready:
+<p>This script checks the Ubuntu version, disk, RAM, tools and folders:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>nano<span class="w"> </span>~/simtofly_ws/scripts/check_environment.sh
 </span></code></pre></div></p>
 <p><strong>Paste this script:</strong>
@@ -1833,11 +1673,9 @@
 </span><span id="__span-18-73"><a id="__codelineno-18-73" name="__codelineno-18-73" href="#__codelineno-18-73"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;==========================================&quot;</span>
 </span></code></pre></div></p>
 <p><strong>Save and exit:</strong> Ctrl+X, then Y, then Enter</p>
-<hr />
 <h3 id="make-script-executable">Make Script Executable<a class="headerlink" href="#make-script-executable" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>chmod<span class="w"> </span>+x<span class="w"> </span>~/simtofly_ws/scripts/check_environment.sh
 </span></code></pre></div>
-<hr />
 <h3 id="run-verification">Run Verification<a class="headerlink" href="#run-verification" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>~/simtofly_ws/scripts/check_environment.sh
 </span></code></pre></div>
@@ -1878,96 +1716,15 @@
 </span><span id="__span-21-33"><a id="__codelineno-21-33" name="__codelineno-21-33" href="#__codelineno-21-33"></a>Environment check complete!
 </span><span id="__span-21-34"><a id="__codelineno-21-34" name="__codelineno-21-34" href="#__codelineno-21-34"></a>==========================================
 </span></code></pre></div>
-<p><strong>All checks pass:</strong> Your environment is ready!</p>
-<p><strong>Some checks fail:</strong> Review and fix issues before continuing.</p>
-<hr />
-<h2 id="final-checklist">Final Checklist<a class="headerlink" href="#final-checklist" title="Permanent link">&para;</a></h2>
-<p>Before moving to next section, verify:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> System fully updated (<code>apt update &amp;&amp; upgrade</code>)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Rebooted after updates</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Essential tools installed (gcc, git, python3, tree)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Workspace structure created (<code>~/simtofly_ws/</code>)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Verification script runs successfully</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> All checks in verification script pass</li>
-</ul>
-<p><strong>All checked?</strong> You're ready for ArduPilot SITL! </p>
-<hr />
-<h2 id="what-you-accomplished">What You Accomplished<a class="headerlink" href="#what-you-accomplished" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Updated Ubuntu to latest packages</li>
-<li>Installed development tools (gcc, git, python3)</li>
-<li>Created organized workspace structure</li>
-<li>Set up workspace environment variable</li>
-<li>Created verification script for future checks</li>
-<li>Verified environment is ready</li>
-</ul>
-<p><strong>Your system is now ready for ArduPilot SITL installation!</strong></p>
-<hr />
-<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
-<p>Continue to <strong><a href="../1.3-ardupilot-sitl/">1.3 ArduPilot SITL Installation</a></strong> where we'll:</p>
-<ul>
-<li>Clone ArduPilot source code</li>
-<li>Install ArduPilot dependencies</li>
-<li>Build SITL simulator</li>
-<li>Launch your first virtual drone</li>
-<li>Test basic commands</li>
-</ul>
-<hr />
-<h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
-<h3 id="q-do-i-need-to-run-the-verification-script-every-time">Q: Do I need to run the verification script every time?<a class="headerlink" href="#q-do-i-need-to-run-the-verification-script-every-time" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> No, just once now to confirm setup. Run it again only if something breaks later.</p>
-<hr />
-<h3 id="q-can-i-use-a-different-workspace-location">Q: Can I use a different workspace location?<a class="headerlink" href="#q-can-i-use-a-different-workspace-location" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes, but stick with <code>~/simtofly_ws/</code> for consistency with this tutorial. If you change it, you'll need to adapt all commands.</p>
-<hr />
-<h3 id="q-the-update-took-very-long-is-this-normal">Q: The update took very long, is this normal?<a class="headerlink" href="#q-the-update-took-very-long-is-this-normal" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes, first update after fresh Ubuntu install can take 15-30 minutes depending on internet speed and pending updates.</p>
-<hr />
-<h3 id="q-i-got-errors-during-apt-upgrade-what-do-i-do">Q: I got errors during <code>apt upgrade</code>, what do I do?<a class="headerlink" href="#q-i-got-errors-during-apt-upgrade-what-do-i-do" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Read the error message carefully. Common fixes:</p>
-<ul>
-<li>Run <code>sudo apt --fix-broken install</code></li>
-<li>Try <code>sudo dpkg --configure -a</code></li>
-<li>Reboot and try again</li>
-<li>Search the specific error online</li>
-</ul>
-<hr />
-<h3 id="q-why-dont-we-create-the-ardupilot-folder-here">Q: Why don't we create the ardupilot folder here?<a class="headerlink" href="#q-why-dont-we-create-the-ardupilot-folder-here" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> We'll clone ArduPilot directly in Section 1.3, which automatically creates the <code>ardupilot/</code> directory. Creating it now would cause confusion with nested paths.</p>
+<p>Fix anything that is not marked OK before you continue.</p>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
-<h3 id="unable-to-locate-package-errors">"Unable to locate package" errors<a class="headerlink" href="#unable-to-locate-package-errors" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Package repositories not updated</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
-</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span><span class="o">[</span>package-name<span class="o">]</span>
-</span></code></pre></div></p>
-<hr />
-<h3 id="permission-denied-when-creating-directories">"Permission denied" when creating directories<a class="headerlink" href="#permission-denied-when-creating-directories" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Trying to create in protected location</p>
-<p><strong>Solution:</strong> Make sure you're creating in your home directory (<code>~/</code>), not system directories like <code>/opt/</code> or <code>/usr/</code>.</p>
-<hr />
-<h3 id="verification-script-shows-command-not-found">Verification script shows "command not found"<a class="headerlink" href="#verification-script-shows-command-not-found" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Script doesn't have execute permission</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>chmod<span class="w"> </span>+x<span class="w"> </span>~/simtofly_ws/scripts/check_environment.sh
-</span></code></pre></div></p>
-<hr />
-<h3 id="terminal-changes-dont-apply">Terminal changes don't apply<a class="headerlink" href="#terminal-changes-dont-apply" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Didn't reload bashrc</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
-</span></code></pre></div></p>
-<p>Or close and reopen terminal.</p>
-<hr />
 <h3 id="some-packages-fail-to-install">Some packages fail to install<a class="headerlink" href="#some-packages-fail-to-install" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Broken dependencies or repository issues</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>--fix-broken<span class="w"> </span>install
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
-</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span><span class="o">[</span>package-names<span class="o">]</span>
-</span></code></pre></div></p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>sudo<span class="w"> </span>dpkg<span class="w"> </span>--configure<span class="w"> </span>-a
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>--fix-broken<span class="w"> </span>install
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span><span class="o">[</span>package-names<span class="o">]</span>
+</span></code></pre></div>
 <hr />
 <p><a href="../1.1-prerequisites/">← Back: 1.1 Prerequisites</a> | <a href="../1.3-ardupilot-sitl/">Next: 1.3 ArduPilot SITL →</a></p>
 
@@ -1976,6 +1733,9 @@
 
 
 
+
+  
+  
 
 
 

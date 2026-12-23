@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Step-by-step ArduPilot SITL installation on Ubuntu 22.04: clone Copter 4.5.7, install dependencies, build and run sim_vehicle.py.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>1.3 ArduPilot SITL - SimToFly</title>
+        <title>Install ArduPilot SITL on Ubuntu 22.04 - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="Install ArduPilot SITL on Ubuntu 22.04">
+  <meta property="og:description" content="Step-by-step ArduPilot SITL installation on Ubuntu 22.04: clone Copter 4.5.7, install dependencies, build and run sim_vehicle.py.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -80,7 +93,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#13-ardupilot-sitl-installation" class="md-skip">
+        <a href="#13-install-ardupilot-sitl-on-ubuntu-2204" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1.3 ArduPilot SITL
+              Install ArduPilot SITL on Ubuntu 22.04
             
           </span>
         </div>
@@ -629,28 +642,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-sitl" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -721,39 +712,6 @@
     <span class="md-ellipsis">
       
         Test SITL Launch
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
       
     </span>
   </a>
@@ -1452,28 +1410,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-sitl" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1551,39 +1487,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#common-questions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1630,44 +1533,13 @@
   
 
 
-<h1 id="13-ardupilot-sitl-installation">1.3 ArduPilot SITL Installation<a class="headerlink" href="#13-ardupilot-sitl-installation" title="Permanent link">&para;</a></h1>
-<h2 id="what-youll-learn">What You'll Learn<a class="headerlink" href="#what-youll-learn" title="Permanent link">&para;</a></h2>
-<p>Install and launch your first virtual drone:</p>
-<ul>
-<li>What SITL is and why we use it</li>
-<li>Clone ArduPilot source code</li>
-<li>Install ArduPilot dependencies</li>
-<li>Build SITL simulator</li>
-<li>Launch your first virtual drone</li>
-<li>Verify SITL works correctly</li>
-</ul>
+<h1 id="13-install-ardupilot-sitl-on-ubuntu-2204">1.3 Install ArduPilot SITL on Ubuntu 22.04<a class="headerlink" href="#13-install-ardupilot-sitl-on-ubuntu-2204" title="Permanent link">&para;</a></h1>
+<p>Download ArduPilot, build SITL (Software In The Loop) and start your first virtual drone on Ubuntu 22.04.</p>
+<p><strong>You need:</strong> the workspace from <a href="../1.2-environment-setup/">1.2 Environment Setup</a>.</p>
 <p><strong>Time:</strong> 45-60 minutes</p>
 <hr />
-<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
-<p>Before starting, you must have completed:</p>
-<ul>
-<li><a href="../1.1-prerequisites/">1.1 Prerequisites and Setup</a></li>
-<li><a href="../1.2-environment-setup/">1.2 Environment Setup</a></li>
-<li>Workspace created at <code>~/simtofly_ws/</code></li>
-<li>Internet connection working</li>
-</ul>
-<hr />
 <h2 id="what-is-sitl">What is SITL?<a class="headerlink" href="#what-is-sitl" title="Permanent link">&para;</a></h2>
-<p><strong>SITL</strong> = Software In The Loop</p>
-<p>Think of SITL as a <strong>virtual drone</strong> that runs entirely on your computer:</p>
-<ul>
-<li>No physical hardware needed</li>
-<li>Same ArduPilot firmware as real drone</li>
-<li>Safe to crash and experiment</li>
-<li>Perfect for testing code before real flights</li>
-</ul>
-<p><strong>Why start with SITL?</strong></p>
-<ul>
-<li>Learn without risk of damaging hardware</li>
-<li>Test missions before flying</li>
-<li>Develop code in safety</li>
-<li>Everything you learn transfers to real drones</li>
-</ul>
+<p>SITL runs the real ArduPilot flight code on your computer and simulates the drone around it. The modes and commands are the ones a real drone uses, but a crash costs nothing.</p>
 <h3 id="how-sitl-works">How SITL Works<a class="headerlink" href="#how-sitl-works" title="Permanent link">&para;</a></h3>
 <p><img alt="SITL and MAVProxy Communication Flow" src="../images/1.3_sitl-mavproxy-flow.svg" /></p>
 <hr />
@@ -1689,7 +1561,6 @@
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>Resolving deltas: 100% (xxxxx/xxxxx), done.
 </span></code></pre></div></p>
 <p><strong>Success:</strong> Clone completes without errors</p>
-<hr />
 <h3 id="verify-clone">Verify Clone<a class="headerlink" href="#verify-clone" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>ls
@@ -1723,7 +1594,6 @@
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>url.https://.insteadOf<span class="w"> </span>git://
 </span></code></pre></div>
 <p>Then retry the submodule update command.</p>
-<hr />
 <h3 id="update-submodules">Update Submodules<a class="headerlink" href="#update-submodules" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>git<span class="w"> </span>submodule<span class="w"> </span>update<span class="w"> </span>--init<span class="w"> </span>--recursive
 </span></code></pre></div>
@@ -1753,24 +1623,20 @@
 </span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>---------- Tools/environment_install/install-prereqs-ubuntu.sh end ----------
 </span></code></pre></div>
 <p><strong>Success:</strong> Last line shows <code>install-prereqs-ubuntu.sh end</code></p>
-<hr />
 <h3 id="reload-your-profile">Reload Your Profile<a class="headerlink" href="#reload-your-profile" title="Permanent link">&para;</a></h3>
 <p>The installation script modifies your environment. Reload it:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>.<span class="w"> </span>~/.profile
-</span></code></pre></div></p>
-<p><strong>Alternative (same result):</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nb">source</span><span class="w"> </span>~/.profile
 </span></code></pre></div></p>
 <hr />
 <h2 id="first-sitl-launch">First SITL Launch<a class="headerlink" href="#first-sitl-launch" title="Permanent link">&para;</a></h2>
 <h3 id="initial-parameter-setup">Initial Parameter Setup<a class="headerlink" href="#initial-parameter-setup" title="Permanent link">&para;</a></h3>
 <p>The first time you run SITL, it needs to set default parameters:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>sim_vehicle.py<span class="w"> </span>-w
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>sim_vehicle.py<span class="w"> </span>-w
 </span></code></pre></div></p>
-<p><strong>Important flags:</strong></p>
+<p><strong>Flag:</strong></p>
 <ul>
-<li><code>-w</code> = Wipe parameters and start fresh</li>
+<li><code>-w</code> = Wipe parameters and start fresh. Use it for this first launch only.</li>
 </ul>
 <p><strong>What this does:</strong> </p>
 <ul>
@@ -1780,121 +1646,84 @@
 </ul>
 <p><strong>This takes:</strong> 2-5 minutes (first build is slow).</p>
 <p><strong>Expected output:</strong></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>Building ArduCopter...
-</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>...
-</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>Configuring for SITL...
-</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>...
-</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>Init ArduCopter V4.5.7
-</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>...
-</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a>Received 1390 parameters (ftp)
-</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a>...
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>Building ArduCopter...
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>...
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>Configuring for SITL...
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>...
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>Init ArduCopter V4.5.7
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>...
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a>Received 1390 parameters (ftp)
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>...
 </span></code></pre></div>
 <p><strong>Wait until you see:</strong> <code>Received XXX parameters</code> (1390 in our test)</p>
 <p><strong>Then:</strong> Press Ctrl+C to exit</p>
 <p><strong>Success:</strong> Parameters received, SITL built successfully</p>
-<hr />
 <h3 id="verify-sim_vehiclepy-is-accessible">Verify sim_vehicle.py is Accessible<a class="headerlink" href="#verify-sim_vehiclepy-is-accessible" title="Permanent link">&para;</a></h3>
 <p>The installation should have added sim_vehicle.py to your PATH. Verify:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>which<span class="w"> </span>sim_vehicle.py
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>which<span class="w"> </span>sim_vehicle.py
 </span></code></pre></div></p>
 <p><strong>Expected output:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>/home/your-username/simtofly_ws/ardupilot/Tools/autotest/sim_vehicle.py
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>/home/your-username/simtofly_ws/ardupilot/Tools/autotest/sim_vehicle.py
 </span></code></pre></div></p>
 <p><strong>If command not found:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;export PATH=$PATH:$HOME/simtofly_ws/ardupilot/Tools/autotest&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
-</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;export PATH=$PATH:$HOME/simtofly_ws/ardupilot/Tools/autotest&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
 </span></code></pre></div></p>
 <hr />
 <h2 id="test-sitl-launch">Test SITL Launch<a class="headerlink" href="#test-sitl-launch" title="Permanent link">&para;</a></h2>
 <h3 id="launch-sitl-simulator">Launch SITL Simulator<a class="headerlink" href="#launch-sitl-simulator" title="Permanent link">&para;</a></h3>
-<p>Now let's launch SITL properly:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter
-</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter
+<p>From now on, start it without <code>-w</code>:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter
 </span></code></pre></div></p>
 <p><strong>What this does:</strong> Starts ArduCopter SITL simulator.</p>
 <p><strong>Expected output:</strong></p>
 <p><img alt="Launch SITL Simulator" src="../images/1.3_sitl_first.png" /></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>Starting SITL...
-</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>Waiting for heartbeat from 127.0.0.1:5760
-</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>...
-</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>Init ArduCopter V4.5.7 (xxxxxxx)
-</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>...
-</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>APM: ArduCopter V4.5.7
-</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>...
-</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>Received 1390 parameters (ftp)
+<div class="language-text highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>Starting SITL...
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>Waiting for heartbeat from 127.0.0.1:5760
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>...
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>Init ArduCopter V4.5.7 (xxxxxxx)
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>...
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>APM: ArduCopter V4.5.7
+</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>...
+</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>Received 1390 parameters (ftp)
 </span></code></pre></div>
 <p><strong>You should see a prompt:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>STABILIZE&gt;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>STABILIZE&gt;
 </span></code></pre></div></p>
 <p><strong>Success:</strong> SITL is running, you're in STABILIZE mode</p>
-<hr />
 <h3 id="test-basic-commands">Test Basic Commands<a class="headerlink" href="#test-basic-commands" title="Permanent link">&para;</a></h3>
 <p>At the <code>STABILIZE&gt;</code> prompt, try these commands:</p>
-<p><strong>Check mode:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>mode GUIDED
+<p><strong>Change mode:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>mode GUIDED
 </span></code></pre></div></p>
 <p><strong>Expected response:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>GUIDED&gt; 
+<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>GUIDED&gt; 
 </span></code></pre></div></p>
 <p><strong>Arm the motors:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>arm throttle
+<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>arm throttle
 </span></code></pre></div></p>
 <p><strong>Expected response:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>ARMED
+<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>ARMED
 </span></code></pre></div></p>
 <p><strong>Disarm:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>disarm
+<div class="language-text highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>disarm
 </span></code></pre></div></p>
 <p><strong>Expected response:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>DISARMED
+<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>DISARMED
 </span></code></pre></div></p>
 <p><img alt="Test Basic Commands" src="../images/1.3_sitl_test_cmd.png" /></p>
 <p><strong>Success:</strong> Commands work, SITL responds</p>
-<hr />
 <h3 id="exit-sitl">Exit SITL<a class="headerlink" href="#exit-sitl" title="Permanent link">&para;</a></h3>
 <p>To stop SITL, press:
-<div class="language-text highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>Ctrl+C
+<div class="language-text highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>Ctrl+C
 </span></code></pre></div></p>
 <hr />
-<h2 id="verification-checklist">Verification Checklist<a class="headerlink" href="#verification-checklist" title="Permanent link">&para;</a></h2>
-<p>Before moving to next section, verify:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> ArduPilot cloned to <code>~/simtofly_ws/ardupilot/</code></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Dependencies installed (install-prereqs script completed)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Submodules initialized (no errors)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Checked out Copter-4.5.7</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> First launch with <code>-w</code> flag completed</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>sim_vehicle.py</code> accessible from terminal</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SITL launches and shows <code>STABILIZE&gt;</code> prompt</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can change modes (GUIDED works)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can arm/disarm vehicle</li>
-</ul>
-<p><strong>All checked?</strong> Your SITL is ready!</p>
-<hr />
-<h2 id="what-you-accomplished">What You Accomplished<a class="headerlink" href="#what-you-accomplished" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Downloaded ArduPilot source code</li>
-<li>Installed all required dependencies</li>
-<li>Built SITL from source</li>
-<li>Launched your first virtual drone</li>
-<li>Tested basic commands (mode, arm, disarm)</li>
-<li>Verified SITL installation works</li>
-</ul>
-<hr />
-<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
-<p>Continue to <strong><a href="../1.4-mavproxy-basics/">1.4 MAVProxy Command Line</a></strong> where we'll:</p>
-<ul>
-<li>Understand flight modes</li>
-<li>Control drone via commands</li>
-<li>Perform takeoff and landing</li>
-<li>Navigate with basic movements</li>
-</ul>
-<hr />
 <h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
-<h3 id="q-why-copter-457-specifically">Q: Why Copter-4.5.7 specifically?<a class="headerlink" href="#q-why-copter-457-specifically" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> It is the version every step here was tested with. Newer stable releases exist (for example 4.6.3), but some outputs and defaults may differ from this guide.</p>
-<h3 id="q-can-i-use-a-different-vehicle-type">Q: Can I use a different vehicle type?<a class="headerlink" href="#q-can-i-use-a-different-vehicle-type" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes! ArduPilot supports:</p>
+<h3 id="why-copter-457-specifically">Why Copter-4.5.7 specifically?<a class="headerlink" href="#why-copter-457-specifically" title="Permanent link">&para;</a></h3>
+<p>It is the version every step here was tested with. Newer stable releases exist (for example 4.6.3), but some outputs and defaults may differ from this guide.</p>
+<h3 id="can-i-use-a-different-vehicle-type">Can I use a different vehicle type?<a class="headerlink" href="#can-i-use-a-different-vehicle-type" title="Permanent link">&para;</a></h3>
+<p>ArduPilot supports:</p>
 <ul>
 <li><code>ArduCopter</code> — Multirotor drones (what we use)</li>
 <li><code>ArduPlane</code> — Fixed-wing aircraft</li>
@@ -1902,16 +1731,7 @@
 <li><code>Rover</code> — Ground vehicles</li>
 </ul>
 <p>Replace <code>ArduCopter</code> with your vehicle type in commands.</p>
-<h3 id="q-whats-the-difference-between-w-and-normal-launch">Q: What's the difference between <code>-w</code> and normal launch?<a class="headerlink" href="#q-whats-the-difference-between-w-and-normal-launch" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> </p>
-<ul>
-<li><code>-w</code> flag: Wipes parameters, sets defaults (use first time only)</li>
-<li>Normal launch: Uses saved parameters (use after first time)</li>
-</ul>
-<h3 id="q-do-i-need-to-be-in-arducopter-directory-to-launch">Q: Do I need to be in ArduCopter directory to launch?<a class="headerlink" href="#q-do-i-need-to-be-in-arducopter-directory-to-launch" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> No, if <code>sim_vehicle.py</code> is in your PATH. But starting there is good practice.</p>
-<h3 id="q-how-much-disk-space-does-ardupilot-use">Q: How much disk space does ArduPilot use?<a class="headerlink" href="#q-how-much-disk-space-does-ardupilot-use" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> </p>
+<h3 id="how-much-disk-space-does-ardupilot-use">How much disk space does ArduPilot use?<a class="headerlink" href="#how-much-disk-space-does-ardupilot-use" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Source code: ~2 GB</li>
 <li>Built SITL: ~3 GB</li>
@@ -1919,57 +1739,19 @@
 </ul>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
-<h3 id="error-command-not-found-sim_vehiclepy">Error: "command not found: sim_vehicle.py"<a class="headerlink" href="#error-command-not-found-sim_vehiclepy" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> sim_vehicle.py not in PATH</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;export PATH=$PATH:$HOME/simtofly_ws/ardupilot/Tools/autotest&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.bashrc
-</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
-</span></code></pre></div></p>
-<p>Then try launching again.</p>
-<hr />
-<h3 id="error-failed-to-download-submodules">Error: "Failed to download submodules"<a class="headerlink" href="#error-failed-to-download-submodules" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Network issues or git protocol blocked</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>url.https://.insteadOf<span class="w"> </span>git://
-</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>git<span class="w"> </span>submodule<span class="w"> </span>update<span class="w"> </span>--init<span class="w"> </span>--recursive
-</span></code></pre></div></p>
-<hr />
 <h3 id="error-building-failed-or-compiler-errors">Error: "Building failed" or compiler errors<a class="headerlink" href="#error-building-failed-or-compiler-errors" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Missing dependencies</p>
 <p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ardupilot
-</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a>Tools/environment_install/install-prereqs-ubuntu.sh<span class="w"> </span>-y
-</span><span id="__span-31-3"><a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a>.<span class="w"> </span>~/.profile
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a>Tools/environment_install/install-prereqs-ubuntu.sh<span class="w"> </span>-y
+</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a>.<span class="w"> </span>~/.profile
 </span></code></pre></div></p>
 <p>Then try building again.</p>
-<hr />
 <h3 id="error-no-module-named-pymavlink">Error: "No module named 'pymavlink'"<a class="headerlink" href="#error-no-module-named-pymavlink" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Python dependencies not installed</p>
 <p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>pip3<span class="w"> </span>install<span class="w"> </span>--user<span class="w"> </span>pymavlink<span class="w"> </span>MAVProxy
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>pip3<span class="w"> </span>install<span class="w"> </span>--user<span class="w"> </span>pymavlink<span class="w"> </span>MAVProxy
 </span></code></pre></div></p>
-<hr />
-<h3 id="sitl-launches-but-no-received-parameters-message">SITL launches but no "Received parameters" message<a class="headerlink" href="#sitl-launches-but-no-received-parameters-message" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> First launch without <code>-w</code> flag</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter
-</span><span id="__span-33-2"><a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a>sim_vehicle.py<span class="w"> </span>-w
-</span></code></pre></div></p>
-<p>Wait for parameters, then Ctrl+C and relaunch normally.</p>
-<hr />
-<h3 id="permission-denied-errors-during-installation">"Permission denied" errors during installation<a class="headerlink" href="#permission-denied-errors-during-installation" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Trying to install in system directories</p>
-<p><strong>Solution:</strong> Make sure you're in <code>~/simtofly_ws/</code> (your home directory), not <code>/opt/</code> or <code>/usr/</code>.</p>
-<hr />
-<h3 id="build-is-very-slow">Build is very slow<a class="headerlink" href="#build-is-very-slow" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Limited CPU cores or running in VM</p>
-<p><strong>Solution:</strong></p>
-<ul>
-<li>Be patient (first build takes time)</li>
-<li>Close other applications</li>
-<li>Subsequent builds will be faster</li>
-<li>Consider native Ubuntu instead of VM for better performance</li>
-</ul>
 <hr />
 <p><a href="../1.2-environment-setup/">← Back: 1.2 Environment Setup</a> | <a href="../1.4-mavproxy-basics/">Next: 1.4 MAVProxy Basics →</a></p>
 
@@ -1978,6 +1760,9 @@
 
 
 
+
+  
+  
 
 
 

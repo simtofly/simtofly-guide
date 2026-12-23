@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Write a QGC WPL 110 waypoint file, load it with MAVProxy wp load and fly an ArduPilot AUTO mission in SITL and Gazebo Harmonic.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>1.6 First Mission - SimToFly</title>
+        <title>ArduPilot Waypoint Mission in SITL and Gazebo - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="ArduPilot Waypoint Mission in SITL and Gazebo">
+  <meta property="og:description" content="Write a QGC WPL 110 waypoint file, load it with MAVProxy wp load and fly an ArduPilot AUTO mission in SITL and Gazebo Harmonic.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.6-first-mission/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -80,7 +93,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#16-first-autonomous-mission" class="md-skip">
+        <a href="#16-first-ardupilot-waypoint-mission" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1.6 First Mission
+              ArduPilot Waypoint Mission in SITL and Gazebo
             
           </span>
         </div>
@@ -713,28 +726,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-a-mission" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -856,39 +847,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished-in-phase-1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished in Phase 1
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#whats-next-phase-2-ros2-integration" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What's Next: Phase 2 - ROS2 Integration
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#common-questions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -915,28 +873,6 @@
     <span class="md-ellipsis">
       
         Additional Resources
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#congratulations-on-completing-phase-1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Congratulations on Completing Phase 1!
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#share-your-success" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Share Your Success
       
     </span>
   </a>
@@ -1529,28 +1465,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-a-mission" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1672,39 +1586,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished-in-phase-1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished in Phase 1
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#whats-next-phase-2-ros2-integration" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What's Next: Phase 2 - ROS2 Integration
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#common-questions" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1737,28 +1618,6 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#congratulations-on-completing-phase-1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Congratulations on Completing Phase 1!
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#share-your-success" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Share Your Success
-      
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
@@ -1784,49 +1643,13 @@
   
 
 
-<h1 id="16-first-autonomous-mission">1.6 First Autonomous Mission<a class="headerlink" href="#16-first-autonomous-mission" title="Permanent link">&para;</a></h1>
-<h2 id="what-youll-learn">What You'll Learn<a class="headerlink" href="#what-youll-learn" title="Permanent link">&para;</a></h2>
-<p>Execute your first complete autonomous drone mission:</p>
-<ul>
-<li>Understand waypoint mission structure</li>
-<li>Create mission file in proper format</li>
-<li>Load mission into SITL</li>
-<li>Execute AUTO mode flight</li>
-<li>Monitor mission progress</li>
-<li>Analyze flight logs</li>
-<li>Complete Phase 1 successfully</li>
-</ul>
+<h1 id="16-first-ardupilot-waypoint-mission">1.6 First ArduPilot Waypoint Mission<a class="headerlink" href="#16-first-ardupilot-waypoint-mission" title="Permanent link">&para;</a></h1>
+<p>Write a waypoint file, load it with MAVProxy and let the drone fly a 30 m square by itself, first in SITL and then in Gazebo.</p>
+<p><strong>You need:</strong> <a href="../1.5-gazebo-simulation/">1.5 Gazebo Simulation</a> finished.</p>
 <p><strong>Time:</strong> 60-90 minutes</p>
 <hr />
-<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
-<p>Before starting, you must have completed:</p>
-<ul>
-<li><a href="../1.1-prerequisites/">1.1 Prerequisites and Setup</a></li>
-<li><a href="../1.2-environment-setup/">1.2 Environment Setup</a></li>
-<li><a href="../1.3-ardupilot-sitl/">1.3 ArduPilot SITL Installation</a></li>
-<li><a href="../1.4-mavproxy-basics/">1.4 MAVProxy Command Line</a></li>
-<li><a href="../1.5-gazebo-simulation/">1.5 Gazebo Simulation</a></li>
-<li>Can fly drone in Gazebo successfully</li>
-</ul>
-<hr />
 <h2 id="what-is-a-mission">What is a Mission?<a class="headerlink" href="#what-is-a-mission" title="Permanent link">&para;</a></h2>
-<p><strong>Mission</strong> = Pre-planned list of commands the drone executes autonomously</p>
-<p><strong>Mission commands include:</strong></p>
-<ul>
-<li>Takeoff to altitude</li>
-<li>Fly to waypoint (latitude, longitude, altitude)</li>
-<li>Perform action (take photo, wait, change speed)</li>
-<li>Return to launch</li>
-<li>Land</li>
-</ul>
-<p><strong>AUTO mode:</strong> Flight mode that executes loaded mission automatically.</p>
-<p><strong>Why missions matter:</strong></p>
-<ul>
-<li>Real-world applications (surveying, delivery, inspection)</li>
-<li>Repeatable flights</li>
-<li>Complex patterns without manual control</li>
-<li>Foundation for advanced autonomy</li>
-</ul>
+<p>A mission is a list of commands the drone flies by itself: take off, fly to points, wait, return, land. ArduPilot runs it in <strong>AUTO</strong> mode.</p>
 <hr />
 <h2 id="mission-file-format">Mission File Format<a class="headerlink" href="#mission-file-format" title="Permanent link">&para;</a></h2>
 <h3 id="qgroundcontrol-waypoint-format">QGroundControl Waypoint Format<a class="headerlink" href="#qgroundcontrol-waypoint-format" title="Permanent link">&para;</a></h3>
@@ -1908,7 +1731,6 @@
 </tr>
 </tbody>
 </table>
-<hr />
 <h3 id="common-mavlink-commands">Common MAVLink Commands<a class="headerlink" href="#common-mavlink-commands" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -1950,7 +1772,7 @@
 <hr />
 <h2 id="create-your-first-mission">Create Your First Mission<a class="headerlink" href="#create-your-first-mission" title="Permanent link">&para;</a></h2>
 <h3 id="mission-plan">Mission Plan<a class="headerlink" href="#mission-plan" title="Permanent link">&para;</a></h3>
-<p>Let's create a simple square pattern:</p>
+<p>A simple square:</p>
 <ol>
 <li><strong>Takeoff</strong> to 10m</li>
 <li><strong>Fly North</strong> 30m at 20m altitude</li>
@@ -1959,45 +1781,27 @@
 <li><strong>Fly West</strong> 30m (return to start position) at 20m altitude</li>
 <li><strong>Return to Launch</strong> (comes back at 20m, then lands)</li>
 </ol>
-<p><strong>Flight path:</strong></p>
-<p><div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Start/Land
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    ↓
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    1 (Takeoff 10m)
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    ↓
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    2 (North 30m, alt 20m)
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    ↓
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    3 (East 30m, alt 20m)
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    ↓
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    4 (South 30m, alt 20m)
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    ↓
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    5 (West 30m, alt 20m)
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    ↓
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    6 (RTL - Return home)
-</span></code></pre></div>
-<img alt="Square Mission Waypoints - Top Down View" src="../images/1.6_square-mission-waypoints.svg" /></p>
-<hr />
+<p><img alt="Square Mission Waypoints - Top Down View" src="../images/1.6_square-mission-waypoints.svg" /></p>
 <h3 id="create-mission-file">Create Mission File<a class="headerlink" href="#create-mission-file" title="Permanent link">&para;</a></h3>
 <p>The missions directory was created in Section 1.2. Create the mission file:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>nano<span class="w"> </span>~/simtofly_ws/missions/square_mission.txt
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>nano<span class="w"> </span>~/simtofly_ws/missions/square_mission.txt
 </span></code></pre></div>
 <p><img alt="Mission File Created" src="../images/1.6_mission_file_created.png" /></p>
-<hr />
 <h3 id="mission-file-content">Mission File Content<a class="headerlink" href="#mission-file-content" title="Permanent link">&para;</a></h3>
 <p><strong>Paste this exactly:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>QGC WPL 110
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>0   1   0   16  0   0   0   0   -35.363261  149.165237  584 1
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>1   0   3   22  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  10.0000000  1
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>2   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.362991  149.165237  20.0000000  1
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>3   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.362991  149.165568  20.0000000  1
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>4   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.363261  149.165568  20.0000000  1
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>5   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.363261  149.165237  20.0000000  1
-</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>6   0   3   20  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  0.0000000   1
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>QGC WPL 110
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>0   1   0   16  0   0   0   0   -35.363261  149.165237  584 1
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>1   0   3   22  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  10.0000000  1
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>2   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.362991  149.165237  20.0000000  1
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>3   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.362991  149.165568  20.0000000  1
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>4   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.363261  149.165568  20.0000000  1
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>5   0   3   16  0.00000000  0.00000000  0.00000000  0.00000000  -35.363261  149.165237  20.0000000  1
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>6   0   3   20  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  0.00000000  0.0000000   1
 </span></code></pre></div></p>
 <p><strong>Save and exit:</strong> Ctrl+X, then Y, then Enter</p>
-<hr />
 <h3 id="understanding-the-mission-file">Understanding the Mission File<a class="headerlink" href="#understanding-the-mission-file" title="Permanent link">&para;</a></h3>
 <p><strong>Line 0 (Home position):</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>0  1  0  16  0  0  0  0  -35.363261  149.165237  584  1
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>0  1  0  16  0  0  0  0  -35.363261  149.165237  584  1
 </span></code></pre></div></p>
 <ul>
 <li>Index 0, Current=1 (home), Command 16 (waypoint)</li>
@@ -2005,14 +1809,14 @@
 <li>Alt: 584m MSL (mean sea level)</li>
 </ul>
 <p><strong>Line 1 (Takeoff):</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>1  0  3  22  0  0  0  0  0  0  10.0  1
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>1  0  3  22  0  0  0  0  0  0  10.0  1
 </span></code></pre></div></p>
 <ul>
 <li>Command 22 (TAKEOFF)</li>
 <li>Altitude: 10m (relative to home)</li>
 </ul>
 <p><strong>Lines 2-5 (Waypoints):</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>2  0  3  16  0  0  0  0  -35.362991  149.165237  20.0  1
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>2  0  3  16  0  0  0  0  -35.362991  149.165237  20.0  1
 </span></code></pre></div></p>
 <ul>
 <li>Command 16 (WAYPOINT)</li>
@@ -2020,7 +1824,7 @@
 <li>Altitude: 20m (relative)</li>
 </ul>
 <p><strong>Line 6 (Return to Launch):</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>6  0  3  20  0  0  0  0  0  0  0  1
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>6  0  3  20  0  0  0  0  0  0  0  1
 </span></code></pre></div></p>
 <ul>
 <li>Command 20 (RTL)</li>
@@ -2029,7 +1833,6 @@
 </ul>
 <hr />
 <h2 id="mission-execution-flow">Mission Execution Flow<a class="headerlink" href="#mission-execution-flow" title="Permanent link">&para;</a></h2>
-<p>Before executing, understand the state transitions:</p>
 <p><img alt="Mission Execution State Flow" src="../images/1.6_mission-state-flow.svg" /></p>
 <hr />
 <h2 id="execute-mission-in-sitl">Execute Mission in SITL<a class="headerlink" href="#execute-mission-in-sitl" title="Permanent link">&para;</a></h2>
@@ -2037,59 +1840,48 @@
 <p>Watch the complete mission execution in SITL:</p>
 <p><a href="https://youtu.be/MSj1wQ13wiI"><img alt="SITL Mission Demo" src="https://img.youtube.com/vi/MSj1wQ13wiI/0.jpg" /></a></p>
 <p><em>Complete autonomous square pattern mission with 2D map visualization</em></p>
-<hr />
 <h3 id="launch-sitl">Launch SITL<a class="headerlink" href="#launch-sitl" title="Permanent link">&para;</a></h3>
 <p><strong>Start SITL with map and console:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console
 </span></code></pre></div>
 <p><strong>Note:</strong> We can run <code>sim_vehicle.py</code> from any directory because we added it to PATH in Section 1.3.</p>
 <p><strong>Wait for:</strong> <code>STABILIZE&gt;</code> prompt and map window to open.</p>
-<hr />
 <h3 id="load-mission-file">Load Mission File<a class="headerlink" href="#load-mission-file" title="Permanent link">&para;</a></h3>
 <p>At MAVProxy prompt:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
 </span></code></pre></div>
-<p><strong>Important:</strong> Replace <code>YOUR_USERNAME</code> with your actual username.</p>
-<blockquote>
-<div class="admonition warning">
-<p class="admonition-title">Full Absolute Path Required</p>
-<p>MAVProxy does <strong>not</strong> expand <code>~</code> or <code>$HOME</code> variables. You must use the complete path.</p>
-</div>
-</blockquote>
+<p>Replace <code>YOUR_USERNAME</code> with your username. MAVProxy needs the full path: <code>~</code> and <code>$HOME</code> do not work.</p>
 <p><strong>To find your username:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$USER</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$USER</span>
 </span></code></pre></div></p>
 <p><strong>Expected output:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Loaded 7 waypoints from /home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Loaded 7 waypoints from /home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
 </span></code></pre></div></p>
 <p><img alt="Mission Load Success" src="../images/1.6-wp-load-success.png" /></p>
 <p><strong>Success:</strong> Mission loaded (7 items: home + 6 commands)</p>
-<p><strong>Note:</strong> MAVProxy requires full absolute path. Using <code>~</code> or <code>$HOME</code> will not work.</p>
-<hr />
 <h3 id="verify-mission-loaded">Verify Mission Loaded<a class="headerlink" href="#verify-mission-loaded" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>wp<span class="w"> </span>list
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>wp<span class="w"> </span>list
 </span></code></pre></div>
 <p><strong>Expected output:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>16 0 -35.3632621000 149.1652374000 584.089966 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>22 3 0.0000000000 0.0000000000 10.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>16 3 -35.3629910000 149.1652370000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>16 3 -35.3629910000 149.1655680000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>16 3 -35.3632610000 149.1655680000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>16 3 -35.3632610000 149.1652370000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>20 0 0.0000000000 0.0000000000 0.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
-</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a>Saved 7 waypoints to way.txt
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>16 0 -35.3632621000 149.1652374000 584.089966 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>22 3 0.0000000000 0.0000000000 10.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>16 3 -35.3629910000 149.1652370000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>16 3 -35.3629910000 149.1655680000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>16 3 -35.3632610000 149.1655680000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>16 3 -35.3632610000 149.1652370000 20.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>20 0 0.0000000000 0.0000000000 0.000000 p1=0.0 p2=0.0 p3=0.0 p4=0.0 cur=0 auto=1
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a>Saved 7 waypoints to way.txt
 </span></code></pre></div></p>
 <p><img alt="Mission List Output" src="../images/1.6-wp-list-output.png" /></p>
 <p><strong>Success:</strong> All waypoints listed correctly</p>
 <p>The first number is the command ID (16 = waypoint, 22 = takeoff, 20 = RTL).</p>
 <p><strong>Map window:</strong> Should show waypoint markers connected by lines.</p>
-<hr />
 <h3 id="execute-mission">Execute Mission<a class="headerlink" href="#execute-mission" title="Permanent link">&para;</a></h3>
 <p><strong>Command sequence:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>takeoff<span class="w"> </span><span class="m">10</span>
-</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>mode<span class="w"> </span>AUTO
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>mode<span class="w"> </span>GUIDED
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>arm<span class="w"> </span>throttle
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>takeoff<span class="w"> </span><span class="m">10</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>mode<span class="w"> </span>AUTO
 </span></code></pre></div>
 <p><strong>What happens:</strong></p>
 <ol>
@@ -2105,8 +1897,7 @@
 <li>Automatically disarms</li>
 </ol>
 <p><strong>This takes:</strong> 2-3 minutes total.</p>
-<p><strong>Why GUIDED first?</strong> Starting in GUIDED mode and taking off manually before AUTO ensures all systems are working and provides smoother transition to autonomous flight.</p>
-<hr />
+<p><strong>Why GUIDED first?</strong> You see the drone arm and climb normally before the mission takes over.</p>
 <h3 id="monitor-mission-progress">Monitor Mission Progress<a class="headerlink" href="#monitor-mission-progress" title="Permanent link">&para;</a></h3>
 <p><strong>Watch console window:</strong></p>
 <ul>
@@ -2121,10 +1912,10 @@
 <li>Position updating in real-time</li>
 </ul>
 <p><strong>MAVProxy prompt shows:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>AUTO&gt; WP: 2
-</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>AUTO&gt; WP: 3
-</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>AUTO&gt; WP: 4
-</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>...
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>AUTO&gt; WP: 2
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>AUTO&gt; WP: 3
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>AUTO&gt; WP: 4
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>...
 </span></code></pre></div></p>
 <p><strong>Success:</strong> Mission completes, drone lands and disarms</p>
 <hr />
@@ -2133,27 +1924,24 @@
 <p>Watch the mission with realistic 3D visualization:</p>
 <p><a href="https://youtu.be/ijJwYAE4JKQ"><img alt="Gazebo Mission Demo" src="https://img.youtube.com/vi/ijJwYAE4JKQ/0.jpg" /></a></p>
 <p><em>Same mission with Gazebo Harmonic 3D physics and visualization</em></p>
-<hr />
 <h3 id="launch-gazebo">Launch Gazebo<a class="headerlink" href="#launch-gazebo" title="Permanent link">&para;</a></h3>
 <p><strong>Terminal 1:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>gz<span class="w"> </span>sim<span class="w"> </span>-v4<span class="w"> </span>-r<span class="w"> </span>iris_runway.sdf
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>gz<span class="w"> </span>sim<span class="w"> </span>-v4<span class="w"> </span>-r<span class="w"> </span>iris_runway.sdf
 </span></code></pre></div></p>
 <p><strong>Wait for:</strong> Gazebo window and drone to load.</p>
-<hr />
 <h3 id="launch-sitl_1">Launch SITL<a class="headerlink" href="#launch-sitl_1" title="Permanent link">&para;</a></h3>
 <p><strong>Terminal 2:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>-f<span class="w"> </span>gazebo-iris<span class="w"> </span>--model<span class="w"> </span>JSON<span class="w"> </span>--map<span class="w"> </span>--console
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>-f<span class="w"> </span>gazebo-iris<span class="w"> </span>--model<span class="w"> </span>JSON<span class="w"> </span>--map<span class="w"> </span>--console
 </span></code></pre></div></p>
 <p><strong>Wait for:</strong> Connection established, <code>STABILIZE&gt;</code> prompt.</p>
-<hr />
 <h3 id="load-and-execute-mission">Load and Execute Mission<a class="headerlink" href="#load-and-execute-mission" title="Permanent link">&para;</a></h3>
 <p><strong>In Terminal 2 (SITL prompt):</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
-</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>wp<span class="w"> </span>list
-</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>takeoff<span class="w"> </span><span class="m">10</span>
-</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>mode<span class="w"> </span>AUTO
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>wp<span class="w"> </span>list
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>mode<span class="w"> </span>GUIDED
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>arm<span class="w"> </span>throttle
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>takeoff<span class="w"> </span><span class="m">10</span>
+</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>mode<span class="w"> </span>AUTO
 </span></code></pre></div>
 <p><strong>Watch in Gazebo:</strong></p>
 <ul>
@@ -2161,34 +1949,10 @@
 <li>Drone lifts off</li>
 <li>Flies square pattern in 3D</li>
 <li>Returns and lands</li>
-<li>Realistic physics simulation</li>
 </ul>
-<p><strong>Much more impressive with 3D visualization!</strong></p>
 <p><strong>Success:</strong> Complete autonomous mission in Gazebo</p>
 <hr />
 <h2 id="understanding-mission-behavior">Understanding Mission Behavior<a class="headerlink" href="#understanding-mission-behavior" title="Permanent link">&para;</a></h2>
-<h3 id="mission-states">Mission States<a class="headerlink" href="#mission-states" title="Permanent link">&para;</a></h3>
-<p><strong>Pre-flight:</strong></p>
-<ul>
-<li>Mission loaded but not executing</li>
-<li>Can review with <code>wp list</code></li>
-<li>Can clear with <code>wp clear</code></li>
-</ul>
-<p><strong>During mission (AUTO mode):</strong></p>
-<ul>
-<li>Executing waypoints sequentially</li>
-<li>Current waypoint shown in console</li>
-<li>Can pause: <code>mode LOITER</code> (requires <code>rc 3 1500</code> first)</li>
-<li>Can resume: <code>mode AUTO</code> (continues from next waypoint)</li>
-</ul>
-<p><strong>Mission complete:</strong></p>
-<ul>
-<li>Returns to launch via RTL</li>
-<li>Lands at home position</li>
-<li>Automatically disarms</li>
-<li>Mode stays AUTO</li>
-</ul>
-<hr />
 <h3 id="rtl-behavior">RTL Behavior<a class="headerlink" href="#rtl-behavior" title="Permanent link">&para;</a></h3>
 <p><strong>When RTL command executes (waypoint 6 or manual <code>mode RTL</code>):</strong></p>
 <ol>
@@ -2200,27 +1964,26 @@
 </ol>
 <p><strong>RTL altitude parameter:</strong> <code>RTL_ALT</code> (default 1500 = 15 meters)</p>
 <p><strong>Useful for:</strong> Mission completion or emergency return</p>
-<hr />
 <h3 id="pausing-mission-mid-flight">Pausing Mission Mid-Flight<a class="headerlink" href="#pausing-mission-mid-flight" title="Permanent link">&para;</a></h3>
 <p><strong>To pause and hold position:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span><span class="w">        </span><span class="c1"># Set throttle first (prevents altitude loss)</span>
-</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>mode<span class="w"> </span>LOITER<span class="w">      </span><span class="c1"># Holds current GPS position</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span><span class="w">        </span><span class="c1"># Set throttle first (prevents altitude loss)</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>mode<span class="w"> </span>LOITER<span class="w">      </span><span class="c1"># Holds current GPS position</span>
 </span></code></pre></div>
 <p><strong>To resume mission:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>mode<span class="w"> </span>AUTO<span class="w">        </span><span class="c1"># Continues from next waypoint</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>mode<span class="w"> </span>AUTO<span class="w">        </span><span class="c1"># Continues the mission</span>
 </span></code></pre></div></p>
 <p><strong>Emergency abort:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>mode<span class="w"> </span>RTL<span class="w">         </span><span class="c1"># Returns to home immediately</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>mode<span class="w"> </span>RTL<span class="w">         </span><span class="c1"># Returns to home immediately</span>
 </span></code></pre></div></p>
 <hr />
 <h2 id="alternative-mission-execution-method">Alternative Mission Execution Method<a class="headerlink" href="#alternative-mission-execution-method" title="Permanent link">&para;</a></h2>
 <h3 id="advanced-direct-auto-mode">Advanced: Direct AUTO Mode<a class="headerlink" href="#advanced-direct-auto-mode" title="Permanent link">&para;</a></h3>
 <p><strong>For experienced users, direct AUTO mode from ground:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
-</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>mode<span class="w"> </span>LOITER
-</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
-</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>mode<span class="w"> </span>AUTO
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>mode<span class="w"> </span>LOITER
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>arm<span class="w"> </span>throttle
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>mode<span class="w"> </span>AUTO
 </span></code></pre></div>
 <p><strong>This method:</strong></p>
 <ul>
@@ -2237,15 +2000,14 @@
 <li>Google Maps: Right-click location → Click coordinates to copy</li>
 <li>Format: Latitude, Longitude (e.g., 37.7749, -122.4194)</li>
 </ul>
-<hr />
 <h3 id="mission-template">Mission Template<a class="headerlink" href="#mission-template" title="Permanent link">&para;</a></h3>
 <p>Create <code>~/simtofly_ws/missions/custom_mission.txt</code>:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>QGC WPL 110
-</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>0   1   0   16  0   0   0   0   YOUR_LAT    YOUR_LON    YOUR_ALT    1
-</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>1   0   3   22  0   0   0   0   0   0   10.0    1
-</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>2   0   3   16  0   0   0   0   WAYPOINT1_LAT   WAYPOINT1_LON   15.0    1
-</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>3   0   3   16  0   0   0   0   WAYPOINT2_LAT   WAYPOINT2_LON   15.0    1
-</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>4   0   3   20  0   0   0   0   0   0   0   1
+<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>QGC WPL 110
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>0   1   0   16  0   0   0   0   YOUR_LAT    YOUR_LON    YOUR_ALT    1
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>1   0   3   22  0   0   0   0   0   0   10.0    1
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>2   0   3   16  0   0   0   0   WAYPOINT1_LAT   WAYPOINT1_LON   15.0    1
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>3   0   3   16  0   0   0   0   WAYPOINT2_LAT   WAYPOINT2_LON   15.0    1
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a>4   0   3   20  0   0   0   0   0   0   0   1
 </span></code></pre></div>
 <p><strong>Replace:</strong></p>
 <ul>
@@ -2254,21 +2016,15 @@
 <li><code>WAYPOINT1_LAT</code>, <code>WAYPOINT1_LON</code> — First waypoint</li>
 <li><code>WAYPOINT2_LAT</code>, <code>WAYPOINT2_LON</code> — Second waypoint</li>
 </ul>
-<hr />
 <h3 id="coordinate-math-approximate">Coordinate Math (Approximate)<a class="headerlink" href="#coordinate-math-approximate" title="Permanent link">&para;</a></h3>
-<p><strong>At equator (rough estimates):</strong></p>
 <ul>
-<li>1° latitude ≈ 111 km</li>
-<li>1° longitude ≈ 111 km</li>
+<li><strong>Latitude (north-south):</strong> 0.0001° ≈ 11 m everywhere</li>
+<li><strong>Longitude (east-west):</strong> 0.0001° ≈ 11 m at the equator, and less as you move away from it. At the SITL start point it is about 9 m.</li>
 </ul>
-<p><strong>For small distances:</strong></p>
-<ul>
-<li>0.0001° ≈ 11 meters</li>
-<li>0.001° ≈ 111 meters</li>
-</ul>
+<p>This is why the square uses 0.000270° for 30 m north, but 0.000331° for 30 m east.</p>
 <p><strong>Example: Move 50m North from start:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Original Lat: -35.363261
-</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>Add 0.00045: -35.362811  (≈50m North)
+<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Original Lat: -35.363261
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>Add 0.00045: -35.362811  (≈50m North)
 </span></code></pre></div></p>
 <blockquote>
 <p><strong>Better tool:</strong> Use mission planner software or online calculators.</p>
@@ -2277,16 +2033,15 @@
 <h2 id="analyzing-flight-logs">Analyzing Flight Logs<a class="headerlink" href="#analyzing-flight-logs" title="Permanent link">&para;</a></h2>
 <h3 id="where-logs-are-saved">Where Logs Are Saved<a class="headerlink" href="#where-logs-are-saved" title="Permanent link">&para;</a></h3>
 <p>SITL saves logs automatically:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter/logs
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>ls<span class="w"> </span>-lt
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter/logs
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>ls<span class="w"> </span>-lt
 </span></code></pre></div>
 <p><strong>Expected output:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>00000001.BIN
-</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>00000002.BIN
-</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>...
+<div class="language-text highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>00000001.BIN
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>00000002.BIN
+</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>...
 </span></code></pre></div></p>
 <p><strong>Latest log:</strong> Highest number.</p>
-<hr />
 <h3 id="advanced-log-analysis-optional">Advanced: Log Analysis (Optional)<a class="headerlink" href="#advanced-log-analysis-optional" title="Permanent link">&para;</a></h3>
 <p><strong>Online tool (Recommended for beginners):</strong></p>
 <p>Upload logs to: <strong>https://plot.ardupilot.org/</strong></p>
@@ -2305,20 +2060,19 @@
 <li>Upload the file</li>
 <li>Explore interactive graphs</li>
 </ol>
-<hr />
 <h3 id="command-line-log-viewing">Command-Line Log Viewing<a class="headerlink" href="#command-line-log-viewing" title="Permanent link">&para;</a></h3>
 <p><strong>View log summary:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter/logs
-</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>less
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter/logs
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>less
 </span></code></pre></div></p>
 <p><strong>Extract mission data:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;MISSION&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot; CMD &quot;</span>
 </span></code></pre></div></p>
 <p><strong>Extract mode changes:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;MODE&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;MODE&quot;</span>
 </span></code></pre></div></p>
 <p><strong>Extract GPS positions:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;GPS&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>mavlogdump.py<span class="w"> </span><span class="m">00000001</span>.BIN<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">&quot;GPS&quot;</span>
 </span></code></pre></div></p>
 <hr />
 <h2 id="mission-best-practices">Mission Best Practices<a class="headerlink" href="#mission-best-practices" title="Permanent link">&para;</a></h2>
@@ -2339,143 +2093,21 @@
 <li>Forget autocontinue flag (missions won't progress)</li>
 </ul>
 <hr />
-<h3 id="mission-design-tips">Mission Design Tips<a class="headerlink" href="#mission-design-tips" title="Permanent link">&para;</a></h3>
-<p><strong>Start simple:</strong></p>
-<ul>
-<li>3-5 waypoints maximum</li>
-<li>Single altitude throughout</li>
-<li>Familiar area</li>
-</ul>
-<p><strong>Progress to complex:</strong></p>
-<ul>
-<li>Multiple altitudes</li>
-<li>Actions at waypoints (delay, change speed)</li>
-<li>Survey patterns (grid, spiral)</li>
-</ul>
-<p><strong>Test incrementally:</strong></p>
-<ul>
-<li>Fly each waypoint manually first</li>
-<li>Then convert to mission</li>
-<li>Test in SITL</li>
-<li>Finally test on real hardware (Phase 4)</li>
-</ul>
-<hr />
-<h2 id="verification-checklist">Verification Checklist<a class="headerlink" href="#verification-checklist" title="Permanent link">&para;</a></h2>
-<p>Before moving to Phase 2, verify you can:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Launch SITL from any directory (PATH set)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Create mission file with correct format</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Load mission using full path</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Verify mission with <code>wp list</code></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Execute mission in SITL (GUIDED → AUTO)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Execute mission in Gazebo with 3D visualization</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Monitor mission progress via map and console</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Understand RTL behavior</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Pause and resume mission if needed</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Find and view flight logs</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Create custom mission files</li>
-</ul>
-<p><strong>All checked?</strong> Congratulations! Phase 1 complete! </p>
-<hr />
-<h2 id="what-you-accomplished-in-phase-1">What You Accomplished in Phase 1<a class="headerlink" href="#what-you-accomplished-in-phase-1" title="Permanent link">&para;</a></h2>
-<p><strong>Simulation Environment:</strong></p>
-<ul>
-<li>Set up complete Ubuntu development environment</li>
-<li>Installed ArduPilot SITL simulator</li>
-<li>Configured Gazebo Harmonic 3D simulation</li>
-<li>Built ArduPilot Gazebo plugin from source</li>
-</ul>
-<p><strong>Drone Control:</strong></p>
-<ul>
-<li>Mastered MAVProxy command-line control</li>
-<li>Understood flight modes and their purposes</li>
-<li>Performed manual flights (arm, takeoff, navigate, land)</li>
-<li>Monitored telemetry data in real-time</li>
-</ul>
-<p><strong>Autonomous Flight:</strong></p>
-<ul>
-<li>Created waypoint mission files</li>
-<li>Loaded and executed autonomous missions</li>
-<li>Completed full square pattern mission in SITL and Gazebo</li>
-<li>Analyzed flight logs</li>
-</ul>
-<p><strong>Foundation Built:</strong></p>
-<ul>
-<li>Safe testing environment (no hardware risk)</li>
-<li>Understanding of ArduPilot fundamentals</li>
-<li>Ready for ROS2 integration (Phase 2)</li>
-</ul>
-<hr />
-<h2 id="whats-next-phase-2-ros2-integration">What's Next: Phase 2 - ROS2 Integration<a class="headerlink" href="#whats-next-phase-2-ros2-integration" title="Permanent link">&para;</a></h2>
-<p><strong>Coming in Phase 2:</strong></p>
-<ul>
-<li>Install ROS2 Humble</li>
-<li>Setup MAVROS (MAVLink ↔ ROS2 bridge)</li>
-<li>Create ROS2 nodes for drone control</li>
-<li>Subscribe to telemetry topics</li>
-<li>Publish control commands</li>
-<li>Execute missions via ROS2</li>
-<li>Visualize data in RViz</li>
-</ul>
-<p><strong>Why ROS2?</strong></p>
-<ul>
-<li>More flexible than MAVProxy</li>
-<li>Industry-standard robotics framework</li>
-<li>Integrate sensors (cameras, lidar)</li>
-<li>Advanced autonomy algorithms</li>
-<li>Multi-robot systems</li>
-</ul>
-<hr />
 <h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
-<h3 id="q-can-i-create-missions-with-a-gui-instead-of-text-files">Q: Can I create missions with a GUI instead of text files?<a class="headerlink" href="#q-can-i-create-missions-with-a-gui-instead-of-text-files" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes! Use these tools:</p>
+<h3 id="can-i-create-missions-with-a-gui-instead-of-text-files">Can I create missions with a GUI instead of text files?<a class="headerlink" href="#can-i-create-missions-with-a-gui-instead-of-text-files" title="Permanent link">&para;</a></h3>
+<p>Yes, with any of these:</p>
 <ul>
 <li><strong>Mission Planner</strong> (Windows, most popular)</li>
 <li><strong>QGroundControl</strong> (Cross-platform)</li>
 <li><strong>APM Planner 2</strong> (Cross-platform)</li>
 </ul>
 <p>They all export to same .txt format we use here.</p>
-<hr />
-<h3 id="q-whats-the-maximum-mission-size">Q: What's the maximum mission size?<a class="headerlink" href="#q-whats-the-maximum-mission-size" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> ArduPilot supports up to 700+ waypoints, but practical limits:</p>
-<ul>
-<li>SITL: Unlimited (memory constrained)</li>
-<li>Real hardware: ~100-200 waypoints typical</li>
-<li>Depends on flight controller memory</li>
-</ul>
-<hr />
-<h3 id="q-why-use-guided-takeoff-before-auto-mode">Q: Why use GUIDED takeoff before AUTO mode?<a class="headerlink" href="#q-why-use-guided-takeoff-before-auto-mode" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Starting in GUIDED mode provides:</p>
-<ul>
-<li>Visual confirmation systems are working</li>
-<li>Smoother transition to AUTO mode</li>
-<li>Better for beginners learning the workflow</li>
-<li>Advanced users can use direct AUTO mode</li>
-</ul>
-<hr />
-<h3 id="q-why-does-my-mission-skip-waypoints">Q: Why does my mission skip waypoints?<a class="headerlink" href="#q-why-does-my-mission-skip-waypoints" title="Permanent link">&para;</a></h3>
-<p><strong>Possible causes:</strong></p>
-<ol>
-<li>Autocontinue flag = 0 (should be 1)</li>
-<li>Waypoint acceptance radius too large</li>
-<li>Mission file syntax error</li>
-</ol>
-<p><strong>Check:</strong> <code>wp list</code> shows all waypoints correctly.</p>
-<hr />
-<h3 id="q-how-do-i-add-camera-trigger-at-waypoint">Q: How do I add camera trigger at waypoint?<a class="headerlink" href="#q-how-do-i-add-camera-trigger-at-waypoint" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Use DO_SET_CAM_TRIGG_DIST command (ID 206):
-<div class="language-text highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>3  0  3  206  10  0  0  0  0  0  0  1
+<h3 id="how-do-i-add-camera-trigger-at-waypoint">How do I add camera trigger at waypoint?<a class="headerlink" href="#how-do-i-add-camera-trigger-at-waypoint" title="Permanent link">&para;</a></h3>
+<p>Use DO_SET_CAM_TRIGG_DIST command (ID 206):
+<div class="language-text highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>3  0  3  206  10  0  0  0  0  0  0  1
 </span></code></pre></div>
 Triggers camera every 10 meters.</p>
 <p><strong>More on this:</strong> ArduPilot camera trigger documentation.</p>
-<hr />
-<h3 id="q-whats-the-difference-between-land-and-rtl">Q: What's the difference between LAND and RTL?<a class="headerlink" href="#q-whats-the-difference-between-land-and-rtl" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong></p>
-<ul>
-<li><strong>LAND (21):</strong> Lands at current position immediately</li>
-<li><strong>RTL (20):</strong> Returns to home position, then lands</li>
-<li><strong>RTL climbs to 15m first</strong> if the drone is lower than that</li>
-</ul>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
 <h3 id="mission-wont-load-failed-to-load-waypoints">Mission won't load - "Failed to load waypoints"<a class="headerlink" href="#mission-wont-load-failed-to-load-waypoints" title="Permanent link">&para;</a></h3>
@@ -2488,17 +2120,6 @@ Triggers camera every 10 meters.</p>
 <li>No extra blank lines</li>
 <li>Home position (line 0) has Current=1</li>
 </ol>
-<hr />
-<h3 id="mission-loads-but-drone-doesnt-move">Mission loads but drone doesn't move<a class="headerlink" href="#mission-loads-but-drone-doesnt-move" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Not in AUTO mode or not armed properly</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-32-2"><a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-32-3"><a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a>takeoff<span class="w"> </span><span class="m">10</span>
-</span><span id="__span-32-4"><a id="__codelineno-32-4" name="__codelineno-32-4" href="#__codelineno-32-4"></a>mode<span class="w"> </span>AUTO
-</span></code></pre></div>
-In this exact order.</p>
-<hr />
 <h3 id="drone-flies-to-wrong-location">Drone flies to wrong location<a class="headerlink" href="#drone-flies-to-wrong-location" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Incorrect coordinates in mission file</p>
 <p><strong>Solution:</strong></p>
@@ -2507,16 +2128,6 @@ In this exact order.</p>
 <li>Check sign (negative for South/West)</li>
 <li>Verify altitude is relative (Frame=3), not absolute</li>
 </ul>
-<hr />
-<h3 id="mission-starts-but-immediately-disarms">Mission starts but immediately disarms<a class="headerlink" href="#mission-starts-but-immediately-disarms" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Throttle failsafe or starting directly in AUTO</p>
-<p><strong>Solution:</strong> Use GUIDED takeoff method:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-33-2"><a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-33-3"><a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a>takeoff<span class="w"> </span><span class="m">10</span>
-</span><span id="__span-33-4"><a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a>mode<span class="w"> </span>AUTO
-</span></code></pre></div></p>
-<hr />
 <h3 id="drone-hovers-at-waypoint-and-doesnt-continue">Drone hovers at waypoint and doesn't continue<a class="headerlink" href="#drone-hovers-at-waypoint-and-doesnt-continue" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Autocontinue flag = 0</p>
 <p><strong>Solution:</strong></p>
@@ -2525,22 +2136,6 @@ In this exact order.</p>
 <li>Change <code>0</code> to <code>1</code> in mission file</li>
 <li>Reload mission</li>
 </ul>
-<hr />
-<h3 id="no-gps-lock-in-sitl">"No GPS lock" in SITL<a class="headerlink" href="#no-gps-lock-in-sitl" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Rare in SITL, GPS initializes instantly</p>
-<p><strong>Solution:</strong></p>
-<ul>
-<li>Wait 5 seconds after SITL launch</li>
-<li>Check console shows GPS: 3D Fix</li>
-<li>Restart SITL if issue persists</li>
-</ul>
-<hr />
-<h3 id="cannot-load-mission-file-no-such-file-or-directory">Cannot load mission file - "No such file or directory"<a class="headerlink" href="#cannot-load-mission-file-no-such-file-or-directory" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> MAVProxy doesn't expand <code>~</code> or <code>$HOME</code></p>
-<p><strong>Solution:</strong> Use full absolute path:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>wp<span class="w"> </span>load<span class="w"> </span>/home/YOUR_USERNAME/simtofly_ws/missions/square_mission.txt
-</span></code></pre></div></p>
-<p>Find your username with: <code>echo $USER</code></p>
 <hr />
 <h2 id="additional-resources">Additional Resources<a class="headerlink" href="#additional-resources" title="Permanent link">&para;</a></h2>
 <p><strong>ArduPilot Documentation:</strong></p>
@@ -2562,41 +2157,16 @@ In this exact order.</p>
 <li>Log Analysis: https://plot.ardupilot.org/</li>
 </ul>
 <hr />
-<h2 id="congratulations-on-completing-phase-1">Congratulations on Completing Phase 1!<a class="headerlink" href="#congratulations-on-completing-phase-1" title="Permanent link">&para;</a></h2>
-<p>You've built a solid foundation in drone simulation and autonomous flight. You now understand:</p>
-<ul>
-<li>ArduPilot SITL simulator</li>
-<li>Gazebo 3D visualization</li>
-<li>MAVProxy control</li>
-<li>Waypoint missions</li>
-<li>Autonomous flight execution</li>
-</ul>
-<p><strong>You're ready for Phase 2: ROS2 Integration</strong></p>
-<p>Take a break, review what you've learned, and when ready, continue your journey!</p>
-<hr />
-<h2 id="share-your-success">Share Your Success<a class="headerlink" href="#share-your-success" title="Permanent link">&para;</a></h2>
-<p><strong>Completed Phase 1?</strong> We'd love to hear about it!</p>
-<ul>
-<li>Star the repository: https://github.com/simtofly/simtofly-guide</li>
-<li>Share your experience in Discussions</li>
-<li>Help others in Issues section</li>
-<li>Tweet with #SimToFly</li>
-</ul>
-<p><strong>Your feedback helps improve this tutorial for everyone!</strong></p>
-<hr />
 <p><a href="../1.5-gazebo-simulation/">← Back: 1.5 Gazebo Simulation</a> | <a href="../../phase-2-ros2/">Next: Phase 2 Overview →</a></p>
-<hr />
-<p align="center">
-  <b> Phase 1 Complete! </b><br>
-  <i>You've mastered simulation. Now let's integrate ROS2.</i><br><br>
-  <a href="../../phase-2-ros2/">Continue to Phase 2 →</a>
-</p>
 
 
 
 
 
 
+
+  
+  
 
 
 
@@ -2643,13 +2213,13 @@ In this exact order.</p>
         
         
           
-          <a href="../../phase-2-ros2/" class="md-footer__link md-footer__link--next" aria-label="Next: Phase 2: ROS2 Integration">
+          <a href="../../phase-2-ros2/" class="md-footer__link md-footer__link--next" aria-label="Next: ArduPilot ROS2 Tutorial with MAVROS (Humble)">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Phase 2: ROS2 Integration
+                ArduPilot ROS2 Tutorial with MAVROS (Humble)
               </div>
             </div>
             <div class="md-footer__button md-icon">

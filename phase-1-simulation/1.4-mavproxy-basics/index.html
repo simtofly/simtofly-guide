@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="MAVProxy commands for beginners: change flight mode, arm, take off, hold position with LOITER, circle, RTL and land in ArduPilot SITL.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>1.4 MAVProxy Basics - SimToFly</title>
+        <title>MAVProxy Tutorial: Arm, Take Off and Fly in SITL - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="MAVProxy Tutorial: Arm, Take Off and Fly in SITL">
+  <meta property="og:description" content="MAVProxy commands for beginners: change flight mode, arm, take off, hold position with LOITER, circle, RTL and land in ArduPilot SITL.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.4-mavproxy-basics/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -80,7 +93,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#14-mavproxy-command-line-control" class="md-skip">
+        <a href="#14-mavproxy-tutorial-fly-a-drone-in-ardupilot-sitl" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1.4 MAVProxy Basics
+              MAVProxy Tutorial: Arm, Take Off and Fly in SITL
             
           </span>
         </div>
@@ -657,43 +670,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-mavproxy" class="md-nav__link">
     <span class="md-ellipsis">
       
         What is MAVProxy?
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-is-mavlink" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What is MAVLink?
       
     </span>
   </a>
@@ -793,50 +773,6 @@
     <span class="md-ellipsis">
       
         Custom Location (Optional)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
       
     </span>
   </a>
@@ -1496,43 +1432,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-mavproxy" class="md-nav__link">
     <span class="md-ellipsis">
       
         What is MAVProxy?
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-is-mavlink" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What is MAVLink?
       
     </span>
   </a>
@@ -1639,50 +1542,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#troubleshooting" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1718,90 +1577,41 @@
   
 
 
-<h1 id="14-mavproxy-command-line-control">1.4 MAVProxy Command Line Control<a class="headerlink" href="#14-mavproxy-command-line-control" title="Permanent link">&para;</a></h1>
-<h2 id="what-youll-learn">What You'll Learn<a class="headerlink" href="#what-youll-learn" title="Permanent link">&para;</a></h2>
-<p>Master basic drone control through MAVProxy command line:</p>
-<ul>
-<li>What MAVProxy is and why we use it</li>
-<li>Launch SITL with map and console</li>
-<li>Understand flight modes</li>
-<li>Arm and disarm the vehicle</li>
-<li>Perform takeoff and landing</li>
-<li>Basic navigation using map</li>
-<li>Monitor telemetry data</li>
-</ul>
+<h1 id="14-mavproxy-tutorial-fly-a-drone-in-ardupilot-sitl">1.4 MAVProxy Tutorial: Fly a Drone in ArduPilot SITL<a class="headerlink" href="#14-mavproxy-tutorial-fly-a-drone-in-ardupilot-sitl" title="Permanent link">&para;</a></h1>
+<p>Fly the simulated drone from the MAVProxy command line: change modes, arm, take off, move, circle and land.</p>
+<p><strong>You need:</strong> SITL working from <a href="../1.3-ardupilot-sitl/">1.3 ArduPilot SITL Installation</a>.</p>
 <p><strong>Time:</strong> 60-90 minutes</p>
 <hr />
-<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
-<p>Before starting, you must have completed:</p>
-<ul>
-<li><a href="../1.1-prerequisites/">1.1 Prerequisites and Setup</a></li>
-<li><a href="../1.2-environment-setup/">1.2 Environment Setup</a></li>
-<li><a href="../1.3-ardupilot-sitl/">1.3 ArduPilot SITL Installation</a></li>
-<li>SITL launches successfully</li>
-<li>Can arm/disarm vehicle</li>
-</ul>
-<hr />
 <h2 id="what-is-mavproxy">What is MAVProxy?<a class="headerlink" href="#what-is-mavproxy" title="Permanent link">&para;</a></h2>
-<p><strong>MAVProxy</strong> = MAVLink Proxy and Command Shell</p>
-<p>It's a <strong>command-line ground control station</strong> that lets you:</p>
-<ul>
-<li>Control drone through typed commands</li>
-<li>Monitor telemetry in real-time</li>
-<li>Load and execute missions</li>
-<li>Visualize drone position on map</li>
-</ul>
-<p><strong>Why MAVProxy?</strong></p>
-<ul>
-<li>Lightweight and fast</li>
-<li>Perfect for learning fundamentals</li>
-<li>Scriptable and automatable</li>
-<li>Works over SSH (no GUI needed)</li>
-</ul>
-<p><strong>Later we'll use:</strong> ROS2 for advanced control, but MAVProxy teaches the basics.</p>
-<hr />
-<h2 id="what-is-mavlink">What is MAVLink?<a class="headerlink" href="#what-is-mavlink" title="Permanent link">&para;</a></h2>
-<p><strong>MAVLink (Micro Air Vehicle Link)</strong> is the communication protocol that allows ground control stations to talk to drones.</p>
-<p>Think of it as the <strong>language</strong> spoken between your computer and the flight controller:</p>
+<p>MAVProxy is a ground control station that you use by typing commands. It also works over SSH, without a desktop.</p>
 <table>
 <thead>
 <tr>
-<th>Component</th>
-<th>Role</th>
+<th>Name</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>MAVLink</strong></td>
-<td>The language/protocol (defines message formats)</td>
+<td>The message format drones and ground stations use</td>
 </tr>
 <tr>
 <td><strong>MAVProxy</strong></td>
-<td>The translator (sends/receives MAVLink messages)</td>
+<td>Turns what you type (<code>arm throttle</code>) into MAVLink messages</td>
 </tr>
 <tr>
 <td><strong>SITL</strong></td>
-<td>The drone brain (understands MAVLink commands)</td>
+<td>The simulated drone that receives them</td>
 </tr>
 </tbody>
 </table>
-<p><strong>What MAVLink handles:</strong></p>
-<ul>
-<li><strong>Telemetry:</strong> GPS position, altitude, battery, attitude</li>
-<li><strong>Commands:</strong> Arm, disarm, takeoff, land, mode changes</li>
-<li><strong>Missions:</strong> Upload/download waypoint files</li>
-<li><strong>Parameters:</strong> Read/write flight controller settings</li>
-</ul>
-<p><strong>In this tutorial:</strong></p>
-<p>You won't write MAVLink messages directly. MAVProxy handles that for you. When you type <code>arm throttle</code>, MAVProxy converts it to the appropriate MAVLink message and sends it to SITL.</p>
-<p><strong>Later in Phase 2:</strong> MAVROS will bridge MAVLink to ROS2, letting you control drones programmatically with Python/C++.</p>
-<blockquote>
-<p><strong>Reference:</strong> Full MAVLink specification at <a href="https://mavlink.io/en/messages/common.html">mavlink.io</a></p>
-</blockquote>
+<p>In Phase 2, MAVROS connects the same MAVLink messages to ROS2.</p>
+<p>Full message list: <a href="https://mavlink.io/en/messages/common.html">mavlink.io</a></p>
 <hr />
 <h2 id="launch-sitl-with-map-and-console">Launch SITL with Map and Console<a class="headerlink" href="#launch-sitl-with-map-and-console" title="Permanent link">&para;</a></h2>
 <h3 id="basic-sitl-launch-with-visualization">Basic SITL Launch with Visualization<a class="headerlink" href="#basic-sitl-launch-with-visualization" title="Permanent link">&para;</a></h3>
-<p>Instead of just text output, let's open map and console windows:
+<p>Start SITL with a map and a console window:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console
 </span></code></pre></div></p>
 <p><strong>Note:</strong> We can run <code>sim_vehicle.py</code> from any directory because we added it to PATH in Section 1.3.</p>
@@ -1812,7 +1622,6 @@
 <li><code>--console</code> — Opens console window</li>
 </ul>
 <p><strong>This takes:</strong> 10-20 seconds to launch all windows.</p>
-<hr />
 <h3 id="expected-windows">Expected Windows<a class="headerlink" href="#expected-windows" title="Permanent link">&para;</a></h3>
 <p><strong>Four windows will open:</strong></p>
 <table>
@@ -1848,40 +1657,9 @@
 </table>
 <p><img alt="SITL Launch Windows" src="../images/1.4_sitl_launch.png" /></p>
 <p><strong>Success:</strong> All four windows open, see <code>STABILIZE&gt;</code> prompt in main terminal</p>
-<hr />
-<h3 id="understanding-the-windows">Understanding the Windows<a class="headerlink" href="#understanding-the-windows" title="Permanent link">&para;</a></h3>
-<p><strong>SITL Main Terminal (Top-Right):</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>STABILIZE&gt; 
-</span></code></pre></div>
-- <strong>Purpose:</strong> Enter commands here
-- <strong>Shows:</strong> MAVProxy prompt, system messages, command responses</p>
-<hr />
-<p><strong>MAVProxy 2D Map (Top-Left):</strong></p>
-<ul>
-<li><strong>Drone icon:</strong> Green marker showing position</li>
-<li><strong>Heading:</strong> Arrow indicates drone orientation</li>
-<li><strong>Controls:</strong> Zoom (mouse wheel), pan (drag), right-click for commands</li>
-</ul>
-<hr />
-<p><strong>MAVProxy Console (Bottom-Left):</strong></p>
-<ul>
-<li><strong>Real-time data displayed:</strong></li>
-<li>Mode, Armed status</li>
-<li>Altitude, Speed</li>
-<li>GPS status, Satellite count</li>
-<li>Battery voltage, percentage</li>
-<li>Heading, Attitude</li>
-</ul>
-<hr />
-<p><strong>ArduCopter Console (Bottom-Right):</strong></p>
-<ul>
-<li><strong>Shows:</strong> System initialization, parameter loading, validation messages</li>
-<li><strong>Use:</strong> Monitor for errors or warnings during startup</li>
-</ul>
-<hr />
 <h3 id="cant-see-windows-headlessssh-users">Can't See Windows? (Headless/SSH Users)<a class="headerlink" href="#cant-see-windows-headlessssh-users" title="Permanent link">&para;</a></h3>
 <p>If you're on SSH without display:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter
 </span></code></pre></div></p>
 <p><strong>Skip map/console</strong> — Control via terminal only (works fine for learning).</p>
 <hr />
@@ -1934,32 +1712,22 @@
 </tr>
 </tbody>
 </table>
-<p><strong>For this tutorial, we'll use:</strong></p>
-<ul>
-<li><code>GUIDED</code> — For takeoff and landing</li>
-<li><code>LOITER</code> — Hold position</li>
-<li><code>CIRCLE</code> — Fly in circles</li>
-<li><code>RTL</code> — Return home</li>
-</ul>
-<p>For a complete comparison of flight modes:</p>
 <p><img alt="ArduCopter Flight Modes Comparison" src="../images/1.4_flight-modes-chart.svg" /></p>
-<hr />
 <h3 id="check-current-mode">Check Current Mode<a class="headerlink" href="#check-current-mode" title="Permanent link">&para;</a></h3>
 <p>At MAVProxy prompt:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>mode
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>mode
 </span></code></pre></div>
 <p><strong>Expected output:</strong></p>
 <p><img alt="Check Current Mode" src="../images/1.4_mode.png" /></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Available modes:  STABILIZE, ACRO, ALT_HOLD, AUTO, GUIDED, LOITER, RTL, CIRCLE, ...
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Available modes:  STABILIZE, ACRO, ALT_HOLD, AUTO, GUIDED, LOITER, RTL, CIRCLE, ...
 </span></code></pre></div>
 <p><code>mode</code> without a name lists the available modes. The current mode is the word before the <code>&gt;</code> in the prompt.</p>
-<hr />
 <h3 id="change-mode">Change Mode<a class="headerlink" href="#change-mode" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>mode<span class="w"> </span>GUIDED
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>mode<span class="w"> </span>GUIDED
 </span></code></pre></div>
 <p><strong>Expected output:</strong></p>
 <p><img alt="Change Mode" src="../images/1.4_mode_guided.png" /></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>GUIDED&gt; 
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>GUIDED&gt; 
 </span></code></pre></div>
 <p>Notice the prompt changes to show current mode.</p>
 <p><strong>Success:</strong> Mode changed, prompt shows <code>GUIDED&gt;</code></p>
@@ -1968,29 +1736,27 @@
 <h3 id="pre-arm-checks">Pre-Arm Checks<a class="headerlink" href="#pre-arm-checks" title="Permanent link">&para;</a></h3>
 <p>Before arming, ArduPilot performs safety checks:</p>
 <ul>
-<li>GPS lock (SITL has instant GPS)</li>
+<li>GPS lock and position estimate</li>
 <li>Battery sufficient</li>
 <li>No critical errors</li>
 </ul>
-<p>In SITL, these pass automatically.</p>
-<hr />
+<p>In SITL these pass by themselves, but wait for the GPS first. In our test it took about 40 seconds after launch.</p>
 <h3 id="arm-the-vehicle">Arm the Vehicle<a class="headerlink" href="#arm-the-vehicle" title="Permanent link">&para;</a></h3>
 <p><strong>Switch to GUIDED mode first:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>mode<span class="w"> </span>GUIDED
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>mode<span class="w"> </span>GUIDED
 </span></code></pre></div></p>
 <p><strong>Then arm:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>arm<span class="w"> </span>throttle
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>arm<span class="w"> </span>throttle
 </span></code></pre></div></p>
 <p><strong>Expected output:</strong></p>
 <p><img alt="Arm the Vehicle" src="../images/1.4_arming.png" /></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>ARMED
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>ARMED
 </span></code></pre></div>
 <p><strong>Console window:</strong> Shows "ARMED" status</p>
 <p><strong>What happens:</strong></p>
 <ul>
-<li>Motors would spin up (if real drone)</li>
-<li>Vehicle ready to fly</li>
-<li>LEDs change (on real hardware)</li>
+<li>The motors start (on a real drone the propellers spin now)</li>
+<li>The drone is ready to take off</li>
 </ul>
 <p><strong>Success:</strong> Status shows ARMED</p>
 <h3 id="important-10-second-rule">Important: 10-Second Rule<a class="headerlink" href="#important-10-second-rule" title="Permanent link">&para;</a></h3>
@@ -2002,10 +1768,9 @@
 <li>The time is set by the <code>DISARM_DELAY</code> parameter (default 10)</li>
 </ul>
 <p><strong>This prevents:</strong> Leaving motors armed indefinitely.</p>
-<hr />
 <h3 id="takeoff-command">Takeoff Command<a class="headerlink" href="#takeoff-command" title="Permanent link">&para;</a></h3>
 <p><strong>Immediately after arming:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>takeoff<span class="w"> </span><span class="m">10</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>takeoff<span class="w"> </span><span class="m">10</span>
 </span></code></pre></div></p>
 <p><strong>Command breakdown:</strong></p>
 <ul>
@@ -2032,19 +1797,12 @@
 <li><strong>Drone automatically flies</strong> to that position and holds</li>
 </ol>
 <p><strong>Practice:</strong></p>
-<ul>
-<li>Click different locations on the map</li>
-<li>Watch drone move in real-time</li>
-<li>Observe drone icon following your commands</li>
-<li>Map updates position continuously</li>
-</ul>
-<p><img alt="Takeoff Command" src="../images/1.4_Basic%20Navigation.gif" /></p>
-<p><strong>This is the recommended way for beginners!</strong></p>
-<hr />
+<p>Click a few different places and watch the drone icon follow.</p>
+<p><img alt="Moving the simulated drone with Fly to here on the MAVProxy map" src="../images/1.4_Basic%20Navigation.gif" /></p>
 <h3 id="hold-position-loiter-mode">Hold Position (LOITER Mode)<a class="headerlink" href="#hold-position-loiter-mode" title="Permanent link">&para;</a></h3>
 <p><strong>To pause and hover in place:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>mode<span class="w"> </span>LOITER
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>mode<span class="w"> </span>LOITER
 </span></code></pre></div>
 <p><strong>What happens:</strong></p>
 <ul>
@@ -2052,25 +1810,18 @@
 <li>Maintains altitude (with rc 3 1500)</li>
 <li>No drift (GPS position lock)</li>
 </ul>
-<p><strong>Use this to:</strong></p>
-<ul>
-<li>Pause during flight</li>
-<li>Hold position while you plan next move</li>
-<li>Emergency "stop and hover"</li>
-</ul>
 <p><strong>Note:</strong> The <code>rc 3 1500</code> command puts the throttle stick at the middle, which means "hold altitude". Send it <strong>before</strong> switching to LOITER. In our SITL test, switching first made the drone drop from 10 m to 1.5 m in 4 seconds.</p>
-<hr />
 <h3 id="practice-fly-in-circles">Practice: Fly in Circles<a class="headerlink" href="#practice-fly-in-circles" title="Permanent link">&para;</a></h3>
 <p><strong>Make drone fly in circular pattern:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>takeoff<span class="w"> </span><span class="m">15</span>
-</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>
-</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="c1"># Set throttle to maintain altitude</span>
-</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
-</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>
-</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="c1"># Switch to CIRCLE mode</span>
-</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a>mode<span class="w"> </span>CIRCLE
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>mode<span class="w"> </span>GUIDED
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>arm<span class="w"> </span>throttle
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>takeoff<span class="w"> </span><span class="m">15</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="c1"># Set throttle to maintain altitude</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a>
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="c1"># Switch to CIRCLE mode</span>
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a>mode<span class="w"> </span>CIRCLE
 </span></code></pre></div>
 <p><strong>What happens:</strong></p>
 <ul>
@@ -2081,14 +1832,13 @@
 </ul>
 <p><strong>Watch the map:</strong> Drone traces circular path</p>
 <p><strong>Return home:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>mode<span class="w"> </span>RTL
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>mode<span class="w"> </span>RTL
 </span></code></pre></div></p>
-<p><strong>Note:</strong> The <code>rc 3 1500</code> command is necessary to maintain altitude in CIRCLE and LOITER modes. Without it, drone will lose altitude.</p>
 <hr />
 <h2 id="landing">Landing<a class="headerlink" href="#landing" title="Permanent link">&para;</a></h2>
 <h3 id="land-command">Land Command<a class="headerlink" href="#land-command" title="Permanent link">&para;</a></h3>
 <p>When ready to land:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>land
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>land
 </span></code></pre></div></p>
 <p><strong>What happens:</strong></p>
 <ul>
@@ -2099,10 +1849,9 @@
 <p><strong>This takes:</strong> 10-30 seconds depending on altitude.</p>
 <p><strong>Console window:</strong> Watch altitude decrease to 0</p>
 <p><strong>Success:</strong> Altitude reaches 0, status shows DISARMED</p>
-<hr />
 <h3 id="alternative-rtl-return-to-launch">Alternative: RTL (Return to Launch)<a class="headerlink" href="#alternative-rtl-return-to-launch" title="Permanent link">&para;</a></h3>
 <p><strong>Return and land at start position:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>mode<span class="w"> </span>RTL
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>mode<span class="w"> </span>RTL
 </span></code></pre></div></p>
 <p><strong>What happens:</strong></p>
 <ul>
@@ -2166,7 +1915,7 @@
 </tbody>
 </table>
 <p><strong>Example telemetry reading:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Position: X=50, Y=30, Z=-15
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>Position: X=50, Y=30, Z=-15
 </span></code></pre></div>
 This means: 50m North, 30m East, 15m altitude above home.</p>
 <blockquote>
@@ -2176,13 +1925,13 @@ This means: 50m North, 30m East, 15m altitude above home.</p>
 <h2 id="reading-telemetry">Reading Telemetry<a class="headerlink" href="#reading-telemetry" title="Permanent link">&para;</a></h2>
 <h3 id="console-window-data">Console Window Data<a class="headerlink" href="#console-window-data" title="Permanent link">&para;</a></h3>
 <p><strong>Key information displayed:</strong></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>Mode: GUIDED
-</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>Armed: True
-</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>Alt: 10.5m
-</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>Spd: 2.3m/s
-</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>Hdg: 45°
-</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>GPS: 3D Fix (10 sats)
-</span><span id="__span-17-7"><a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a>Bat: 12.6V (100%)
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Mode: GUIDED
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>Armed: True
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>Alt: 10.5m
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>Spd: 2.3m/s
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>Hdg: 45°
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>GPS: 3D Fix (10 sats)
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>Bat: 12.6V (100%)
 </span></code></pre></div>
 <p><strong>What each means:</strong></p>
 <ul>
@@ -2194,72 +1943,67 @@ This means: 50m North, 30m East, 15m altitude above home.</p>
 <li><strong>GPS</strong> — GPS status and satellite count</li>
 <li><strong>Bat</strong> — Battery voltage and percentage</li>
 </ul>
-<hr />
 <h3 id="mavproxy-status-commands">MAVProxy Status Commands<a class="headerlink" href="#mavproxy-status-commands" title="Permanent link">&para;</a></h3>
 <p><strong>Get GPS position:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>status<span class="w"> </span>GPS_RAW_INT
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>status<span class="w"> </span>GPS_RAW_INT
 </span></code></pre></div></p>
 <p><strong>Get attitude (roll, pitch, yaw):</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>status<span class="w"> </span>ATTITUDE
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>status<span class="w"> </span>ATTITUDE
 </span></code></pre></div></p>
 <p><strong>Get battery status:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>status<span class="w"> </span>SYS_STATUS
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>status<span class="w"> </span>SYS_STATUS
 </span></code></pre></div></p>
 <hr />
 <h2 id="complete-flight-example">Complete Flight Example<a class="headerlink" href="#complete-flight-example" title="Permanent link">&para;</a></h2>
 <h3 id="video-demonstration">Video Demonstration<a class="headerlink" href="#video-demonstration" title="Permanent link">&para;</a></h3>
 <p>Watch the complete flight sequence in action:</p>
 <p><a href="https://www.youtube.com/watch?v=QG02aWvP6fw"><img alt="Complete Flight Demo" src="https://img.youtube.com/vi/QG02aWvP6fw/0.jpg" /></a></p>
-<hr />
 <h3 id="step-by-step-flight">Step-by-Step Flight<a class="headerlink" href="#step-by-step-flight" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="c1"># 1. Start SITL with map</span>
-</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console
-</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>
-</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a><span class="c1"># 2. Change to GUIDED mode</span>
-</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>
-</span><span id="__span-21-7"><a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="c1"># 3. Arm the vehicle</span>
-</span><span id="__span-21-8"><a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-21-9"><a id="__codelineno-21-9" name="__codelineno-21-9" href="#__codelineno-21-9"></a>
-</span><span id="__span-21-10"><a id="__codelineno-21-10" name="__codelineno-21-10" href="#__codelineno-21-10"></a><span class="c1"># 4. Takeoff to 10 meters</span>
-</span><span id="__span-21-11"><a id="__codelineno-21-11" name="__codelineno-21-11" href="#__codelineno-21-11"></a>takeoff<span class="w"> </span><span class="m">10</span>
-</span><span id="__span-21-12"><a id="__codelineno-21-12" name="__codelineno-21-12" href="#__codelineno-21-12"></a>
-</span><span id="__span-21-13"><a id="__codelineno-21-13" name="__codelineno-21-13" href="#__codelineno-21-13"></a><span class="c1"># Wait for altitude to reach 10m (watch console)</span>
-</span><span id="__span-21-14"><a id="__codelineno-21-14" name="__codelineno-21-14" href="#__codelineno-21-14"></a>
-</span><span id="__span-21-15"><a id="__codelineno-21-15" name="__codelineno-21-15" href="#__codelineno-21-15"></a><span class="c1"># 5. Navigate using map</span>
-</span><span id="__span-21-16"><a id="__codelineno-21-16" name="__codelineno-21-16" href="#__codelineno-21-16"></a><span class="c1"># Right-click on map and select &quot;Fly to here&quot;</span>
-</span><span id="__span-21-17"><a id="__codelineno-21-17" name="__codelineno-21-17" href="#__codelineno-21-17"></a><span class="c1"># Watch drone move to selected position</span>
-</span><span id="__span-21-18"><a id="__codelineno-21-18" name="__codelineno-21-18" href="#__codelineno-21-18"></a>
-</span><span id="__span-21-19"><a id="__codelineno-21-19" name="__codelineno-21-19" href="#__codelineno-21-19"></a><span class="c1"># 6. Try LOITER mode</span>
-</span><span id="__span-21-20"><a id="__codelineno-21-20" name="__codelineno-21-20" href="#__codelineno-21-20"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
-</span><span id="__span-21-21"><a id="__codelineno-21-21" name="__codelineno-21-21" href="#__codelineno-21-21"></a>mode<span class="w"> </span>LOITER
-</span><span id="__span-21-22"><a id="__codelineno-21-22" name="__codelineno-21-22" href="#__codelineno-21-22"></a>
-</span><span id="__span-21-23"><a id="__codelineno-21-23" name="__codelineno-21-23" href="#__codelineno-21-23"></a><span class="c1"># 7. Try CIRCLE mode</span>
-</span><span id="__span-21-24"><a id="__codelineno-21-24" name="__codelineno-21-24" href="#__codelineno-21-24"></a>mode<span class="w"> </span>CIRCLE
-</span><span id="__span-21-25"><a id="__codelineno-21-25" name="__codelineno-21-25" href="#__codelineno-21-25"></a>
-</span><span id="__span-21-26"><a id="__codelineno-21-26" name="__codelineno-21-26" href="#__codelineno-21-26"></a><span class="c1"># Watch drone fly in circles</span>
-</span><span id="__span-21-27"><a id="__codelineno-21-27" name="__codelineno-21-27" href="#__codelineno-21-27"></a>
-</span><span id="__span-21-28"><a id="__codelineno-21-28" name="__codelineno-21-28" href="#__codelineno-21-28"></a><span class="c1"># 8. Return to launch</span>
-</span><span id="__span-21-29"><a id="__codelineno-21-29" name="__codelineno-21-29" href="#__codelineno-21-29"></a>mode<span class="w"> </span>RTL
-</span><span id="__span-21-30"><a id="__codelineno-21-30" name="__codelineno-21-30" href="#__codelineno-21-30"></a>
-</span><span id="__span-21-31"><a id="__codelineno-21-31" name="__codelineno-21-31" href="#__codelineno-21-31"></a><span class="c1"># Wait for drone to return and land</span>
-</span><span id="__span-21-32"><a id="__codelineno-21-32" name="__codelineno-21-32" href="#__codelineno-21-32"></a>
-</span><span id="__span-21-33"><a id="__codelineno-21-33" name="__codelineno-21-33" href="#__codelineno-21-33"></a><span class="c1"># 9. Exit SITL</span>
-</span><span id="__span-21-34"><a id="__codelineno-21-34" name="__codelineno-21-34" href="#__codelineno-21-34"></a>Ctrl+C
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="c1"># 1. Start SITL with map</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a><span class="c1"># 2. Change to GUIDED mode</span>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>mode<span class="w"> </span>GUIDED
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>
+</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a><span class="c1"># 3. Arm the vehicle</span>
+</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>arm<span class="w"> </span>throttle
+</span><span id="__span-20-9"><a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a>
+</span><span id="__span-20-10"><a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a><span class="c1"># 4. Takeoff to 10 meters</span>
+</span><span id="__span-20-11"><a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>takeoff<span class="w"> </span><span class="m">10</span>
+</span><span id="__span-20-12"><a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a>
+</span><span id="__span-20-13"><a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a><span class="c1"># Wait for altitude to reach 10m (watch console)</span>
+</span><span id="__span-20-14"><a id="__codelineno-20-14" name="__codelineno-20-14" href="#__codelineno-20-14"></a>
+</span><span id="__span-20-15"><a id="__codelineno-20-15" name="__codelineno-20-15" href="#__codelineno-20-15"></a><span class="c1"># 5. Navigate using map</span>
+</span><span id="__span-20-16"><a id="__codelineno-20-16" name="__codelineno-20-16" href="#__codelineno-20-16"></a><span class="c1"># Right-click on map and select &quot;Fly to here&quot;</span>
+</span><span id="__span-20-17"><a id="__codelineno-20-17" name="__codelineno-20-17" href="#__codelineno-20-17"></a><span class="c1"># Watch drone move to selected position</span>
+</span><span id="__span-20-18"><a id="__codelineno-20-18" name="__codelineno-20-18" href="#__codelineno-20-18"></a>
+</span><span id="__span-20-19"><a id="__codelineno-20-19" name="__codelineno-20-19" href="#__codelineno-20-19"></a><span class="c1"># 6. Try LOITER mode</span>
+</span><span id="__span-20-20"><a id="__codelineno-20-20" name="__codelineno-20-20" href="#__codelineno-20-20"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
+</span><span id="__span-20-21"><a id="__codelineno-20-21" name="__codelineno-20-21" href="#__codelineno-20-21"></a>mode<span class="w"> </span>LOITER
+</span><span id="__span-20-22"><a id="__codelineno-20-22" name="__codelineno-20-22" href="#__codelineno-20-22"></a>
+</span><span id="__span-20-23"><a id="__codelineno-20-23" name="__codelineno-20-23" href="#__codelineno-20-23"></a><span class="c1"># 7. Try CIRCLE mode</span>
+</span><span id="__span-20-24"><a id="__codelineno-20-24" name="__codelineno-20-24" href="#__codelineno-20-24"></a>mode<span class="w"> </span>CIRCLE
+</span><span id="__span-20-25"><a id="__codelineno-20-25" name="__codelineno-20-25" href="#__codelineno-20-25"></a>
+</span><span id="__span-20-26"><a id="__codelineno-20-26" name="__codelineno-20-26" href="#__codelineno-20-26"></a><span class="c1"># Watch drone fly in circles</span>
+</span><span id="__span-20-27"><a id="__codelineno-20-27" name="__codelineno-20-27" href="#__codelineno-20-27"></a>
+</span><span id="__span-20-28"><a id="__codelineno-20-28" name="__codelineno-20-28" href="#__codelineno-20-28"></a><span class="c1"># 8. Return to launch</span>
+</span><span id="__span-20-29"><a id="__codelineno-20-29" name="__codelineno-20-29" href="#__codelineno-20-29"></a>mode<span class="w"> </span>RTL
+</span><span id="__span-20-30"><a id="__codelineno-20-30" name="__codelineno-20-30" href="#__codelineno-20-30"></a>
+</span><span id="__span-20-31"><a id="__codelineno-20-31" name="__codelineno-20-31" href="#__codelineno-20-31"></a><span class="c1"># Wait for drone to return and land</span>
+</span><span id="__span-20-32"><a id="__codelineno-20-32" name="__codelineno-20-32" href="#__codelineno-20-32"></a>
+</span><span id="__span-20-33"><a id="__codelineno-20-33" name="__codelineno-20-33" href="#__codelineno-20-33"></a><span class="c1"># 9. Exit SITL</span>
+</span><span id="__span-20-34"><a id="__codelineno-20-34" name="__codelineno-20-34" href="#__codelineno-20-34"></a>Ctrl+C
 </span></code></pre></div>
-<p><strong>Complete this sequence</strong> to verify everything works.</p>
 <p><strong>Success:</strong> Drone completes full flight, lands safely</p>
 <hr />
 <h2 id="custom-location-optional">Custom Location (Optional)<a class="headerlink" href="#custom-location-optional" title="Permanent link">&para;</a></h2>
-<h3 id="why-change-location">Why Change Location?<a class="headerlink" href="#why-change-location" title="Permanent link">&para;</a></h3>
-<p>Default SITL location is in Australia. You can set your own location.</p>
-<hr />
+<p>SITL starts in Australia by default. You can add your own place.</p>
 <h3 id="add-custom-location">Add Custom Location<a class="headerlink" href="#add-custom-location" title="Permanent link">&para;</a></h3>
 <p><strong>Create location entry:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;custom=YOUR_LAT,YOUR_LONG,ALT,HEADING&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/simtofly_ws/ardupilot/Tools/autotest/locations.txt
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;custom=YOUR_LAT,YOUR_LONG,ALT,HEADING&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/simtofly_ws/ardupilot/Tools/autotest/locations.txt
 </span></code></pre></div></p>
 <p><strong>Example (replace with your coordinates):</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;myfield=37.7749,-122.4194,50,0&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/simtofly_ws/ardupilot/Tools/autotest/locations.txt
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;myfield=37.7749,-122.4194,50,0&quot;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/simtofly_ws/ardupilot/Tools/autotest/locations.txt
 </span></code></pre></div></p>
 <p><strong>Format:</strong></p>
 <ul>
@@ -2269,101 +2013,21 @@ This means: 50m North, 30m East, 15m altitude above home.</p>
 <li>ALT = altitude MSL (meters)</li>
 <li>HEADING = initial heading (0 = North)</li>
 </ul>
-<hr />
 <h3 id="launch-at-custom-location">Launch at Custom Location<a class="headerlink" href="#launch-at-custom-location" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console<span class="w"> </span>-L<span class="w"> </span>myfield
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console<span class="w"> </span>-L<span class="w"> </span>myfield
 </span></code></pre></div>
 <p>Replace <code>myfield</code> with your location name.</p>
 <p><strong>Map window:</strong> Shows your custom location.</p>
-<hr />
-<h2 id="verification-checklist">Verification Checklist<a class="headerlink" href="#verification-checklist" title="Permanent link">&para;</a></h2>
-<p>Before moving to next section, verify:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can launch SITL with <code>--map --console</code></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Map and console windows open</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can change flight modes (GUIDED, LOITER, CIRCLE)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can arm vehicle (<code>arm throttle</code>)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can takeoff to specific altitude</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can navigate using map "Fly to here"</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can use LOITER to hold position</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can use CIRCLE to fly in circles</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can land safely with RTL or land command</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Understand telemetry data in console</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Completed full flight sequence</li>
-</ul>
-<p><strong>All checked?</strong> You can control a simulated drone!</p>
-<hr />
-<h2 id="what-you-accomplished">What You Accomplished<a class="headerlink" href="#what-you-accomplished" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Launched SITL with visualization (map + console)</li>
-<li>Understood different flight modes</li>
-<li>Armed and disarmed vehicle</li>
-<li>Performed takeoff to target altitude</li>
-<li>Navigated drone using map interface</li>
-<li>Used LOITER mode to hold position</li>
-<li>Used CIRCLE mode for autonomous flight</li>
-<li>Landed safely using RTL</li>
-<li>Read and understood telemetry data</li>
-<li>Completed full autonomous flight sequence</li>
-</ul>
-<hr />
-<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
-<p>Continue to <strong><a href="../1.5-gazebo-simulation/">1.5 Gazebo Simulation</a></strong> where we'll:</p>
-<ul>
-<li>Install Gazebo Harmonic 3D simulator</li>
-<li>Connect Gazebo to SITL</li>
-<li>See realistic drone physics</li>
-<li>Visualize sensors and environment</li>
-</ul>
-<hr />
-<h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
-<h3 id="q-why-use-guided-mode-instead-of-stabilize">Q: Why use GUIDED mode instead of STABILIZE?<a class="headerlink" href="#q-why-use-guided-mode-instead-of-stabilize" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> </p>
-<ul>
-<li><strong>GUIDED</strong> — Accepts autonomous commands (takeoff, land)</li>
-<li><strong>STABILIZE</strong> — Manual RC control only (no autonomous commands)</li>
-</ul>
-<p>For autonomous missions, always use GUIDED or AUTO.</p>
-<hr />
-<h3 id="q-what-if-i-forget-to-takeoff-within-10-seconds">Q: What if I forget to takeoff within 10 seconds?<a class="headerlink" href="#q-what-if-i-forget-to-takeoff-within-10-seconds" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Vehicle disarms automatically. Just arm again and send takeoff command.</p>
-<hr />
-<h3 id="q-can-i-control-multiple-drones-in-sitl">Q: Can I control multiple drones in SITL?<a class="headerlink" href="#q-can-i-control-multiple-drones-in-sitl" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes! Use multiple SITL instances on different ports. We'll cover this in advanced topics.</p>
-<hr />
-<h3 id="q-how-do-i-make-drone-hold-position">Q: How do I make drone hold position?<a class="headerlink" href="#q-how-do-i-make-drone-hold-position" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Use one of these modes:</p>
-<ul>
-<li><strong>LOITER</strong> with <code>rc 3 1500</code> — Holds current GPS position</li>
-<li><strong>Map "Fly to here"</strong> in GUIDED mode — Holds at clicked position</li>
-<li><strong>STABILIZE</strong> won't hold position (manual control only)</li>
-</ul>
-<hr />
-<h3 id="q-why-do-circle-and-loiter-need-rc-3-1500">Q: Why do CIRCLE and LOITER need rc 3 1500?<a class="headerlink" href="#q-why-do-circle-and-loiter-need-rc-3-1500" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> These modes need throttle input to maintain altitude. Without it, the drone will lose altitude. The <code>rc 3 1500</code> command sets throttle to middle position (hover).</p>
-<hr />
-<h3 id="q-how-do-i-stop-a-command-mid-flight">Q: How do I stop a command mid-flight?<a class="headerlink" href="#q-how-do-i-stop-a-command-mid-flight" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Send a new command (overrides previous) or change mode:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span><span class="w">    </span><span class="c1"># Throttle to middle first</span>
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>mode<span class="w"> </span>LOITER<span class="w">  </span><span class="c1"># Stops and holds position</span>
-</span></code></pre></div></p>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
 <h3 id="map-window-doesnt-open">Map window doesn't open<a class="headerlink" href="#map-window-doesnt-open" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Missing Python packages</p>
 <p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>pip3<span class="w"> </span>install<span class="w"> </span>--user<span class="w"> </span>wxPython<span class="w"> </span>matplotlib
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>pip3<span class="w"> </span>install<span class="w"> </span>--user<span class="w"> </span>wxPython<span class="w"> </span>matplotlib
 </span></code></pre></div></p>
 <p>Relaunch SITL.</p>
-<hr />
-<h3 id="bad-mode-error-when-changing-modes">"Bad mode" error when changing modes<a class="headerlink" href="#bad-mode-error-when-changing-modes" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Mode name typo</p>
-<p><strong>Solution:</strong> Check the spelling. Type <code>mode</code> to see all valid names. Upper or lower case does not matter.</p>
-<hr />
 <h3 id="arm-command-rejected-prearm-need-3d-fix">Arm command rejected "PreArm: Need 3D Fix"<a class="headerlink" href="#arm-command-rejected-prearm-need-3d-fix" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> GPS not initialized (rare in SITL)</p>
-<p><strong>Solution:</strong> Wait 5-10 seconds, try arming again. SITL gets instant GPS fix.</p>
-<hr />
+<p>The GPS is not ready yet. Wait up to a minute after launch and arm again.</p>
 <h3 id="takeoff-command-does-nothing">Takeoff command does nothing<a class="headerlink" href="#takeoff-command-does-nothing" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> </p>
 <ol>
@@ -2372,22 +2036,11 @@ This means: 50m North, 30m East, 15m altitude above home.</p>
 <li>Already in air</li>
 </ol>
 <p><strong>Solution:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>mode<span class="w"> </span>GUIDED
-</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>arm<span class="w"> </span>throttle
-</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>takeoff<span class="w"> </span><span class="m">10</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>mode<span class="w"> </span>GUIDED
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>arm<span class="w"> </span>throttle
+</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>takeoff<span class="w"> </span><span class="m">10</span>
 </span></code></pre></div>
 <p>In this exact order.</p>
-<hr />
-<h3 id="drone-loses-altitude-in-circle-or-loiter-mode">Drone loses altitude in CIRCLE or LOITER mode<a class="headerlink" href="#drone-loses-altitude-in-circle-or-loiter-mode" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Missing <code>rc 3 1500</code> command</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>rc<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">1500</span>
-</span></code></pre></div></p>
-<p>Then switch to CIRCLE or LOITER mode.</p>
-<hr />
-<h3 id="failed-to-change-mode-message">"Failed to change mode" message<a class="headerlink" href="#failed-to-change-mode-message" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Some modes require certain conditions (e.g., GPS lock for LOITER)</p>
-<p><strong>Solution:</strong> Check console for reason, or use STABILIZE/GUIDED (always available).</p>
 <hr />
 <p><a href="../1.3-ardupilot-sitl/">← Back: 1.3 ArduPilot SITL</a> | <a href="../1.5-gazebo-simulation/">Next: 1.5 Gazebo Simulation →</a></p>
 
@@ -2396,6 +2049,9 @@ This means: 50m North, 30m East, 15m altitude above home.</p>
 
 
 
+
+  
+  
 
 
 

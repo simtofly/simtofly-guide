@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Install Gazebo Harmonic, build the ardupilot_gazebo plugin and fly the Iris drone with ArduPilot SITL. Includes fixes for common build errors.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>1.5 Gazebo Simulation - SimToFly</title>
+        <title>ArduPilot with Gazebo Harmonic on Ubuntu 22.04 - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="ArduPilot with Gazebo Harmonic on Ubuntu 22.04">
+  <meta property="og:description" content="Install Gazebo Harmonic, build the ardupilot_gazebo plugin and fly the Iris drone with ArduPilot SITL. Includes fixes for common build errors.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -80,7 +93,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#15-gazebo-simulation" class="md-skip">
+        <a href="#15-ardupilot-sitl-with-gazebo-harmonic" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1.5 Gazebo Simulation
+              ArduPilot with Gazebo Harmonic on Ubuntu 22.04
             
           </span>
         </div>
@@ -685,28 +698,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-gazebo" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -795,50 +786,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#troubleshooting-plugin-build" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -850,10 +797,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#additional-troubleshooting" class="md-nav__link">
+  <a href="#troubleshooting-gazebo-and-sitl" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Additional Troubleshooting
+        Troubleshooting Gazebo and SITL
       
     </span>
   </a>
@@ -1485,28 +1432,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#what-youll-learn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You'll Learn
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Prerequisites
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#what-is-gazebo" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1595,50 +1520,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verification-checklist" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Verification Checklist
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#what-you-accomplished" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What You Accomplished
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#next-steps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Next Steps
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#common-questions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Common Questions
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#troubleshooting-plugin-build" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1650,10 +1531,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#additional-troubleshooting" class="md-nav__link">
+  <a href="#troubleshooting-gazebo-and-sitl" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Additional Troubleshooting
+        Troubleshooting Gazebo and SITL
       
     </span>
   </a>
@@ -1696,67 +1577,23 @@
   
 
 
-<h1 id="15-gazebo-simulation">1.5 Gazebo Simulation<a class="headerlink" href="#15-gazebo-simulation" title="Permanent link">&para;</a></h1>
-<h2 id="what-youll-learn">What You'll Learn<a class="headerlink" href="#what-youll-learn" title="Permanent link">&para;</a></h2>
-<p>Add realistic 3D visualization to your drone simulations:</p>
-<ul>
-<li>What Gazebo is and why we use it</li>
-<li>Install Gazebo Harmonic</li>
-<li>Install ArduPilot Gazebo plugin</li>
-<li>Launch SITL with Gazebo visualization</li>
-<li>Understand Gazebo interface</li>
-<li>Control drone with 3D feedback</li>
-<li>Verify physics simulation works</li>
-</ul>
+<h1 id="15-ardupilot-sitl-with-gazebo-harmonic">1.5 ArduPilot SITL with Gazebo Harmonic<a class="headerlink" href="#15-ardupilot-sitl-with-gazebo-harmonic" title="Permanent link">&para;</a></h1>
+<p>Install Gazebo Harmonic and the ArduPilot plugin on Ubuntu 22.04, then fly the SITL drone in a 3D world.</p>
+<p><strong>You need:</strong> <a href="../1.4-mavproxy-basics/">1.4 MAVProxy Command Line</a> finished, so you can already fly SITL.</p>
 <p><strong>Time:</strong> 30-60 minutes</p>
 <hr />
-<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
-<p>Before starting, you must have completed:</p>
-<ul>
-<li><a href="../1.1-prerequisites/">1.1 Prerequisites and Setup</a></li>
-<li><a href="../1.2-environment-setup/">1.2 Environment Setup</a></li>
-<li><a href="../1.3-ardupilot-sitl/">1.3 ArduPilot SITL Installation</a></li>
-<li><a href="../1.4-mavproxy-basics/">1.4 MAVProxy Command Line</a></li>
-<li>SITL launches and accepts commands</li>
-<li>Can control drone via MAVProxy</li>
-</ul>
-<hr />
 <h2 id="what-is-gazebo">What is Gazebo?<a class="headerlink" href="#what-is-gazebo" title="Permanent link">&para;</a></h2>
-<p><strong>Gazebo</strong> = Advanced 3D robot simulator</p>
-<p>It provides:</p>
+<p>Gazebo is a 3D robot simulator. SITL can already fly without it, using its own simple physics. Gazebo adds:</p>
 <ul>
-<li><strong>Realistic physics</strong> — Gravity, inertia, collisions</li>
-<li><strong>3D visualization</strong> — See your drone in realistic environment</li>
-<li><strong>Sensor simulation</strong> — Camera, GPS, IMU, lidar</li>
-<li><strong>Environmental factors</strong> — Wind, lighting, terrain</li>
+<li>A 3D world where you can see the drone tilt, climb and land</li>
+<li>Collisions with the ground and objects</li>
+<li>Simulated sensors such as cameras and lidar</li>
 </ul>
-<p><strong>Why add Gazebo to SITL?</strong></p>
-<p>SITL alone:</p>
-<ul>
-<li>No visual feedback (just text/map)</li>
-<li>No realistic physics</li>
-<li>No sensor simulation</li>
-</ul>
-<p>SITL + Gazebo:</p>
-<ul>
-<li>See drone in 3D world</li>
-<li>Realistic flight physics</li>
-<li>Test sensors before real hardware</li>
-<li>Better understanding of behavior</li>
-</ul>
-<p><strong>Later (Phase 2):</strong> We'll add ROS2 sensors in Gazebo.</p>
 <hr />
 <h2 id="install-gazebo-harmonic">Install Gazebo Harmonic<a class="headerlink" href="#install-gazebo-harmonic" title="Permanent link">&para;</a></h2>
 <h3 id="why-gazebo-harmonic">Why Gazebo Harmonic?<a class="headerlink" href="#why-gazebo-harmonic" title="Permanent link">&para;</a></h3>
-<p><strong>Gazebo Harmonic</strong> (released 2024) is the recommended version:</p>
-<ul>
-<li>Latest LTS (Long Term Support) release</li>
-<li>Best Ubuntu 22.04 support</li>
-<li>Officially supported by ArduPilot</li>
-<li>Active development and updates</li>
-</ul>
+<p>Harmonic is a long-term support (LTS) release, supported until at least September 2028, and the ArduPilot plugin supports it. The older Garden release is no longer supported.</p>
 <p><strong>Official documentation:</strong> https://gazebosim.org/docs/harmonic/install_ubuntu</p>
-<hr />
 <h3 id="install-required-tools">Install Required Tools<a class="headerlink" href="#install-required-tools" title="Permanent link">&para;</a></h3>
 <p>First, ensure required tools are installed:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
@@ -1768,7 +1605,6 @@
 <li><code>lsb-release</code> — Detect Ubuntu version</li>
 <li><code>gnupg</code> — Verify package signatures</li>
 </ul>
-<hr />
 <h3 id="add-gazebo-repository">Add Gazebo Repository<a class="headerlink" href="#add-gazebo-repository" title="Permanent link">&para;</a></h3>
 <p><strong>Add Gazebo GPG key:</strong>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>curl<span class="w"> </span>https://packages.osrfoundation.org/gazebo.gpg<span class="w"> </span>--output<span class="w"> </span>/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg
@@ -1776,12 +1612,9 @@
 <p><strong>Add repository to sources list:</strong>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;deb [arch=</span><span class="k">$(</span>dpkg<span class="w"> </span>--print-architecture<span class="k">)</span><span class="s2"> signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg] https://packages.osrfoundation.org/gazebo/ubuntu-stable </span><span class="k">$(</span>lsb_release<span class="w"> </span>-cs<span class="k">)</span><span class="s2"> main&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/gazebo-stable.list<span class="w"> </span>&gt;<span class="w"> </span>/dev/null
 </span></code></pre></div></p>
-<p><strong>What this does:</strong> Adds official Gazebo Harmonic repository to your system.</p>
-<hr />
 <h3 id="update-package-list">Update Package List<a class="headerlink" href="#update-package-list" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
 </span></code></pre></div>
-<hr />
 <h3 id="install-gazebo-harmonic_1">Install Gazebo Harmonic<a class="headerlink" href="#install-gazebo-harmonic_1" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>gz-harmonic<span class="w"> </span>-y
 </span></code></pre></div>
@@ -1794,7 +1627,6 @@
 </span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>Setting up gz-harmonic...
 </span></code></pre></div></p>
 <p><strong>Success:</strong> Installation completes without errors</p>
-<hr />
 <h3 id="verify-gazebo-installation">Verify Gazebo Installation<a class="headerlink" href="#verify-gazebo-installation" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>gz<span class="w"> </span>sim<span class="w"> </span>--version
 </span></code></pre></div>
@@ -1803,7 +1635,6 @@
 <div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Gazebo Sim, version 8.x.x
 </span></code></pre></div>
 <p><strong>Success:</strong> Shows Gazebo Sim version 8.x (Harmonic)</p>
-<hr />
 <h3 id="test-gazebo-launch">Test Gazebo Launch<a class="headerlink" href="#test-gazebo-launch" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>gz<span class="w"> </span>sim<span class="w"> </span>-v4<span class="w"> </span>shapes.sdf
 </span></code></pre></div>
@@ -1819,17 +1650,10 @@
 <hr />
 <h2 id="install-ardupilot-gazebo-plugin">Install ArduPilot Gazebo Plugin<a class="headerlink" href="#install-ardupilot-gazebo-plugin" title="Permanent link">&para;</a></h2>
 <h3 id="what-is-the-plugin">What is the Plugin?<a class="headerlink" href="#what-is-the-plugin" title="Permanent link">&para;</a></h3>
-<p>The <strong>ArduPilot Gazebo plugin</strong> connects:</p>
-<ul>
-<li>ArduPilot SITL ↔ Gazebo simulator</li>
-<li>Sends motor commands from ArduPilot to Gazebo</li>
-<li>Sends sensor data from Gazebo to ArduPilot</li>
-</ul>
-<p><strong>Without plugin:</strong> SITL and Gazebo can't communicate.</p>
+<p>The ArduPilot Gazebo plugin connects the two programs: motor commands go from ArduPilot to Gazebo, and sensor data comes back.</p>
 <h3 id="how-the-integration-works">How the Integration Works<a class="headerlink" href="#how-the-integration-works" title="Permanent link">&para;</a></h3>
 <p><img alt="Gazebo and SITL Integration Architecture" src="../images/1.5_gazebo-sitl-integration.svg" /></p>
 <p><strong>Official repository:</strong> https://github.com/ArduPilot/ardupilot_gazebo</p>
-<hr />
 <h3 id="install-dependencies">Install Dependencies<a class="headerlink" href="#install-dependencies" title="Permanent link">&para;</a></h3>
 <p>ArduPilot Gazebo plugin requires these packages:
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
@@ -1854,7 +1678,6 @@
 </span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>...
 </span></code></pre></div></p>
 <p><strong>Success:</strong> All packages installed without errors</p>
-<hr />
 <h3 id="clone-ardupilot-gazebo-plugin">Clone ArduPilot Gazebo Plugin<a class="headerlink" href="#clone-ardupilot-gazebo-plugin" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws
 </span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ArduPilot/ardupilot_gazebo.git
@@ -1867,7 +1690,6 @@
 </span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>Resolving deltas: 100% (xxx/xxx), done.
 </span></code></pre></div></p>
 <p><strong>Success:</strong> Repository cloned</p>
-<hr />
 <h3 id="build-the-plugin">Build the Plugin<a class="headerlink" href="#build-the-plugin" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot_gazebo
 </span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>mkdir<span class="w"> </span>build<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nb">cd</span><span class="w"> </span>build
@@ -1910,11 +1732,9 @@
 <li>First line: Tells Gazebo where to find the ArduPilot plugin</li>
 <li>Second line: Tells Gazebo where to find drone models and simulation worlds</li>
 </ul>
-<hr />
 <h3 id="apply-changes">Apply Changes<a class="headerlink" href="#apply-changes" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
 </span></code></pre></div>
-<hr />
 <h3 id="verify-environment-variables">Verify Environment Variables<a class="headerlink" href="#verify-environment-variables" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$GZ_SIM_SYSTEM_PLUGIN_PATH</span>
 </span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="nb">echo</span><span class="w"> </span><span class="nv">$GZ_SIM_RESOURCE_PATH</span>
@@ -1942,7 +1762,6 @@
 <li>Drone (iris quadcopter) visible on runway</li>
 </ul>
 <p><strong>Success:</strong> See drone in Gazebo world</p>
-<hr />
 <h3 id="start-sitl">Start SITL<a class="headerlink" href="#start-sitl" title="Permanent link">&para;</a></h3>
 <p>Open <strong>Terminal 2</strong> (keep Gazebo running in Terminal 1):
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="nb">cd</span><span class="w"> </span>~/simtofly_ws/ardupilot/ArduCopter
@@ -1967,7 +1786,6 @@
 </span><span id="__span-22-7"><a id="__codelineno-22-7" name="__codelineno-22-7" href="#__codelineno-22-7"></a>STABILIZE&gt;
 </span></code></pre></div></p>
 <p><strong>Success:</strong> Shows "Received sensor data from Gazebo" and <code>STABILIZE&gt;</code> prompt</p>
-<hr />
 <h3 id="verify-connection">Verify Connection<a class="headerlink" href="#verify-connection" title="Permanent link">&para;</a></h3>
 <p><img alt="Launch SITL with Gazebo" src="../images/1.5_gz_with_SITL.png" /></p>
 <p><strong>In Gazebo window:</strong></p>
@@ -2043,12 +1861,10 @@
 <li>Propellers start spinning</li>
 <li>Drone lifts off ground</li>
 <li>Climbs to 10 meters</li>
-<li>Physics looks realistic (smooth acceleration)</li>
 </ul>
 <p><strong>This takes:</strong> 10-20 seconds to reach altitude.</p>
 <p><img alt="Test Flight in Gazebo" src="../images/1.5_gz_with_SITL_test.png" /></p>
 <p><strong>Success:</strong> Drone flies in Gazebo, hovers at 10m</p>
-<hr />
 <h3 id="navigate-in-gazebo">Navigate in Gazebo<a class="headerlink" href="#navigate-in-gazebo" title="Permanent link">&para;</a></h3>
 <p><strong>Using MAVProxy map window (easiest method):</strong></p>
 <ol>
@@ -2059,12 +1875,8 @@
 <p><strong>Watch in Gazebo:</strong></p>
 <ul>
 <li>Drone tilts in flight direction</li>
-<li>Moves smoothly to new position</li>
-<li>Realistic flight physics</li>
-<li>Automatically holds position when reached</li>
+<li>Holds its position when it arrives</li>
 </ul>
-<p><strong>Try clicking different locations on the map to see the drone respond!</strong></p>
-<hr />
 <p><strong>Return to Launch:</strong>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>mode<span class="w"> </span>RTL
 </span></code></pre></div></p>
@@ -2106,7 +1918,6 @@
 <li>3D visualization</li>
 <li>Main view of drone and environment</li>
 </ul>
-<hr />
 <h3 id="camera-controls">Camera Controls<a class="headerlink" href="#camera-controls" title="Permanent link">&para;</a></h3>
 <p>Use mouse to navigate the view:</p>
 <ul>
@@ -2116,14 +1927,13 @@
 <li><strong>Scroll wheel:</strong> Zoom in/out</li>
 <li><strong>Shift + Left-drag:</strong> Look around (first-person style)</li>
 </ul>
-<hr />
 <h3 id="useful-view-controls">Useful View Controls<a class="headerlink" href="#useful-view-controls" title="Permanent link">&para;</a></h3>
 <ol>
 <li>
 <p>Right-click on <code>iris_with_gimbal</code> in Entity Tree (right panel, bottom section)</p>
 </li>
 <li>
-<p>Many options like <code>Move To</code>, <code>Follow Options</code> (Follow, Free Look, Look At), <code>Track</code>, <code>Remove</code>, <code>Copy</code>, <code>Paste</code>, <code>View</code> ( Center of Mass, Collisions, Inertia, Joints, Frams, Transparent, Wireframe)</p>
+<p>Many options like <code>Move To</code>, <code>Follow Options</code> (Follow, Free Look, Look At), <code>Track</code>, <code>Remove</code>, <code>Copy</code>, <code>Paste</code>, <code>View</code> ( Center of Mass, Collisions, Inertia, Joints, Frames, Transparent, Wireframe)</p>
 </li>
 </ol>
 <hr />
@@ -2133,7 +1943,6 @@
 <p><strong>iris_runway.sdf</strong> — Drone on runway (default, fast loading)<br />
 <strong>iris_maze.sdf</strong> — Indoor maze environment<br />
 <strong>iris_warehouse.sdf</strong> — Indoor warehouse with obstacles</p>
-<hr />
 <h3 id="launch-different-world">Launch Different World<a class="headerlink" href="#launch-different-world" title="Permanent link">&para;</a></h3>
 <p><strong>Example: Launch in warehouse:</strong></p>
 <p><strong>Terminal 1:</strong>
@@ -2147,84 +1956,6 @@
 </span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>-f<span class="w"> </span>gazebo-iris<span class="w"> </span>--model<span class="w"> </span>JSON<span class="w"> </span>--map<span class="w"> </span>--console
 </span></code></pre></div></p>
 <p><img alt="Launch in warehouse" src="../images/1.5_gz_with_SITL_warehouse.png" /></p>
-<p><strong>Try different worlds to test various flight scenarios!</strong></p>
-<hr />
-<h2 id="verification-checklist">Verification Checklist<a class="headerlink" href="#verification-checklist" title="Permanent link">&para;</a></h2>
-<p>Before moving to next section, verify:</p>
-<ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Gazebo Harmonic installed (version 8.x)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> ArduPilot Gazebo plugin built successfully</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Environment variables set correctly</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Gazebo launches with drone model</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> SITL connects to Gazebo (sees sensor data)</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can arm and takeoff in Gazebo</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Drone physics looks realistic</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Can navigate and land successfully</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Understand Gazebo interface controls</li>
-</ul>
-<p><strong>All checked?</strong> You have complete 3D simulation! </p>
-<hr />
-<h2 id="what-you-accomplished">What You Accomplished<a class="headerlink" href="#what-you-accomplished" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Installed Gazebo Harmonic simulator</li>
-<li>Installed all required dependencies</li>
-<li>Built ArduPilot Gazebo plugin from source</li>
-<li>Configured environment for plugin</li>
-<li>Connected SITL to Gazebo</li>
-<li>Launched drone in 3D environment</li>
-<li>Performed flight with realistic physics</li>
-<li>Learned Gazebo interface navigation</li>
-<li>Tested different simulation worlds</li>
-</ul>
-<hr />
-<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
-<p>Continue to <strong><a href="../1.6-first-mission/">1.6 First Autonomous Mission</a></strong> where we'll:</p>
-<ul>
-<li>Create waypoint mission file</li>
-<li>Load mission into SITL</li>
-<li>Execute autonomous flight in Gazebo</li>
-<li>Analyze flight logs</li>
-<li>Complete Phase 1 successfully</li>
-</ul>
-<hr />
-<h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
-<h3 id="q-gazebo-garden-vs-gazebo-harmonic">Q: Gazebo Garden vs Gazebo Harmonic?<a class="headerlink" href="#q-gazebo-garden-vs-gazebo-harmonic" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Both work with ArduPilot:</p>
-<ul>
-<li><strong>Harmonic</strong> (recommended) — Latest LTS release, best support</li>
-<li><strong>Garden</strong> — Older release, still supported</li>
-</ul>
-<p>Stick with Harmonic unless you have specific compatibility needs.</p>
-<hr />
-<h3 id="q-why-build-plugin-from-source-instead-of-using-packages">Q: Why build plugin from source instead of using packages?<a class="headerlink" href="#q-why-build-plugin-from-source-instead-of-using-packages" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> The ArduPilot Gazebo plugin isn't available in Ubuntu repositories. Building from source ensures you get the latest version with all features and bug fixes.</p>
-<hr />
-<h3 id="q-gazebo-is-very-slow-or-laggy">Q: Gazebo is very slow or laggy<a class="headerlink" href="#q-gazebo-is-very-slow-or-laggy" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Solutions:</p>
-<ul>
-<li>Close other applications</li>
-<li>Reduce Gazebo quality: Edit → Physics → Real time factor</li>
-<li>Use simpler worlds (iris_runway instead of warehouse)</li>
-<li>Allocate more RAM to VM (if using VM)</li>
-<li>Lower graphics settings</li>
-<li>Consider native Ubuntu instead of VM for better performance</li>
-</ul>
-<hr />
-<h3 id="q-can-i-use-gazebo-with-px4-instead-of-ardupilot">Q: Can I use Gazebo with PX4 instead of ArduPilot?<a class="headerlink" href="#q-can-i-use-gazebo-with-px4-instead-of-ardupilot" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Yes! Gazebo supports multiple autopilots. This tutorial focuses on ArduPilot, but Gazebo works with PX4, Betaflight, and others.</p>
-<hr />
-<h3 id="q-how-do-i-add-custom-models-to-gazebo">Q: How do I add custom models to Gazebo?<a class="headerlink" href="#q-how-do-i-add-custom-models-to-gazebo" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> Advanced topic — Place models in <code>~/simtofly_ws/ardupilot_gazebo/models/</code> and they'll be available. We'll cover custom models in advanced tutorials.</p>
-<hr />
-<h3 id="q-the-warehouse-world-wont-load">Q: The warehouse world won't load<a class="headerlink" href="#q-the-warehouse-world-wont-load" title="Permanent link">&para;</a></h3>
-<p><strong>A:</strong> This world downloads models from internet:</p>
-<ul>
-<li>Ensure stable internet connection</li>
-<li>First load takes 3-5 minutes (downloading models)</li>
-<li>Gazebo window may freeze — wait patiently</li>
-<li>Check terminal for download progress</li>
-<li>Cached after first load (faster next time)</li>
-</ul>
 <hr />
 <h2 id="troubleshooting-plugin-build">Troubleshooting Plugin Build<a class="headerlink" href="#troubleshooting-plugin-build" title="Permanent link">&para;</a></h2>
 <h3 id="error-could-not-find-opencv">Error: "Could not find OpenCV"<a class="headerlink" href="#error-could-not-find-opencv" title="Permanent link">&para;</a></h3>
@@ -2245,7 +1976,6 @@
 </span><span id="__span-32-3"><a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a>cmake<span class="w"> </span>..<span class="w"> </span>-DCMAKE_BUILD_TYPE<span class="o">=</span>RelWithDebInfo
 </span><span id="__span-32-4"><a id="__codelineno-32-4" name="__codelineno-32-4" href="#__codelineno-32-4"></a>make<span class="w"> </span>-j4
 </span></code></pre></div></p>
-<hr />
 <h3 id="error-could-not-find-gz-sim8">Error: "Could not find gz-sim8"<a class="headerlink" href="#error-could-not-find-gz-sim8" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Gazebo Harmonic not installed or dependencies missing.</p>
 <p><strong>Solution:</strong></p>
@@ -2272,7 +2002,6 @@
 </span></code></pre></div></p>
 </li>
 </ol>
-<hr />
 <h3 id="error-wrong-gazebo-version">Error: Wrong Gazebo Version<a class="headerlink" href="#error-wrong-gazebo-version" title="Permanent link">&para;</a></h3>
 <p><strong>Check installed version:</strong>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>dpkg<span class="w"> </span>-l<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>gz-sim
@@ -2286,25 +2015,13 @@
 </span></code></pre></div></p>
 <p>Then retry plugin build from "Install Dependencies" section.</p>
 <hr />
-<h3 id="build-is-very-slow">Build is Very Slow<a class="headerlink" href="#build-is-very-slow" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Limited CPU cores or VM with low resources.</p>
-<p><strong>Solutions:</strong></p>
-<ul>
-<li>Be patient (first build takes 5-10 minutes)</li>
-<li>Use fewer build threads: <code>make -j2</code> instead of <code>make -j4</code></li>
-<li>Close other applications</li>
-<li>Allocate more RAM/CPU to VM if applicable</li>
-<li>Subsequent builds will be much faster</li>
-</ul>
-<hr />
-<h2 id="additional-troubleshooting">Additional Troubleshooting<a class="headerlink" href="#additional-troubleshooting" title="Permanent link">&para;</a></h2>
+<h2 id="troubleshooting-gazebo-and-sitl">Troubleshooting Gazebo and SITL<a class="headerlink" href="#troubleshooting-gazebo-and-sitl" title="Permanent link">&para;</a></h2>
 <h3 id="gazebo-window-doesnt-open">Gazebo window doesn't open<a class="headerlink" href="#gazebo-window-doesnt-open" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Missing graphics libraries or GPU drivers</p>
 <p><strong>Solution:</strong>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>libgl1-mesa-glx<span class="w"> </span>libglu1-mesa<span class="w"> </span>-y
 </span></code></pre></div></p>
 <p>Restart computer, try again.</p>
-<hr />
 <h3 id="failed-to-load-plugin-in-gazebo">"Failed to load plugin" in Gazebo<a class="headerlink" href="#failed-to-load-plugin-in-gazebo" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Plugin not in Gazebo's search path or environment variables not set</p>
 <p><strong>Solution:</strong></p>
@@ -2325,17 +2042,16 @@
 <p><strong>Restart Gazebo</strong></p>
 </li>
 </ol>
-<hr />
 <h3 id="sitl-doesnt-connect-to-gazebo">SITL doesn't connect to Gazebo<a class="headerlink" href="#sitl-doesnt-connect-to-gazebo" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Gazebo not running, or wrong model specified</p>
 <p><strong>Solution:</strong></p>
+<p>The same steps fix a "JSON sensor timeout" error.</p>
 <ol>
 <li><strong>Start Gazebo first</strong> (Terminal 1) and wait for world to fully load</li>
 <li><strong>Then start SITL</strong> (Terminal 2)</li>
 <li><strong>Verify <code>-f gazebo-iris</code> flag is used</strong></li>
 <li><strong>Check for "Received sensor data from Gazebo" message</strong></li>
 </ol>
-<hr />
 <h3 id="could-not-find-iris_runwaysdf">"Could not find iris_runway.sdf"<a class="headerlink" href="#could-not-find-iris_runwaysdf" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> GZ_SIM_RESOURCE_PATH not set correctly</p>
 <p><strong>Solution:</strong>
@@ -2343,28 +2059,13 @@
 </span><span id="__span-41-2"><a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a><span class="nb">source</span><span class="w"> </span>~/.bashrc
 </span></code></pre></div></p>
 <p>Close and reopen terminal.</p>
-<hr />
-<h3 id="drone-falls-through-ground-in-gazebo">Drone falls through ground in Gazebo<a class="headerlink" href="#drone-falls-through-ground-in-gazebo" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> Physics not initialized properly or simulation running too fast</p>
-<p><strong>Solution:</strong></p>
+<h3 id="gazebo-is-slow">Gazebo is slow<a class="headerlink" href="#gazebo-is-slow" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Restart Gazebo</li>
-<li>Wait 2-3 seconds after Gazebo launches before starting SITL</li>
-<li>Check real-time factor is ~1.0 (not 10x or higher)</li>
-<li>Reduce system load (close other applications)</li>
+<li>Use <code>iris_runway.sdf</code>, not the warehouse world</li>
+<li>Close other applications</li>
+<li>Build with <code>make -j2</code> if the plugin build itself slows the computer</li>
+<li>In a VM, give it more RAM and CPU, or use native Ubuntu</li>
 </ul>
-<hr />
-<h3 id="json-sensor-timeout-error-in-sitl">"JSON sensor timeout" error in SITL<a class="headerlink" href="#json-sensor-timeout-error-in-sitl" title="Permanent link">&para;</a></h3>
-<p><strong>Cause:</strong> SITL can't receive data from Gazebo</p>
-<p><strong>Solution:</strong></p>
-<ol>
-<li><strong>Verify Gazebo is running first</strong> with drone model loaded</li>
-<li><strong>Check terminal for errors</strong> in Gazebo window</li>
-<li><strong>Restart both Gazebo and SITL</strong> in correct order:</li>
-<li>First: Gazebo (wait for full load)</li>
-<li>Second: SITL</li>
-</ol>
-<hr />
 <h3 id="gazebo-crashes-on-launch">Gazebo crashes on launch<a class="headerlink" href="#gazebo-crashes-on-launch" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> GPU/graphics driver issues (common in VMs)</p>
 <p><strong>Solution:</strong></p>
@@ -2411,6 +2112,9 @@
 
 
 
+
+  
+  
 
 
 

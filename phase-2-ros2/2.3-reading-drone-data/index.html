@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="Write a ROS2 Python node that reads position, heading, speed and battery from ArduPilot through MAVROS, with the QoS setting it needs.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -28,10 +28,12 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
+  
       
-        <title>2.3 Reading Drone Data - SimToFly</title>
+        <title>Read Drone Telemetry in ROS2 with Python and MAVROS - SimToFly</title>
       
     
+
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
@@ -61,6 +63,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="Read Drone Telemetry in ROS2 with Python and MAVROS">
+  <meta property="og:description" content="Write a ROS2 Python node that reads position, heading, speed and battery from ArduPilot through MAVROS, with the QoS setting it needs.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.3-reading-drone-data/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -80,7 +93,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#23-reading-drone-data" class="md-skip">
+        <a href="#23-read-drone-telemetry-in-ros2-with-python" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2.3 Reading Drone Data
+              Read Drone Telemetry in ROS2 with Python and MAVROS
             
           </span>
         </div>
@@ -1498,7 +1511,7 @@
   
 
 
-<h1 id="23-reading-drone-data">2.3 Reading Drone Data<a class="headerlink" href="#23-reading-drone-data" title="Permanent link">&para;</a></h1>
+<h1 id="23-read-drone-telemetry-in-ros2-with-python">2.3 Read Drone Telemetry in ROS2 with Python<a class="headerlink" href="#23-read-drone-telemetry-in-ros2-with-python" title="Permanent link">&para;</a></h1>
 <p>In 2.2 you read topics from the terminal. Now you write a Python node that reads them, so your own code knows where the drone is.</p>
 <p><strong>You will:</strong></p>
 <ul>
@@ -1758,6 +1771,9 @@
 
 
 
+
+  
+  
 
 
 

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete beginner-friendly guide from ArduPilot SITL simulation to real  drone flight with ROS2, MAVROS, and Gazebo">
+        <meta name="description" content="SimToFly is an open-source, step-by-step ArduPilot and ROS2 tutorial: SITL, MAVProxy, Gazebo Harmonic, MAVROS, Python flight control, missions and RViz on Ubuntu 22.04.">
       
       
         <meta name="author" content="Sidharth Mohan Nair">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
-      
-        <title>SimToFly</title>
-      
-    
+  <title>SimToFly: ArduPilot and ROS2 Drone Tutorial</title>
+
     
       <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
       
@@ -59,6 +57,17 @@
 
     
     
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SimToFly">
+  <meta property="og:title" content="SimToFly: ArduPilot and ROS2 Drone Tutorial">
+  <meta property="og:description" content="SimToFly is an open-source, step-by-step ArduPilot and ROS2 tutorial: SITL, MAVProxy, Gazebo Harmonic, MAVROS, Python flight control, missions and RViz on Ubuntu 22.04.">
+  <meta property="og:url" content="https://simtofly.github.io/simtofly-guide/">
+  <meta property="og:image" content="https://simtofly.github.io/simtofly-guide/phase-2-ros2/images/2.6_rviz_live.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   </head>
   
   
@@ -78,7 +87,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#simtofly-drone-autonomy-guide" class="md-skip">
+        <a href="#simtofly-ardupilot-and-ros2-drone-tutorial" class="md-skip">
           Skip to content
         </a>
       
@@ -111,7 +120,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Home
+              SimToFly: ArduPilot and ROS2 Drone Tutorial
             
           </span>
         </div>
@@ -508,17 +517,6 @@
     <span class="md-ellipsis">
       
         Getting Started
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#features" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Features
       
     </span>
   </a>
@@ -1445,17 +1443,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#features" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Features
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#community-support" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1513,14 +1500,12 @@
   
 
 
-<h1 id="simtofly-drone-autonomy-guide">SimToFly - Drone Autonomy Guide<a class="headerlink" href="#simtofly-drone-autonomy-guide" title="Permanent link">&para;</a></h1>
-<p><strong>From Simulation to Flight</strong></p>
-<p>Complete tutorials for autonomous drones with ROS2 and ArduPilot.</p>
+<h1 id="simtofly-ardupilot-and-ros2-drone-tutorial">SimToFly: ArduPilot and ROS2 Drone Tutorial<a class="headerlink" href="#simtofly-ardupilot-and-ros2-drone-tutorial" title="Permanent link">&para;</a></h1>
+<p>Fly a drone with your own Python code. Start in simulation with <strong>ArduPilot SITL</strong> and <strong>Gazebo Harmonic</strong>, then control it from <strong>ROS2 Humble</strong> through <strong>MAVROS</strong>. Open source, step by step, and no drone needed for Phases 1 and 2.</p>
 <p><a class="md-button md-button--primary" href="phase-1-simulation/">Start Phase 1 →</a>
 <a class="md-button" href="https://github.com/simtofly/simtofly-guide">View on GitHub</a></p>
 <hr />
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
-<p>Learn autonomous drone development from simulation to real hardware using modern robotics tools.</p>
 <p><strong>What you'll learn:</strong></p>
 <ul>
 <li>ArduPilot SITL simulation and Gazebo Harmonic 3D visualization</li>
@@ -1537,8 +1522,8 @@
 </ul>
 <hr />
 <h2 id="tutorial-phases">Tutorial Phases<a class="headerlink" href="#tutorial-phases" title="Permanent link">&para;</a></h2>
-<h3 id="phase-1-simulation-mastery">Phase 1: Simulation Mastery<a class="headerlink" href="#phase-1-simulation-mastery" title="Permanent link">&para;</a></h3>
-<p>Master drone fundamentals in safe virtual environment.</p>
+<h3 id="phase-1-ardupilot-sitl-and-gazebo">Phase 1: ArduPilot SITL and Gazebo<a class="headerlink" href="#phase-1-ardupilot-sitl-and-gazebo" title="Permanent link">&para;</a></h3>
+<p>Install the simulator and fly your first mission.</p>
 <p><strong>Content:</strong></p>
 <ul>
 <li>Prerequisites and environment setup</li>
@@ -1551,8 +1536,8 @@
 <strong>Time:</strong> 4-6 hours<br />
 <strong>Start:</strong> <a href="phase-1-simulation/">Phase 1 Overview</a></p>
 <hr />
-<h3 id="phase-2-ros2-integration">Phase 2: ROS2 Integration<a class="headerlink" href="#phase-2-ros2-integration" title="Permanent link">&para;</a></h3>
-<p>Connect ArduPilot to Robot Operating System.</p>
+<h3 id="phase-2-ros2-and-mavros">Phase 2: ROS2 and MAVROS<a class="headerlink" href="#phase-2-ros2-and-mavros" title="Permanent link">&para;</a></h3>
+<p>Control the same drone from your own ROS2 code.</p>
 <p><strong>Content:</strong></p>
 <ul>
 <li>ROS2 Humble installation and core concepts</li>
@@ -1657,29 +1642,6 @@
 </ol>
 <p><a class="md-button md-button--primary" href="phase-1-simulation/">Begin Phase 1 Now →</a></p>
 <hr />
-<h2 id="features">Features<a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
-<p><strong>Beginner-Friendly:</strong></p>
-<ul>
-<li>Assumes zero prior knowledge</li>
-<li>Step-by-step instructions with verification</li>
-<li>Comprehensive troubleshooting sections</li>
-<li>Video demonstrations for complex procedures</li>
-</ul>
-<p><strong>Complete Workflow:</strong></p>
-<ul>
-<li>Starts in simulation, with real hardware planned</li>
-<li>Modern stack (ROS2, not ROS1)</li>
-<li>Every flight tested in ArduPilot SITL</li>
-<li>Safety-first approach</li>
-</ul>
-<p><strong>Actively Maintained:</strong></p>
-<ul>
-<li>Regular updates and improvements</li>
-<li>Community-driven development</li>
-<li>Responsive issue tracking</li>
-<li>New content added regularly</li>
-</ul>
-<hr />
 <h2 id="community-support">Community &amp; Support<a class="headerlink" href="#community-support" title="Permanent link">&para;</a></h2>
 <h3 id="get-help">Get Help<a class="headerlink" href="#get-help" title="Permanent link">&para;</a></h3>
 <ul>
@@ -1704,15 +1666,6 @@
 <hr />
 <h2 id="about">About<a class="headerlink" href="#about" title="Permanent link">&para;</a></h2>
 <p><strong>Author:</strong> <a href="https://github.com/sidharthmohannair">Sidharth Mohan Nair</a></p>
-<p><strong>Mission:</strong> Make drone autonomy accessible to everyone, from complete beginners to experienced developers.</p>
-<p><strong>Project Goals:</strong></p>
-<ul>
-<li>Provide complete learning path from simulation to hardware</li>
-<li>Use modern, industry-standard tools</li>
-<li>Test every tutorial before publishing it</li>
-<li>Maintain beginner-friendly approach</li>
-<li>Build active learning community</li>
-</ul>
 <p><strong>License:</strong> MIT — Free to use for personal and commercial projects</p>
 <hr />
 <h2 id="acknowledgments">Acknowledgments<a class="headerlink" href="#acknowledgments" title="Permanent link">&para;</a></h2>
@@ -1724,17 +1677,15 @@
 <li>Open-source robotics community</li>
 </ul>
 <p>Special thanks to everyone who contributes to open-source drone software.</p>
-<hr />
-<p align="center">
-  <b>Ready to begin?</b><br>
-  <a href="phase-1-simulation/">Start Your Drone Autonomy Journey →</a>
-</p>
 
 
 
 
 
 
+
+  
+  
 
 
 
@@ -1765,13 +1716,13 @@
         
         
           
-          <a href="phase-1-simulation/" class="md-footer__link md-footer__link--next" aria-label="Next: Phase 1: Simulation Mastery">
+          <a href="phase-1-simulation/" class="md-footer__link md-footer__link--next" aria-label="Next: ArduPilot SITL and Gazebo Harmonic Tutorial">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Phase 1: Simulation Mastery
+                ArduPilot SITL and Gazebo Harmonic Tutorial
               </div>
             </div>
             <div class="md-footer__button md-icon">

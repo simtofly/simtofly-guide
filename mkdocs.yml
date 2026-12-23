@@ -126,6 +126,9 @@ nav:
   - Phase 4 - Hardware:
     - phase-4-hardware/README.md
 
+  - Troubleshooting:
+    - Drone Arms but Won't Take Off: troubleshooting/drone-arms-but-wont-take-off.md
+
   - Appendix:
     - Ubuntu Installation: appendix/ubuntu-install.md
     - Terminal Customization: appendix/terminal-customization.md  

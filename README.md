@@ -29,7 +29,7 @@
 
 Fly a drone with your own Python code. Start in simulation with ArduPilot SITL and Gazebo Harmonic, then control it from ROS2 Humble through MAVROS. No drone needed for Phases 1 and 2.
 
-**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/)
+**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/) • [Drone arms but won't take off](https://simtofly.github.io/simtofly-guide/troubleshooting/drone-arms-but-wont-take-off/)
 
 **Who this is for:**
 - Beginners with no prior ROS or ArduPilot experience
@@ -181,6 +181,7 @@ simtofly-guide/
 │   ├── phase-2-ros2/            # ROS2 integration guides
 │   ├── phase-3-companion/       # Raspberry Pi setup
 │   ├── phase-4-hardware/        # Real drone deployment
+│   ├── troubleshooting/         # Fixes for common problems
 │   ├── appendix/                # Ubuntu install, terminal setup
 │   └── images/                  # Logos and shared assets
 ├── CHANGELOG.md                 # What changed and when

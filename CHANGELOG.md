@@ -15,6 +15,7 @@
 - README and home page shortened
 - Video of the ROS2 mission added to 2.6, the home page and the README
 - Pictures added to Phase 1 on the home page and in the README; new picture for link previews
+- New Troubleshooting section with the first page: drone arms but won't take off from ROS2, each case tested in SITL
 
 ## 2026-12-23 – Phase 2: 2.1 updated; 2.2 to 2.7 added
 

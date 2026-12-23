@@ -168,6 +168,7 @@ Phases 1 and 2 are tested in simulation on:
 
 ### Get Help
 
+- **Common problem:** [Drone arms but won't take off from ROS2](troubleshooting/drone-arms-but-wont-take-off.md)
 - **Questions and bug reports:** [GitHub Issues](https://github.com/simtofly/simtofly-guide/issues)
 
 ### Contribute

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4a5568"/>
+    </marker>
+    <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3182ce"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="500" fill="#f7fafc"/>
+  
+  <!-- Title -->
+  <text x="400" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1a202c">MAVROS Architecture</text>
+  <text x="400" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#718096">ROS2 to ArduPilot Communication</text>
+  
+  <!-- SITL Box -->
+  <rect x="80" y="120" width="160" height="100" rx="8" fill="#e53e3e" filter="url(#shadow)"/>
+  <rect x="80" y="120" width="160" height="30" rx="8" fill="#c53030"/>
+  <rect x="80" y="142" width="160" height="78" fill="#e53e3e"/>
+  <text x="160" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">SITL</text>
+  <text x="160" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white">ArduPilot</text>
+  <text x="160" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white">Flight Controller</text>
+  <text x="160" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#fed7d7">MAVProxy sends to UDP 14550</text>
+  
+  <!-- Gazebo Box (Optional) -->
+  <rect x="80" y="260" width="160" height="80" rx="8" fill="#ed8936" filter="url(#shadow)" stroke="#dd6b20" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="160" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">Gazebo</text>
+  <text x="160" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white">3D Simulation</text>
+  <text x="160" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#feebc8">(Optional)</text>
+  
+  <!-- MAVROS Box -->
+  <rect x="320" y="140" width="160" height="100" rx="8" fill="#3182ce" filter="url(#shadow)"/>
+  <rect x="320" y="140" width="160" height="30" rx="8" fill="#2b6cb0"/>
+  <rect x="320" y="162" width="160" height="78" fill="#3182ce"/>
+  <text x="400" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">MAVROS</text>
+  <text x="400" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white">ROS2 Node</text>
+  <text x="400" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white">MAVLink ↔ ROS2</text>
+  <text x="400" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#bee3f8">Bridge</text>
+  
+  <!-- Connection: SITL to MAVROS -->
+  <line x1="244" y1="195" x2="314" y2="195" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="316" y1="205" x2="246" y2="205" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="245" y="164" width="70" height="22" rx="4" fill="#edf2f7"/>
+  <text x="280" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#4a5568">MAVLink</text>
+  
+  <!-- Connection: SITL to Gazebo -->
+  <line x1="160" y1="220" x2="160" y2="252" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)" stroke-dasharray="5,3"/>
+  <line x1="168" y1="252" x2="168" y2="220" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)" stroke-dasharray="5,3"/>
+  <text x="185" y="238" font-family="Arial, sans-serif" font-size="9" fill="#718096">Plugin</text>
+  
+  <!-- ROS2 Topics/Services Label -->
+  <rect x="520" y="100" width="240" height="30" rx="4" fill="#48bb78"/>
+  <text x="640" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">ROS2 Topics &amp; Services</text>
+  
+  <!-- Topic arrows from MAVROS -->
+  <line x1="480" y1="170" x2="550" y2="170" stroke="#3182ce" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+  <line x1="480" y1="190" x2="550" y2="190" stroke="#3182ce" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+  <line x1="480" y1="210" x2="550" y2="210" stroke="#3182ce" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+  
+  <!-- Your Nodes Box -->
+  <rect x="560" y="150" width="180" height="90" rx="8" fill="#48bb78" filter="url(#shadow)"/>
+  <rect x="560" y="150" width="180" height="28" rx="8" fill="#38a169"/>
+  <rect x="560" y="170" width="180" height="70" fill="#48bb78"/>
+  <text x="650" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">Your ROS2 Nodes</text>
+  <text x="650" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="white">• telemetry_node.py</text>
+  <text x="650" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="white">• flight_control.py</text>
+  <text x="650" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="white">• mission_node.py</text>
+  
+  <!-- RViz Box -->
+  <rect x="560" y="260" width="85" height="70" rx="8" fill="#805ad5" filter="url(#shadow)"/>
+  <text x="602" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">RViz</text>
+  <text x="602" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#e9d8fd">Visualize</text>
+  
+  <!-- rosbag Box -->
+  <rect x="655" y="260" width="85" height="70" rx="8" fill="#d69e2e" filter="url(#shadow)"/>
+  <text x="697" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">rosbag</text>
+  <text x="697" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fefcbf">Record</text>
+  
+  <!-- Arrows to RViz and rosbag -->
+  <line x1="600" y1="240" x2="600" y2="252" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="700" y1="240" x2="700" y2="252" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- Key Topics List -->
+  <rect x="80" y="370" width="640" height="110" rx="8" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="100" y="395" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d3748">Key MAVROS topics (blue) and services (green):</text>
+  
+  <text x="100" y="420" font-family="monospace" font-size="10" fill="#3182ce">/mavros/state</text>
+  <text x="300" y="420" font-family="Arial, sans-serif" font-size="10" fill="#718096">→ Armed, mode, connected</text>
+  
+  <text x="100" y="438" font-family="monospace" font-size="10" fill="#3182ce">/mavros/local_position/pose</text>
+  <text x="300" y="438" font-family="Arial, sans-serif" font-size="10" fill="#718096">→ Position (x, y, z)</text>
+  
+  <text x="100" y="456" font-family="monospace" font-size="10" fill="#3182ce">/mavros/setpoint_position/local</text>
+  <text x="300" y="456" font-family="Arial, sans-serif" font-size="10" fill="#718096">→ Command position</text>
+  
+  <text x="460" y="420" font-family="monospace" font-size="10" fill="#38a169">/mavros/cmd/arming</text>
+  <text x="620" y="420" font-family="Arial, sans-serif" font-size="10" fill="#718096">→ Arm/Disarm</text>
+  
+  <text x="460" y="438" font-family="monospace" font-size="10" fill="#38a169">/mavros/set_mode</text>
+  <text x="620" y="438" font-family="Arial, sans-serif" font-size="10" fill="#718096">→ Flight mode</text>
+  
+  <text x="460" y="456" font-family="monospace" font-size="10" fill="#38a169">/mavros/cmd/takeoff</text>
+  <text x="620" y="456" font-family="Arial, sans-serif" font-size="10" fill="#718096">→ Takeoff</text>
+</svg>

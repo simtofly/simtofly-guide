@@ -2,6 +2,19 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-23 – Phase 2: 2.1 updated; 2.2 to 2.7 added
+
+MAVROS steps tested in SITL with ArduCopter 4.5.7 and MAVROS 2.14.0.
+
+- 2.1: explanations use drone examples; `ros2 --version` replaced (it does not exist); real node names and `colcon build` output; repository key fix matches the install step; diagram titles no longer overlap
+- 2.2: new MAVROS setup tutorial with outputs from a real run
+- 2.3: first ROS2 package and telemetry node, with the QoS setting MAVROS needs
+- 2.4: flight control node (arm, takeoff, three points, land, safe stop with Ctrl+C), flown in SITL
+- 2.5: mission node with a YAML file, file check and low battery return, flown in SITL
+- 2.6: path, waypoint markers, RViz settings and launch file
+- 2.7: recording, replay and CSV export
+- 2.1 to 2.7 added to the website menu
+
 ## 2026-12-23 – Phase 1 corrections
 
 Flight behaviour re-tested in SITL with ArduCopter 4.5.7.

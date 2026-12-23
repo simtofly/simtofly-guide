@@ -131,11 +131,14 @@ After completing Phase 2:
     │       │   ├── flight_control.py
     │       │   ├── mission_node.py
     │       │   ├── path_publisher.py
-    │       │   └── waypoint_markers.py
+    │       │   ├── waypoint_markers.py
+    │       │   └── bag_to_csv.py
     │       ├── config/
     │       │   └── mission.yaml
-    │       └── rviz/
-    │           └── drone.rviz
+    │       ├── rviz/
+    │       │   └── drone.rviz
+    │       └── launch/
+    │           └── view.launch.py
     ├── build/
     ├── install/
     └── log/

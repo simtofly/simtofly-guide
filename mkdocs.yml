@@ -111,6 +111,13 @@ nav:
   
   - Phase 2 - ROS2:
     - phase-2-ros2/README.md
+    - 2.1 ROS2 Installation: phase-2-ros2/2.1-ros2-installation.md
+    - 2.2 MAVROS Setup: phase-2-ros2/2.2-mavros-setup.md
+    - 2.3 Reading Drone Data: phase-2-ros2/2.3-reading-drone-data.md
+    - 2.4 Controlling the Drone: phase-2-ros2/2.4-controlling-drone.md
+    - 2.5 Autonomous Mission: phase-2-ros2/2.5-autonomous-mission.md
+    - 2.6 RViz Visualization: phase-2-ros2/2.6-rviz-visualization.md
+    - 2.7 Recording and Replay: phase-2-ros2/2.7-recording-replay.md
   
   - Phase 3 - Companion:
     - phase-3-companion/README.md

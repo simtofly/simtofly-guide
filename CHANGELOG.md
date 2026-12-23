@@ -15,6 +15,8 @@ MAVROS steps tested in SITL with ArduCopter 4.5.7 and MAVROS 2.14.0.
 - 2.7: recording, replay and CSV export
 - Screenshots added to 2.1 to 2.7, taken while following the pages step by step with `sim_vehicle.py`, map and console
 - 1.6: mission screenshots retaken with the corrected file
+- README and home page: Phase 2 marked complete, old dates removed, untested hardware claims removed
+- Bullet lists that showed as one paragraph on the website fixed on all pages; broken links fixed
 - 2.1 to 2.7 added to the website menu
 
 ## 2026-12-23 – Phase 1 corrections

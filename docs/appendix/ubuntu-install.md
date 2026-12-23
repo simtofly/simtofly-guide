@@ -254,6 +254,7 @@ Description: Clean Ubuntu 22.04 before SimToFly setup
 - Keep existing OS
 
 **Cons:**
+
 - Requires disk partitioning (some risk)
 - More complex setup
 

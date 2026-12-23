@@ -62,7 +62,7 @@ Before starting Phase 2:
 | [2.6](2.6-rviz-visualization.md) | RViz Visualization | 45 min |
 | [2.7](2.7-recording-replay.md) | Recording and Replay | 45 min |
 
-**Total time:** 8-10 hours
+**Total time:** 7-8 hours
 
 ---
 

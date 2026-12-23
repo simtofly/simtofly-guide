@@ -14,12 +14,14 @@ Complete tutorials for autonomous drones with ROS2 and ArduPilot.
 Learn autonomous drone development from simulation to real hardware using modern robotics tools.
 
 **What you'll learn:**
+
 - ArduPilot SITL simulation and Gazebo Harmonic 3D visualization
 - ROS2 integration with MAVROS for advanced control
-- Companion computer setup on Raspberry Pi
-- Complete hardware deployment and real flight testing
+- Companion computer setup on Raspberry Pi *(planned)*
+- Hardware deployment and real flight testing *(planned)*
 
 **Who this is for:**
+
 - Beginners with no prior ROS or ArduPilot experience
 - Students learning autonomous drone systems
 - Developers building drone applications
@@ -34,14 +36,15 @@ Learn autonomous drone development from simulation to real hardware using modern
 Master drone fundamentals in safe virtual environment.
 
 **Content:**
+
 - Prerequisites and environment setup
 - ArduPilot SITL installation
 - MAVProxy command-line control
 - Gazebo Harmonic 3D simulation
 - First autonomous waypoint mission
 
-**Status:** ✅ Complete  
-**Time:** 6-8 hours  
+**Status:** Complete  
+**Time:** 4-6 hours  
 **Start:** [Phase 1 Overview](phase-1-simulation/README.md)
 
 ---
@@ -51,14 +54,20 @@ Master drone fundamentals in safe virtual environment.
 Connect ArduPilot to Robot Operating System.
 
 **Content:**
-- ROS2 Humble installation
-- MAVROS setup and configuration
-- Topics, services, and messages
-- Custom ROS2 control nodes
-- Autonomous missions via ROS2
 
-**Status:** 🚧 In Development  
-**Expected:** February 2026
+- ROS2 Humble installation and core concepts
+- MAVROS setup: connect ROS2 to ArduPilot
+- Telemetry node: position, heading, speed, battery
+- Flight control node: arm, take off, fly to points, land
+- Missions from a YAML file, with low battery return
+- RViz 3D view of the drone, path and waypoints
+- Flight recording, replay and CSV export
+
+**Status:** Complete  
+**Time:** 7-8 hours  
+**Start:** [Phase 2 Overview](phase-2-ros2/README.md)
+
+![RViz showing the drone, its path and the mission waypoints](phase-2-ros2/images/2.6_rviz_live.png)
 
 ---
 
@@ -67,14 +76,14 @@ Connect ArduPilot to Robot Operating System.
 Deploy ROS2 on Raspberry Pi for onboard processing.
 
 **Content:**
+
 - Raspberry Pi configuration
 - Serial connection to flight controller
 - ROS2 node deployment
 - Hardware-in-the-loop testing
 - Network communication
 
-**Status:** 📋 Planned  
-**Expected:** March 2026
+**Status:** Planned
 
 ---
 
@@ -83,14 +92,14 @@ Deploy ROS2 on Raspberry Pi for onboard processing.
 Deploy complete system on actual drone.
 
 **Content:**
+
 - Hardware assembly and wiring
 - Pre-flight safety procedures
 - Ground testing
 - First real flight test
 - Complete mission deployment
 
-**Status:** 📋 Planned  
-**Expected:** April 2026
+**Status:** Planned
 
 ---
 
@@ -107,20 +116,22 @@ Deploy complete system on actual drone.
 
 ## Verified System
 
-All tutorials tested on real hardware:
+Phases 1 and 2 are tested in simulation on:
 
 **Software:**
+
 - Ubuntu 22.04 LTS
 - ArduPilot Copter 4.5.7
-- ROS2 Humble
+- ROS2 Humble with MAVROS 2.14
 - Gazebo Harmonic
 - MAVProxy 1.8+
 
-**Hardware (Phase 4):**
+**Planned hardware (Phases 3 and 4):**
+
 - Flight Controller: Cube Orange / Pixhawk 6X
 - Companion Computer: Raspberry Pi 4 (4GB+)
 
-**Last verified:** December 2025
+**Last tested:** December 2026 (Gazebo section 1.5: December 2025)
 
 ---
 
@@ -149,18 +160,21 @@ All tutorials tested on real hardware:
 ## Features
 
 **Beginner-Friendly:**
+
 - Assumes zero prior knowledge
 - Step-by-step instructions with verification
 - Comprehensive troubleshooting sections
 - Video demonstrations for complex procedures
 
 **Complete Workflow:**
-- Covers simulation through real hardware
+
+- Starts in simulation, with real hardware planned
 - Modern stack (ROS2, not ROS1)
-- Verified on actual drones
+- Every flight tested in ArduPilot SITL
 - Safety-first approach
 
 **Actively Maintained:**
+
 - Regular updates and improvements
 - Community-driven development
 - Responsive issue tracking
@@ -172,9 +186,7 @@ All tutorials tested on real hardware:
 
 ### Get Help
 
-- **Questions:** [GitHub Discussions](https://github.com/simtofly/simtofly-guide/discussions)
-- **Bug Reports:** [GitHub Issues](https://github.com/simtofly/simtofly-guide/issues)
-- **Live Chat:** Coming soon
+- **Questions and bug reports:** [GitHub Issues](https://github.com/simtofly/simtofly-guide/issues)
 
 ### Contribute
 
@@ -190,7 +202,7 @@ We welcome contributions:
 
 ### Stay Connected
 
-- ⭐ [Star on GitHub](https://github.com/simtofly/simtofly-guide)
+- [Star on GitHub](https://github.com/simtofly/simtofly-guide)
 - Watch for updates
 - Follow [@sidharthmohannair](https://github.com/sidharthmohannair)
 
@@ -203,9 +215,10 @@ We welcome contributions:
 **Mission:** Make drone autonomy accessible to everyone, from complete beginners to experienced developers.
 
 **Project Goals:**
+
 - Provide complete learning path from simulation to hardware
 - Use modern, industry-standard tools
-- Verify all content on real hardware
+- Test every tutorial before publishing it
 - Maintain beginner-friendly approach
 - Build active learning community
 
@@ -228,5 +241,5 @@ Special thanks to everyone who contributes to open-source drone software.
 
 <p align="center">
   <b>Ready to begin?</b><br>
-  <a href="phase-1-simulation/README.md">Start Your Drone Autonomy Journey →</a>
+  <a href="phase-1-simulation/">Start Your Drone Autonomy Journey →</a>
 </p>

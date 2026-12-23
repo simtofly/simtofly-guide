@@ -29,7 +29,7 @@ Before starting Phase 1:
 
 - [ ] Ubuntu 22.04 installed (native or VM)
 - [ ] 8GB RAM minimum (16GB recommended)
-- [ ] 25GB free disk space
+- [ ] 30GB free disk space
 - [ ] Stable internet connection
 - [ ] Basic terminal/command-line comfort
 
@@ -115,6 +115,7 @@ By the end of Phase 1, you will:
 ## Need Help?
 
 If you get stuck:
+
 1. Check the troubleshooting section in each tutorial
 2. Search [existing issues](https://github.com/simtofly/simtofly-guide/issues)
 3. [Open a new issue](https://github.com/simtofly/simtofly-guide/issues/new) with:

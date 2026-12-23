@@ -71,6 +71,8 @@ Install the simulator and fly your first mission.
 **Time:** 4-6 hours  
 **Start:** [Phase 1 Documentation](docs/phase-1-simulation/README.md)
 
+![Gazebo warehouse with the simulated drone flying, next to the MAVProxy map and console](docs/phase-1-simulation/images/1.5_gz_with_SITL_warehouse.png)
+
 ---
 
 ### Phase 2: ROS2 and MAVROS
@@ -88,7 +90,8 @@ Control the same drone from your own ROS2 code.
 
 **Status:** Complete  
 **Time:** 7-8 hours  
-**Start:** [Phase 2 Documentation](docs/phase-2-ros2/README.md)
+**Start:** [Phase 2 Documentation](docs/phase-2-ros2/README.md)  
+**Video:** [Drone mission from ROS2 in RViz](https://youtu.be/1zVx3vvcC4A)
 
 ![RViz showing the drone, its path and the mission waypoints](docs/phase-2-ros2/images/2.6_rviz_live.png)
 

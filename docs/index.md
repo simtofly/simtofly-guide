@@ -10,6 +10,10 @@ Fly a drone with your own Python code. Start in simulation with **ArduPilot SITL
 [Start Phase 1 →](phase-1-simulation/README.md){ .md-button .md-button--primary }
 [View on GitHub](https://github.com/simtofly/simtofly-guide){ .md-button }
 
+[![Video: a simulated ArduPilot drone flies a mission from ROS2, shown in RViz](images/simtofly_ros2_mission_video.png)](https://youtu.be/1zVx3vvcC4A)
+
+*Watch the drone fly a mission from ROS2. You build this in Phase 2.*
+
 ---
 
 ## Overview
@@ -47,6 +51,8 @@ Install the simulator and fly your first mission.
 **Status:** Complete  
 **Time:** 4-6 hours  
 **Start:** [Phase 1 Overview](phase-1-simulation/README.md)
+
+![Gazebo warehouse with the simulated drone flying, next to the MAVProxy map and console](phase-1-simulation/images/1.5_gz_with_SITL_warehouse.png)
 
 ---
 

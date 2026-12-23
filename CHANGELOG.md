@@ -13,6 +13,8 @@
 - Every page has its own search title and description; page addresses are unchanged
 - Link previews with title and picture added for shared pages
 - README and home page shortened
+- Video of the ROS2 mission added to 2.6, the home page and the README
+- Pictures added to Phase 1 on the home page and in the README; new picture for link previews
 
 ## 2026-12-23 – Phase 2: 2.1 updated; 2.2 to 2.7 added
 

@@ -22,7 +22,7 @@
   <rect x="40" y="80" width="340" height="160" rx="8" fill="white" stroke="#3182ce" stroke-width="2" filter="url(#shadow)"/>
   <rect x="40" y="80" width="340" height="35" rx="8" fill="#3182ce"/>
   <rect x="40" y="107" width="340" height="133" fill="white" rx="0 0 8 8"/>
-  <text x="210" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">TOPICS — Data Streams</text>
+  <text x="210" y="99" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">TOPICS — Data Streams</text>
   
   <!-- Topic diagram -->
   <rect x="60" y="130" width="80" height="40" rx="6" fill="#48bb78"/>
@@ -45,7 +45,7 @@
   <rect x="420" y="80" width="340" height="160" rx="8" fill="white" stroke="#38a169" stroke-width="2" filter="url(#shadow)"/>
   <rect x="420" y="80" width="340" height="35" rx="8" fill="#38a169"/>
   <rect x="420" y="107" width="340" height="133" fill="white" rx="0 0 8 8"/>
-  <text x="590" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">SERVICES — Request/Response</text>
+  <text x="590" y="99" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">SERVICES — Request/Response</text>
   
   <!-- Service diagram -->
   <rect x="440" y="130" width="80" height="40" rx="6" fill="#48bb78"/>
@@ -74,7 +74,7 @@
   <rect x="40" y="260" width="340" height="160" rx="8" fill="white" stroke="#805ad5" stroke-width="2" filter="url(#shadow)"/>
   <rect x="40" y="260" width="340" height="35" rx="8" fill="#805ad5"/>
   <rect x="40" y="287" width="340" height="133" fill="white" rx="0 0 8 8"/>
-  <text x="210" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">NODES — Programs</text>
+  <text x="210" y="279" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">NODES — Programs</text>
   
   <!-- Node boxes -->
   <rect x="60" y="310" width="90" height="50" rx="6" fill="#ebf4ff" stroke="#805ad5" stroke-width="1"/>
@@ -97,7 +97,7 @@
   <rect x="420" y="260" width="340" height="160" rx="8" fill="white" stroke="#d69e2e" stroke-width="2" filter="url(#shadow)"/>
   <rect x="420" y="260" width="340" height="35" rx="8" fill="#d69e2e"/>
   <rect x="420" y="287" width="340" height="133" fill="white" rx="0 0 8 8"/>
-  <text x="590" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">MESSAGES — Data Format</text>
+  <text x="590" y="279" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">MESSAGES — Data Format</text>
   
   <!-- Message example -->
   <rect x="440" y="305" width="300" height="95" rx="4" fill="#fffff0" stroke="#d69e2e" stroke-width="1"/>

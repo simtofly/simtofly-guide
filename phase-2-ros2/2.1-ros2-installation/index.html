@@ -15,6 +15,10 @@
         <link rel="canonical" href="https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.1-ros2-installation/">
       
       
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../2.2-mavros-setup/">
       
       
         
@@ -25,7 +29,7 @@
     
     
       
-        <title>2.1 ROS2 Installation and Core Concepts - SimToFly</title>
+        <title>2.1 ROS2 Installation - SimToFly</title>
       
     
     
@@ -109,7 +113,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2.1 ROS2 Installation and Core Concepts
+              2.1 ROS2 Installation
             
           </span>
         </div>
@@ -261,10 +265,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../" class="md-tabs__link">
           
   
@@ -674,6 +680,8 @@
       
   
   
+    
+  
   
   
     
@@ -683,20 +691,37 @@
           
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
+      
+        
+        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -717,9 +742,14 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
@@ -730,6 +760,425 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.1 ROS2 Installation
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.1 ROS2 Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-learn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You'll Learn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-ros2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is ROS2?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#install-ros2-humble" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install ROS2 Humble
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sudo-apt-update-sudo-apt-install-curl-y-export-ros_apt_source_versioncurl-s-httpsapigithubcomreposros-infrastructureros-apt-sourcereleaseslatest-grep-f-tag_name-awk-f-print-4-curl-l-o-tmpros2-apt-sourcedeb-httpsgithubcomros-infrastructureros-apt-sourcereleasesdownloadros_apt_source_versionros2-apt-source_ros_apt_source_version-etcos-release-echo-ubuntu_codename-version_codename_alldeb-sudo-dpkg-i-tmpros2-apt-sourcedeb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sudo apt update &amp;&amp; sudo apt install curl -y export ROS_APT_SOURCE_VERSION=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F &quot;tag_name&quot; | awk -F\&quot; &#39;{print $4}&#39;) curl -L -o /tmp/ros2-apt-source.deb &quot;https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.$(. /etc/os-release &amp;&amp; echo ${UBUNTU_CODENAME:-${VERSION_CODENAME}})_all.deb&quot; sudo dpkg -i /tmp/ros2-apt-source.deb
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#test-some-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Test some examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ros2-core-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ROS2 Core Concepts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ros2-workspaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ROS2 Workspaces
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#set-up-your-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set Up Your Workspace
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#essential-cli-tools-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Essential CLI Tools Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verification Checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-accomplished" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What You Accomplished
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's Next
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#additional-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Additional Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.2-mavros-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.2 MAVROS Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.3-reading-drone-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.3 Reading Drone Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.4-controlling-drone/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.4 Controlling the Drone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.5-autonomous-mission/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.5 Autonomous Mission
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.6-rviz-visualization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.6 RViz Visualization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2.7-recording-replay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.7 Recording and Replay
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -1280,11 +1729,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Think of it this way:</strong></p>
-<ul>
-<li>Ubuntu = The foundation of your house</li>
-<li>ROS2 = The electrical wiring that connects all rooms</li>
-</ul>
+<p>On your laptop, Ubuntu runs the programs. ROS2 gives those programs a standard way to exchange data, for example the drone position or an arm command.</p>
 <hr />
 <h3 id="why-ros2-for-drones">Why ROS2 for Drones?<a class="headerlink" href="#why-ros2-for-drones" title="Permanent link">&para;</a></h3>
 <p>In Phase 1, you controlled drones through MAVProxy commands:</p>
@@ -1305,7 +1750,6 @@
 <li><strong>Modular</strong> — Each component is independent, easy to swap</li>
 <li><strong>Standardized</strong> — Same patterns work for drones, arms, cars</li>
 <li><strong>Ecosystem</strong> — Thousands of ready-made packages</li>
-<li><strong>Industry standard</strong> — Used by NASA, Amazon, Boston Dynamics</li>
 </ul>
 <hr />
 <h3 id="why-ros2-not-ros1">Why ROS2, Not ROS1?<a class="headerlink" href="#why-ros2-not-ros1" title="Permanent link">&para;</a></h3>
@@ -1437,6 +1881,7 @@
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>ros2<span class="w"> </span>run<span class="w"> </span>demo_nodes_cpp<span class="w"> </span>listener
 </span></code></pre></div></p>
 <p><strong>Expected:</strong> </p>
+<p><img alt="Demo talker/listener working" src="../images/2.1_ROS_eg.png" /></p>
 <ul>
 <li>
 <p>Terminal 1 prints: <code>Publishing: 'Hello World: 1'</code>, <code>'Hello World: 2'</code>...</p>
@@ -1446,22 +1891,16 @@
 </li>
 </ul>
 <p>Press <code>Ctrl+C</code> in both terminals to stop.</p>
-<p>You should see the <code>talker</code> saying that it’s <code>Publishing</code> messages and the <code>listener</code> saying <code>I heard</code> those messages. This verifies both the C++ and Python APIs are working properly. If this works, ROS2 is installed correctly.</p>
+<p>You should see the <code>talker</code> saying that it’s <code>Publishing</code> messages and the <code>listener</code> saying <code>I heard</code> those messages. If this works, ROS2 is installed correctly. The listener may start at a later number, because it only hears messages sent after it starts.</p>
 <hr />
 <h2 id="ros2-core-concepts">ROS2 Core Concepts<a class="headerlink" href="#ros2-core-concepts" title="Permanent link">&para;</a></h2>
 <p>This section explains the fundamental building blocks of ROS2. Understanding these is essential before working with MAVROS and drone control.</p>
+<p><img alt="Ros2 Core concepts diagram" src="../images/2.1_ros2_concepts.svg" /></p>
+<p>Topics, Services, Nodes, Messages explained through drone examples</p>
 <hr />
 <h3 id="concept-1-nodes">Concept 1: Nodes<a class="headerlink" href="#concept-1-nodes" title="Permanent link">&para;</a></h3>
 <p>A <strong>node</strong> is a single executable program that does one specific job.</p>
-<p><strong>Real-world analogy:</strong></p>
-<p>Think of a drone as a company. Each employee (node) has one job:</p>
-<ul>
-<li>Receptionist — answers calls (receives commands)</li>
-<li>Accountant — tracks money (monitors battery)</li>
-<li>Pilot — flies the plane (controls motors)</li>
-<li>Navigator — plans routes (calculates waypoints)</li>
-</ul>
-<p>Each works independently, but they communicate to achieve the company's goals.</p>
+<p>A drone system is split into several nodes. One talks to the flight controller, one reads telemetry, one runs the mission. Each can be started, stopped and tested separately.</p>
 <p><strong>In ROS2:</strong></p>
 <table>
 <thead>
@@ -1503,28 +1942,21 @@
 </span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="c1"># Get details about a node</span>
 </span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>ros2<span class="w"> </span>node<span class="w"> </span>info<span class="w"> </span>/node_name
 </span></code></pre></div>
-<p><strong>Example output of <code>ros2 node info</code>:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>/mavros_node
+<p><strong>Example output of <code>ros2 node info /mavros/sys</code></strong> (shortened, with MAVROS running from section 2.2):
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>/mavros/sys
 </span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>  Subscribers:
-</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>    /mavros/setpoint_position/local: geometry_msgs/msg/PoseStamped
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>    /mavros/statustext/send: mavros_msgs/msg/StatusText
 </span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>  Publishers:
-</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>    /mavros/state: mavros_msgs/msg/State
-</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>    /mavros/local_position/pose: geometry_msgs/msg/PoseStamped
-</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>  Service Servers:
-</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>    /mavros/cmd/arming: mavros_msgs/srv/CommandBool
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>    /mavros/battery: sensor_msgs/msg/BatteryState
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>    /mavros/extended_state: mavros_msgs/msg/ExtendedState
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>    /mavros/state: mavros_msgs/msg/State
 </span></code></pre></div></p>
+<p>MAVROS is not one single node. It starts about 60, one for each job: <code>/mavros/sys</code> for state and battery, <code>/mavros/cmd</code> for arming, <code>/mavros/local_position</code> for position.</p>
 <p>This shows what data the node sends, receives, and what services it provides.</p>
 <hr />
 <h3 id="concept-2-topics">Concept 2: Topics<a class="headerlink" href="#concept-2-topics" title="Permanent link">&para;</a></h3>
 <p>A <strong>topic</strong> is a named channel for streaming data. Nodes publish data to topics, other nodes subscribe to receive it.</p>
-<p><strong>Real-world analogy:</strong>
-Think of topics like radio stations:</p>
-<ul>
-<li>Radio station "FM 101.5 Traffic" broadcasts traffic updates</li>
-<li>Anyone with a radio can tune in</li>
-<li>The station doesn't know (or care) who's listening</li>
-<li>Multiple people can listen simultaneously</li>
-</ul>
+<p>MAVROS publishes the drone position on <code>/mavros/local_position/pose</code>. Your node, RViz and a recorder can all read it at the same time, and MAVROS does not need to know who is reading.</p>
 <p><strong>In ROS2:</strong></p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>Publisher Node                Topic                    Subscriber Nodes
 </span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>     │                          │                            │
@@ -1536,7 +1968,7 @@ Think of topics like radio stations:</p>
 </span></code></pre></div>
 <p><strong>Key characteristics:</strong></p>
 <ul>
-<li><strong>One-to-many</strong> — One publisher, unlimited subscribers</li>
+<li><strong>Many-to-many</strong> — Any number of publishers and subscribers</li>
 <li><strong>Anonymous</strong> — Publisher doesn't know who subscribes</li>
 <li><strong>Asynchronous</strong> — Publisher sends whenever ready, subscribers receive when available</li>
 <li><strong>Continuous</strong> — Data keeps flowing (unlike services)</li>
@@ -1605,15 +2037,7 @@ Think of topics like radio stations:</p>
 <hr />
 <h3 id="concept-3-messages">Concept 3: Messages<a class="headerlink" href="#concept-3-messages" title="Permanent link">&para;</a></h3>
 <p>A <strong>message</strong> defines the structure of data sent on a topic. It's like a form with specific fields.</p>
-<p><strong>Real-world analogy:</strong></p>
-<p>When you order food delivery, the order form has specific fields:</p>
-<ul>
-<li>Name</li>
-<li>Address</li>
-<li>Items</li>
-<li>Payment method</li>
-</ul>
-<p>You can't just write free text — the system expects structured data.</p>
+<p>A position message always has the same fields: a time, a frame, x, y, z and an orientation. Every node that reads it knows where to find the altitude.</p>
 <p><strong>In ROS2:</strong></p>
 <p>The topic <code>/mavros/local_position/pose</code> uses message type <code>geometry_msgs/msg/PoseStamped</code>:</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>geometry_msgs/msg/PoseStamped
@@ -1681,18 +2105,10 @@ Think of topics like radio stations:</p>
 <hr />
 <h3 id="concept-4-services">Concept 4: Services<a class="headerlink" href="#concept-4-services" title="Permanent link">&para;</a></h3>
 <p>A <strong>service</strong> is a request/response interaction. You ask for something, wait, and get an answer.</p>
-<p><strong>Real-world analogy:</strong></p>
 <ul>
-<li><strong>Topic</strong> = Radio broadcast (continuous, one-way)</li>
-<li><strong>Service</strong> = Phone call (you ask, they answer)</li>
+<li><strong>Topic:</strong> the drone position, arriving again and again</li>
+<li><strong>Service:</strong> "arm the motors", sent once, answered once with success or failure</li>
 </ul>
-<p>When you call a restaurant to make a reservation:</p>
-<ol>
-<li>You call (request)</li>
-<li>They check availability (processing)</li>
-<li>They confirm or deny (response)</li>
-<li>Call ends</li>
-</ol>
 <p><strong>In ROS2:</strong></p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Your Node                    Service                      MAVROS
 </span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>    │                           │                            │
@@ -1704,11 +2120,13 @@ Think of topics like radio stations:</p>
 </span><span id="__span-24-8"><a id="__codelineno-24-8" name="__codelineno-24-8" href="#__codelineno-24-8"></a>    │◄─── Response ───────────  │                            │
 </span><span id="__span-24-9"><a id="__codelineno-24-9" name="__codelineno-24-9" href="#__codelineno-24-9"></a>    │     {success: true}       │                            │
 </span></code></pre></div>
-<p><strong>Key characteristics:</strong>
-- <strong>Synchronous</strong> — You wait for the response
-- <strong>One-to-one</strong> — One client, one server
-- <strong>Blocking</strong> — Your code pauses until response arrives
-- <strong>For actions</strong> — Do something once, not continuously</p>
+<p><strong>Key characteristics:</strong></p>
+<ul>
+<li><strong>Synchronous</strong> — You wait for the response</li>
+<li><strong>One-to-one</strong> — One client, one server</li>
+<li><strong>Blocking</strong> — Your code pauses until response arrives</li>
+<li><strong>For actions</strong> — Do something once, not continuously</li>
+</ul>
 <p><strong>When to use services vs topics:</strong></p>
 <table>
 <thead>
@@ -1789,14 +2207,18 @@ Think of topics like radio stations:</p>
 <hr />
 <h3 id="concept-6-actions-brief-overview">Concept 6: Actions (Brief Overview)<a class="headerlink" href="#concept-6-actions-brief-overview" title="Permanent link">&para;</a></h3>
 <p><strong>Actions</strong> are for long-running tasks with feedback. We won't use them directly in Phase 2, but you should know they exist.</p>
-<p><strong>Example:</strong> "Navigate to waypoint 5km away"
-- Takes minutes to complete
-- You want progress updates (50% there, 75% there...)
-- You might want to cancel mid-way</p>
-<p><strong>Structure:</strong>
-- <strong>Goal</strong> — What you want (go to position X)
-- <strong>Feedback</strong> — Progress updates (currently at position Y)
-- <strong>Result</strong> — Final outcome (reached / failed)</p>
+<p><strong>Example:</strong> "Navigate to waypoint 5km away"</p>
+<ul>
+<li>Takes minutes to complete</li>
+<li>You want progress updates (50% there, 75% there...)</li>
+<li>You might want to cancel mid-way</li>
+</ul>
+<p><strong>Structure:</strong></p>
+<ul>
+<li><strong>Goal</strong> — What you want (go to position X)</li>
+<li><strong>Feedback</strong> — Progress updates (currently at position Y)</li>
+<li><strong>Result</strong> — Final outcome (reached / failed)</li>
+</ul>
 <p>We'll use services and topics which are simpler and sufficient for our needs.</p>
 <hr />
 <h3 id="concept-summary">Concept Summary<a class="headerlink" href="#concept-summary" title="Permanent link">&para;</a></h3>
@@ -1855,18 +2277,24 @@ Think of topics like radio stations:</p>
 </span><span id="__span-32-6"><a id="__codelineno-32-6" name="__codelineno-32-6" href="#__codelineno-32-6"></a>│         /opt/ros/humble             │
 </span><span id="__span-32-7"><a id="__codelineno-32-7" name="__codelineno-32-7" href="#__codelineno-32-7"></a>└─────────────────────────────────────┘
 </span></code></pre></div>
-<p><strong>Underlay</strong> = Base ROS2 installation
-- Location: <code>/opt/ros/humble</code>
-- Contains: Core ROS2, standard messages, tools
-- You don't modify this</p>
-<p><strong>Overlay</strong> = Your workspace
-- Location: <code>~/simtofly_ws/ros2_ws</code>
-- Contains: Your packages, custom code
-- You build and modify here</p>
-<p><strong>Why layers?</strong>
-- Keep system packages safe from your experiments
-- Your packages can override system packages if needed
-- Multiple workspaces can stack</p>
+<p><strong>Underlay</strong> = Base ROS2 installation</p>
+<ul>
+<li>Location: <code>/opt/ros/humble</code></li>
+<li>Contains: Core ROS2, standard messages, tools</li>
+<li>You don't modify this</li>
+</ul>
+<p><strong>Overlay</strong> = Your workspace</p>
+<ul>
+<li>Location: <code>~/simtofly_ws/ros2_ws</code></li>
+<li>Contains: Your packages, custom code</li>
+<li>You build and modify here</li>
+</ul>
+<p><strong>Why layers?</strong></p>
+<ul>
+<li>Keep system packages safe from your experiments</li>
+<li>Your packages can override system packages if needed</li>
+<li>Multiple workspaces can stack</li>
+</ul>
 <h3 id="source-order-matters">Source Order Matters<a class="headerlink" href="#source-order-matters" title="Permanent link">&para;</a></h3>
 <p>You must source in the correct order:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="c1"># 1. First, source the underlay (base ROS2)</span>
@@ -1875,10 +2303,12 @@ Think of topics like radio stations:</p>
 </span><span id="__span-33-4"><a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a><span class="c1"># 2. Then, source your overlay (your workspace)</span>
 </span><span id="__span-33-5"><a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a><span class="nb">source</span><span class="w"> </span>~/simtofly_ws/ros2_ws/install/setup.bash
 </span></code></pre></div>
-<p>If you source in wrong order or forget one, you'll get errors like:
-- "Package not found"
-- "Command not found"
-- Wrong version of package used</p>
+<p>If you source in wrong order or forget one, you'll get errors like:</p>
+<ul>
+<li>"Package not found"</li>
+<li>"Command not found"</li>
+<li>Wrong version of package used</li>
+</ul>
 <p><strong>Our bashrc setup handles this automatically:</strong></p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="c1"># These lines in ~/.bashrc ensure correct order</span>
 </span><span id="__span-34-2"><a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a><span class="nb">source</span><span class="w"> </span>/opt/ros/humble/setup.bash
@@ -1910,10 +2340,9 @@ Think of topics like radio stations:</p>
 </span><span id="__span-37-2"><a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>colcon<span class="w"> </span>build
 </span></code></pre></div>
 <p><strong>Expected output:</strong>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Starting &gt;&gt;&gt; (empty workspace)
-</span><span id="__span-38-2"><a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>
-</span><span id="__span-38-3"><a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>Summary: 0 packages finished
+<div class="language-text highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Summary: 0 packages finished [0.17s]
 </span></code></pre></div></p>
+<p><img alt="colcon build in the empty workspace" src="../images/2.1_colcon_build.png" /></p>
 <h3 id="source-your-workspace">Source Your Workspace<a class="headerlink" href="#source-your-workspace" title="Permanent link">&para;</a></h3>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="nb">source</span><span class="w"> </span>~/simtofly_ws/ros2_ws/install/setup.bash
 </span></code></pre></div>
@@ -1957,7 +2386,7 @@ Think of topics like radio stations:</p>
 <h2 id="verification-checklist">Verification Checklist<a class="headerlink" href="#verification-checklist" title="Permanent link">&para;</a></h2>
 <p>Before moving on, verify:</p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>ros2 --version</code> shows version number</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>echo $ROS_DISTRO</code> shows <code>humble</code></li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Demo talker/listener test passes</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Understand difference: node, topic, message, service</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Understand underlay vs overlay workspaces</li>
@@ -1977,7 +2406,7 @@ Think of topics like radio stations:</p>
 </ul>
 <hr />
 <h2 id="whats-next">What's Next<a class="headerlink" href="#whats-next" title="Permanent link">&para;</a></h2>
-<p>In the next section, we'll install MAVROS — the bridge between ROS2 and ArduPilot. You'll see these concepts come alive with real drone data flowing through topics, and services that arm and control the drone.</p>
+<p>In the next section, we'll install MAVROS — the bridge between ROS2 and ArduPilot. There you will read real drone data from topics and arm the drone with a service.</p>
 <hr />
 <h2 id="common-questions">Common Questions<a class="headerlink" href="#common-questions" title="Permanent link">&para;</a></h2>
 <h3 id="q-whats-the-difference-between-ros-and-os">Q: What's the difference between ROS and OS?<a class="headerlink" href="#q-whats-the-difference-between-ros-and-os" title="Permanent link">&para;</a></h3>
@@ -2019,10 +2448,12 @@ Think of topics like radio stations:</p>
 <p><strong>No.</strong> DDS (Data Distribution Service) is the underlying communication layer, but ROS2 abstracts it away. You'll never interact with DDS directly for drone work. Think of it like TCP/IP — you use the internet without knowing the protocol details.</p>
 <hr />
 <h3 id="q-can-i-use-both-mavproxy-and-ros2">Q: Can I use both MAVProxy and ROS2?<a class="headerlink" href="#q-can-i-use-both-mavproxy-and-ros2" title="Permanent link">&para;</a></h3>
-<p><strong>Yes!</strong> MAVROS connects to SITL, and MAVProxy can connect simultaneously. Useful for debugging:
-- Monitor in MAVProxy console
-- Test ROS2 code
-- See both perspectives</p>
+<p><strong>Yes!</strong> MAVROS connects to SITL, and MAVProxy can connect simultaneously. Useful for debugging:</p>
+<ul>
+<li>Monitor in MAVProxy console</li>
+<li>Test ROS2 code</li>
+<li>See both perspectives</li>
+</ul>
 <hr />
 <h3 id="q-what-if-i-have-ros1-installed">Q: What if I have ROS1 installed?<a class="headerlink" href="#q-what-if-i-have-ros1-installed" title="Permanent link">&para;</a></h3>
 <p>ROS1 and ROS2 can coexist, but not simultaneously in the same terminal. Don't source both. If you have ROS1, ensure your bashrc only sources ROS2:</p>
@@ -2031,17 +2462,21 @@ Think of topics like radio stations:</p>
 </span></code></pre></div>
 <hr />
 <h3 id="q-why-do-i-need-to-source-setupbash">Q: Why do I need to source setup.bash?<a class="headerlink" href="#q-why-do-i-need-to-source-setupbash" title="Permanent link">&para;</a></h3>
-<p>Sourcing sets up environment variables that tell your terminal:
-- Where ROS2 commands are located
-- Where to find packages
-- What libraries to use</p>
+<p>Sourcing sets up environment variables that tell your terminal:</p>
+<ul>
+<li>Where ROS2 commands are located</li>
+<li>Where to find packages</li>
+<li>What libraries to use</li>
+</ul>
 <p>Without sourcing, your terminal doesn't know ROS2 exists.</p>
 <hr />
 <h3 id="q-whats-colcon">Q: What's colcon?<a class="headerlink" href="#q-whats-colcon" title="Permanent link">&para;</a></h3>
-<p><strong>colcon</strong> is the build tool for ROS2 workspaces. It:
-- Finds all packages in <code>src/</code>
-- Compiles them in correct dependency order
-- Installs them to <code>install/</code></p>
+<p><strong>colcon</strong> is the build tool for ROS2 workspaces. It:</p>
+<ul>
+<li>Finds all packages in <code>src/</code></li>
+<li>Compiles them in correct dependency order</li>
+<li>Installs them to <code>install/</code></li>
+</ul>
 <p>Similar to <code>make</code> or <code>cmake</code>, but designed for ROS2 multi-package builds.</p>
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
@@ -2060,17 +2495,19 @@ Think of topics like radio stations:</p>
 <hr />
 <h3 id="package-installation-fails-with-gpg-error">Package installation fails with GPG error<a class="headerlink" href="#package-installation-fails-with-gpg-error" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> GPG key not added correctly</p>
-<p><strong>Solution:</strong>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>sudo<span class="w"> </span>curl<span class="w"> </span>-sSL<span class="w"> </span>https://raw.githubusercontent.com/ros/rosdistro/master/ros.key<span class="w"> </span>-o<span class="w"> </span>/usr/share/keyrings/ros-archive-keyring.gpg
+<p><strong>Solution:</strong> Repeat the "Add ROS2 Repository" step so the file is downloaded again, then:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>--reinstall<span class="w"> </span>/tmp/ros2-apt-source.deb
 </span><span id="__span-50-2"><a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
 </span></code></pre></div></p>
 <hr />
 <h3 id="demo-nodes-dont-communicate">Demo nodes don't communicate<a class="headerlink" href="#demo-nodes-dont-communicate" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Different ROS_DOMAIN_ID or network issues</p>
-<p><strong>Solution:</strong> 
-1. Ensure both terminals have same environment (run <code>source ~/.bashrc</code> in both)
-2. Check <code>echo $ROS_DOMAIN_ID</code> is same in both (default is empty)
-3. Restart both nodes</p>
+<p><strong>Solution:</strong> </p>
+<ol>
+<li>Ensure both terminals have same environment (run <code>source ~/.bashrc</code> in both)</li>
+<li>Check <code>echo $ROS_DOMAIN_ID</code> is same in both (default is empty)</li>
+<li>Restart both nodes</li>
+</ol>
 <hr />
 <h3 id="package-not-found-after-building">"Package not found" after building<a class="headerlink" href="#package-not-found-after-building" title="Permanent link">&para;</a></h3>
 <p><strong>Cause:</strong> Workspace not sourced after build</p>
@@ -2097,7 +2534,7 @@ Think of topics like radio stations:</p>
 <li><a href="https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html">ROS2 CLI Tools</a></li>
 </ul>
 <hr />
-<p><a href="../">← Back to Phase 2 Overview</a> | <a href="2.2-mavros-setup.md">Next: 2.2 MAVROS Setup →</a></p>
+<p><a href="../">← Back to Phase 2 Overview</a> | <a href="../2.2-mavros-setup/">Next: 2.2 MAVROS Setup →</a></p>
 
 
 
@@ -2129,13 +2566,51 @@ Think of topics like radio stations:</p>
         <footer class="md-footer">
   
     
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Phase 2: ROS2 Integration">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Phase 2: ROS2 Integration
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../2.2-mavros-setup/" class="md-footer__link md-footer__link--next" aria-label="Next: 2.2 MAVROS Setup">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                2.2 MAVROS Setup
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2025 SimToFly - Created by Sidharth Mohan Nair
+      Copyright &copy; 2025-2026 SimToFly - Created by Sidharth Mohan Nair
     </div>
   
   

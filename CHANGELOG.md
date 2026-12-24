@@ -2,6 +2,12 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-25 – Throttle before arming
+
+- 1.4: send `rc 3 1000` before arming a second time. Without it, arming fails with `Throttle (RC3) is not neutral`
+- 1.6: command order in the direct AUTO method corrected. The old order did not arm
+- 2.5: note added that the low battery test needs SITL without Gazebo
+
 ## 2026-12-24 – Multi-Drone section
 
 - New section: start three SITL drones, connect one MAVROS per drone, fly them together, leader-follower formation in RViz, steps for more drones. Tested in simulation with three and five drones

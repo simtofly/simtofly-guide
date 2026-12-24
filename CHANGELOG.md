@@ -2,6 +2,11 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-24 – Multi-Drone section
+
+- New section: start three SITL drones, connect one MAVROS per drone, fly them together, leader-follower formation in RViz, steps for more drones. Tested in simulation with three and five drones
+- 2.4 and 2.5: Ctrl+C handling made safer. Before, Ctrl+C at a bad moment could stop the node from receiving data, so it could not confirm the landing
+
 ## 2026-12-24 – Phase 1 shortened, search titles added
 
 - 1.1 to 1.6: repeated and filler sections removed; all screenshots and working commands kept

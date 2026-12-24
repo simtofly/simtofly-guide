@@ -120,6 +120,13 @@ nav:
     - 2.6 RViz Visualization: phase-2-ros2/2.6-rviz-visualization.md
     - 2.7 Recording and Replay: phase-2-ros2/2.7-recording-replay.md
   
+  - Multi-Drone:
+    - multi-drone/README.md
+    - 1. Start Three Drones: multi-drone/start-three-drones.md
+    - 2. Connect MAVROS: multi-drone/connect-mavros.md
+    - 3. Fly Together: multi-drone/fly-together.md
+    - 4. Formation: multi-drone/formation.md
+  
   - Phase 3 - Companion:
     - phase-3-companion/README.md
   

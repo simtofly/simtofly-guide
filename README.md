@@ -27,9 +27,9 @@
 
 ## Overview
 
-Fly a drone with your own Python code. Start in simulation with ArduPilot SITL and Gazebo Harmonic, then control it from ROS2 Humble through MAVROS. No drone needed for Phases 1 and 2.
+Fly a drone with your own Python code. Start in simulation with ArduPilot SITL and Gazebo Harmonic, then control it from ROS2 Humble through MAVROS. No drone needed for Phases 1 and 2 or the Multi-Drone section.
 
-**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/) • [Drone arms but won't take off](https://simtofly.github.io/simtofly-guide/troubleshooting/drone-arms-but-wont-take-off/)
+**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/) • [Fly three drones from ROS2](https://simtofly.github.io/simtofly-guide/multi-drone/) • [Drone arms but won't take off](https://simtofly.github.io/simtofly-guide/troubleshooting/drone-arms-but-wont-take-off/)
 
 **Who this is for:**
 - Beginners with no prior ROS or ArduPilot experience
@@ -41,6 +41,7 @@ Fly a drone with your own Python code. Start in simulation with ArduPilot SITL a
 - Complete SITL simulation environment
 - 3D visualization with Gazebo Harmonic
 - Your own ROS2 package that flies the drone and runs missions
+- A leader-follower formation with three simulated drones
 - Companion computer deployment on Raspberry Pi *(planned)*
 - Real autonomous flight system *(planned)*
 
@@ -94,6 +95,25 @@ Control the same drone from your own ROS2 code.
 **Video:** [Drone mission from ROS2 in RViz](https://youtu.be/1zVx3vvcC4A)
 
 ![RViz showing the drone, its path and the mission waypoints](docs/phase-2-ros2/images/2.6_rviz_live.png)
+
+---
+
+### Multi-Drone: Three Drones from ROS2
+
+Fly three simulated drones with one Python node.
+
+**Topics:**
+- Three ArduPilot SITL drones with one command
+- One MAVROS per drone, with its own topic names
+- One node that arms, takes off, moves and lands all three
+- Leader with two followers, shown in RViz
+- Safe landing when one drone is lost
+
+**Status:** Complete  
+**Time:** 3-4 hours  
+**Start:** [Multi-Drone Documentation](docs/multi-drone/README.md)
+
+![Three simulated drones flying a leader-follower formation in RViz](docs/multi-drone/images/4_formation.png)
 
 ---
 
@@ -179,6 +199,7 @@ simtofly-guide/
 ├── docs/
 │   ├── phase-1-simulation/      # SITL and Gazebo tutorials
 │   ├── phase-2-ros2/            # ROS2 integration guides
+│   ├── multi-drone/             # Three drones from one ROS2 node
 │   ├── phase-3-companion/       # Raspberry Pi setup
 │   ├── phase-4-hardware/        # Real drone deployment
 │   ├── troubleshooting/         # Fixes for common problems

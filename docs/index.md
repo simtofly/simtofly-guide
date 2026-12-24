@@ -5,7 +5,7 @@ description: "SimToFly is an open-source, step-by-step ArduPilot and ROS2 tutori
 
 # SimToFly: ArduPilot and ROS2 Drone Tutorial
 
-Fly a drone with your own Python code. Start in simulation with **ArduPilot SITL** and **Gazebo Harmonic**, then control it from **ROS2 Humble** through **MAVROS**. Open source, step by step, and no drone needed for Phases 1 and 2.
+Fly a drone with your own Python code. Start in simulation with **ArduPilot SITL** and **Gazebo Harmonic**, then control it from **ROS2 Humble** through **MAVROS**. Open source, step by step, and no drone needed for Phases 1 and 2 or the Multi-Drone section.
 
 [Start Phase 1 →](phase-1-simulation/README.md){ .md-button .md-button--primary }
 [View on GitHub](https://github.com/simtofly/simtofly-guide){ .md-button }
@@ -22,6 +22,7 @@ Fly a drone with your own Python code. Start in simulation with **ArduPilot SITL
 
 - ArduPilot SITL simulation and Gazebo Harmonic 3D visualization
 - ROS2 integration with MAVROS for advanced control
+- Flying three drones together from one ROS2 node
 - Companion computer setup on Raspberry Pi *(planned)*
 - Hardware deployment and real flight testing *(planned)*
 
@@ -75,6 +76,26 @@ Control the same drone from your own ROS2 code.
 **Start:** [Phase 2 Overview](phase-2-ros2/README.md)
 
 ![RViz showing the drone, its path and the mission waypoints](phase-2-ros2/images/2.6_rviz_live.png)
+
+---
+
+### Multi-Drone: Three Drones from ROS2
+
+Fly three simulated drones with one Python node.
+
+**Content:**
+
+- Three ArduPilot SITL drones with one command
+- One MAVROS per drone, with its own topic names
+- One node that arms, takes off, moves and lands all three
+- Leader with two followers, shown in RViz
+- Safe landing when one drone is lost
+
+**Status:** Complete  
+**Time:** 3-4 hours  
+**Start:** [Multi-Drone Overview](multi-drone/README.md)
+
+![Three simulated drones flying a leader-follower formation in RViz](multi-drone/images/4_formation.png)
 
 ---
 

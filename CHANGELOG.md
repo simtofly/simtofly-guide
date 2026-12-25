@@ -2,6 +2,12 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-26 – Ctrl+C right after arming
+
+- 2.4 and 2.5: important fix. If Ctrl+C came just as the drone was armed, the node could end without LAND, and the drone took off and stayed in the air. The node now lands it in this case too. **If you copied the code earlier, copy `flight_control.py` and `mission_node.py` again**
+- Multi-Drone: same fix in `fleet.py`. There the drones stayed armed on the ground for about 10 seconds
+- A second Ctrl+C no longer stops the landing. Tested in simulation
+
 ## 2026-12-25 – Three drones in Gazebo
 
 - New Multi-Drone section 5: three ArduPilot drones in one Gazebo world, flown with the unchanged ROS2 code. Tested in simulation

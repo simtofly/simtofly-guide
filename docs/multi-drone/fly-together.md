@@ -113,6 +113,7 @@ class Fleet(Node):
         super().__init__(node_name)
         self.drones = [Drone(self, name, start) for name, start in DRONES.items()]
         self.stop = False
+        self.may_be_armed = False
         signal.signal(signal.SIGINT, self.on_ctrl_c)
 
     def log(self, text):
@@ -172,13 +173,16 @@ class Fleet(Node):
         """Arm all drones or none. ArduPilot refuses while GPS is not ready."""
         end = time.time() + timeout
         while True:
+            # The state topic can be a second old, so count the drones as armed from here
+            self.may_be_armed = True
             answers = self.call_all('arm_client', CommandBool.Request(value=True))
             refused = [name for name, a in answers.items() if a is None or not a.success]
             if not refused:
                 self.wait_until(lambda d: d.state.armed, 5, 'armed state')
                 self.log('All armed')
                 return
-            self.call_all('arm_client', CommandBool.Request(value=False))
+            answers = self.call_all('arm_client', CommandBool.Request(value=False))
+            self.may_be_armed = any(a is None or not a.success for a in answers.values())
             if time.time() > end:
                 raise RuntimeError(f'Arming refused: {", ".join(refused)}')
             self.log(f'Not ready: {", ".join(refused)}. Trying again...')
@@ -213,7 +217,8 @@ class Fleet(Node):
             else:
                 self.get_logger().error(f'{drone.name} is lost. Land it from MAVProxy')
         end = time.time() + 60
-        while any(d.state.armed for d in reachable):
+        # Done when the drone reports LAND and is disarmed. Before LAND, its state may be old
+        while any(d.state.armed or d.state.mode != 'LAND' for d in reachable):
             if time.time() > end:
                 self.get_logger().error('Not all drones landed. Use MAVProxy')
                 return
@@ -232,8 +237,10 @@ def run(fleet_class, mission):
     try:
         mission(fleet)
     except RuntimeError as error:
+        signal.signal(signal.SIGINT, signal.SIG_IGN)  # a second Ctrl+C must not stop LAND
+        fleet.stop = False
         fleet.get_logger().error(f'Stopped: {error}')
-        if any(d.state.armed for d in fleet.drones):
+        if fleet.may_be_armed or any(d.state.armed for d in fleet.drones):
             fleet.land()
     finally:
         fleet.destroy_node()
@@ -246,6 +253,7 @@ def run(fleet_class, mission):
 - **Check, don't trust:** after arming, the node waits until each drone really reports `armed`.
 - **Targets are repeated:** `goto` sends the target twice per second, so one lost message does not stop the mission.
 - **Always land:** after Ctrl+C or an error, `land` handles every drone that still sends its position. Ctrl+C itself only sets `stop`, and `spin` ends the flight between two messages, as in 2.4.
+- **Old state messages:** `may_be_armed` is set before arming, and `land` waits until each drone reports `LAND` and disarmed. This way Ctrl+C also works right after arming, when the state topic can still show the old values.
 
 ---
 

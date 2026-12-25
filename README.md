@@ -29,7 +29,7 @@
 
 Fly a drone with your own Python code. Start in simulation with ArduPilot SITL and Gazebo Harmonic, then control it from ROS2 Humble through MAVROS. No drone needed for Phases 1 and 2 or the Multi-Drone section.
 
-**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/) • [Fly three drones from ROS2](https://simtofly.github.io/simtofly-guide/multi-drone/) • [Drone arms but won't take off](https://simtofly.github.io/simtofly-guide/troubleshooting/drone-arms-but-wont-take-off/)
+**Go straight to:** [Install ArduPilot SITL](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.3-ardupilot-sitl/) • [ArduPilot with Gazebo Harmonic](https://simtofly.github.io/simtofly-guide/phase-1-simulation/1.5-gazebo-simulation/) • [Connect MAVROS](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.2-mavros-setup/) • [Take off from ROS2 with Python](https://simtofly.github.io/simtofly-guide/phase-2-ros2/2.4-controlling-drone/) • [Fly three drones from ROS2](https://simtofly.github.io/simtofly-guide/multi-drone/) • [Drone arms but won't take off](https://simtofly.github.io/simtofly-guide/troubleshooting/drone-arms-but-wont-take-off/) • [MAVROS shows connected: false](https://simtofly.github.io/simtofly-guide/troubleshooting/mavros-connected-false/)
 
 **Who this is for:**
 - Beginners with no prior ROS or ArduPilot experience
@@ -180,7 +180,7 @@ Phases 1 and 2 are tested in simulation on:
 **Software:**
 - Ubuntu 22.04 LTS
 - ArduPilot Copter 4.5.7
-- ROS2 Humble with MAVROS 2.14
+- ROS2 Humble with MAVROS 2.14 and 2.17
 - Gazebo Harmonic
 - MAVProxy 1.8+
 

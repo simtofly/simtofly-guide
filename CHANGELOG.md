@@ -2,6 +2,11 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-26 – MAVROS 2.15.1 and newer
+
+- 2.2, 2.3 and the Phase 2 overview: the MAVROS command now has `namespace:=mavros`. Since version 2.15.1, MAVROS no longer uses `/mavros` by default, so a new installation did not have the topics used in this guide. Tested with MAVROS 2.14 and 2.17
+- New troubleshooting page: MAVROS shows `connected: false`, with every cause tested in simulation
+
 ## 2026-12-26 – Ctrl+C right after arming
 
 - 2.4 and 2.5: important fix. If Ctrl+C came just as the drone was armed, the node could end without LAND, and the drone took off and stayed in the air. The node now lands it in this case too. **If you copied the code earlier, copy `flight_control.py` and `mission_node.py` again**

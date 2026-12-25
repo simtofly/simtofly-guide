@@ -130,6 +130,7 @@ nav:
   
   - Troubleshooting:
     - Drone Arms but Won't Take Off: troubleshooting/drone-arms-but-wont-take-off.md
+    - "MAVROS Shows connected: false": troubleshooting/mavros-connected-false.md
 
   - Appendix:
     - Ubuntu Installation: appendix/ubuntu-install.md

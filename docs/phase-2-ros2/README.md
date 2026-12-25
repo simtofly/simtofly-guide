@@ -161,7 +161,7 @@ cd ~/simtofly_ws/ardupilot/ArduCopter
 sim_vehicle.py -v ArduCopter --map --console
 
 # Terminal 2: MAVROS
-ros2 launch mavros apm.launch fcu_url:=udp://:14550@127.0.0.1:14555
+ros2 launch mavros apm.launch namespace:=mavros fcu_url:=udp://:14550@127.0.0.1:14555
 
 # Terminal 3: Your nodes
 ros2 run drone_control mission_node

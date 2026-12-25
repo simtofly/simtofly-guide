@@ -150,7 +150,7 @@ Phases 1 and 2 are tested in simulation on:
 
 - Ubuntu 22.04 LTS
 - ArduPilot Copter 4.5.7
-- ROS2 Humble with MAVROS 2.14
+- ROS2 Humble with MAVROS 2.14 and 2.17
 - Gazebo Harmonic
 - MAVProxy 1.8+
 
@@ -189,7 +189,7 @@ Phases 1 and 2 are tested in simulation on:
 
 ### Get Help
 
-- **Common problem:** [Drone arms but won't take off from ROS2](troubleshooting/drone-arms-but-wont-take-off.md)
+- **Common problems:** [Drone arms but won't take off from ROS2](troubleshooting/drone-arms-but-wont-take-off.md), [MAVROS shows connected: false](troubleshooting/mavros-connected-false.md)
 - **Questions and bug reports:** [GitHub Issues](https://github.com/simtofly/simtofly-guide/issues)
 
 ### Contribute

@@ -470,4 +470,4 @@ Start MAVROS before RViz, and check that both terminals have sourced the workspa
 
 ---
 
-[← Back: 3. Fly Together](fly-together.md) | [Back to Overview](README.md)
+[← Back: 3. Fly Together](fly-together.md) | [Next: 5. Gazebo →](gazebo.md)

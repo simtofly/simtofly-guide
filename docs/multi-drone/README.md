@@ -19,6 +19,7 @@ In Phase 2 one Python node flew one drone. Here one node flies three: first side
 | [2. Connect MAVROS](connect-mavros.md) | ROS2 topics for `drone1`, `drone2` and `drone3` | 45 min |
 | [3. Fly Together](fly-together.md) | One node that takes off, moves and lands all three | 60 min |
 | [4. Formation](formation.md) | A leader with two followers, shown in RViz | 60 min |
+| [5. Gazebo](gazebo.md) (optional) | The same flights in a 3D world | 30 min |
 
 **Total time:** 3-4 hours
 
@@ -30,7 +31,7 @@ In Phase 2 one Python node flew one drone. Here one node flies three: first side
 - Phase 2 complete up to [2.4 Arm, Take Off and Fly](../phase-2-ros2/2.4-controlling-drone.md)
 - [2.6 RViz](../phase-2-ros2/2.6-rviz-visualization.md) helps for the last section
 
-You don't need Gazebo. SITL and RViz are enough, and they keep the computer load low.
+Sections 1 to 4 don't need Gazebo. SITL and RViz are enough, and they keep the computer load low. Section 5 adds the 3D view.
 
 ---
 

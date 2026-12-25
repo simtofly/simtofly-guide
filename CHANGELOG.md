@@ -2,6 +2,12 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-25 – Three drones in Gazebo
+
+- New Multi-Drone section 5: three ArduPilot drones in one Gazebo world, flown with the unchanged ROS2 code. Tested in simulation
+- 2.5: `mission_node` shows a clear message when the mission file is empty or not written correctly
+- Phase 3 and Phase 4 removed from the website menu until they have content
+
 ## 2026-12-25 – Throttle before arming
 
 - 1.4: send `rc 3 1000` before arming a second time. Without it, arming fails with `Throttle (RC3) is not neutral`

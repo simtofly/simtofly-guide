@@ -126,13 +126,8 @@ nav:
     - 2. Connect MAVROS: multi-drone/connect-mavros.md
     - 3. Fly Together: multi-drone/fly-together.md
     - 4. Formation: multi-drone/formation.md
+    - 5. Gazebo: multi-drone/gazebo.md
   
-  - Phase 3 - Companion:
-    - phase-3-companion/README.md
-  
-  - Phase 4 - Hardware:
-    - phase-4-hardware/README.md
-
   - Troubleshooting:
     - Drone Arms but Won't Take Off: troubleshooting/drone-arms-but-wont-take-off.md
 

@@ -190,6 +190,7 @@ Phases 1 and 2 are tested in simulation on:
 ### Get Help
 
 - **Common problems:** [Drone arms but won't take off from ROS2](troubleshooting/drone-arms-but-wont-take-off.md), [MAVROS shows connected: false](troubleshooting/mavros-connected-false.md)
+- **Finished ROS2 code:** [simtofly-ros2](https://github.com/simtofly/simtofly-ros2)
 - **Questions and bug reports:** [GitHub Issues](https://github.com/simtofly/simtofly-guide/issues)
 
 ### Contribute

@@ -7,6 +7,8 @@ description: "Fly three ArduPilot drones from one ROS2 Python node in simulation
 
 In Phase 2 one Python node flew one drone. Here one node flies three: first side by side, then as a leader with two followers. Everything runs on your computer.
 
+**Finished code:** [simtofly-ros2 on GitHub](https://github.com/simtofly/simtofly-ros2). Build it yourself first; you will learn more. Use the repository to compare, or to run the flights quickly.
+
 ![Three simulated drones flying a leader-follower formation in RViz](images/4_formation.png)
 
 ---

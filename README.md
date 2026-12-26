@@ -241,7 +241,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 ## Related Repositories
 
 **SimToFly Ecosystem:**
-- simtofly-ros2 — ROS2 packages and examples *(planned)*
+- [simtofly-ros2](https://github.com/simtofly/simtofly-ros2) — finished ROS2 code of Phase 2 and Multi-Drone, flight-tested in simulation
 - simtofly-setup — Automated setup scripts *(planned)*
 
 ---

@@ -2,6 +2,10 @@
 
 **Author:** [Sidharth Mohan Nair](https://github.com/sidharthmohannair)
 
+## 2026-12-26 – Link to the finished code
+
+- README, home page, Phase 2 and Multi-Drone overviews: link to the new `simtofly-ros2` repository
+
 ## 2026-12-26 – MAVROS 2.15.1 and newer
 
 - 2.2, 2.3 and the Phase 2 overview: the MAVROS command now has `namespace:=mavros`. Since version 2.15.1, MAVROS no longer uses `/mavros` by default, so a new installation did not have the topics used in this guide. Tested with MAVROS 2.14 and 2.17

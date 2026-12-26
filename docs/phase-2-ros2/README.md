@@ -7,6 +7,8 @@ description: "Control an ArduPilot drone from ROS2 Humble with MAVROS: telemetry
 
 Connect ArduPilot to the ROS2 robotics ecosystem for programmable drone control.
 
+**Finished code:** [simtofly-ros2 on GitHub](https://github.com/simtofly/simtofly-ros2). Build it yourself first; you will learn more. Use the repository to compare, or to run the flights quickly.
+
 ---
 
 ## Overview

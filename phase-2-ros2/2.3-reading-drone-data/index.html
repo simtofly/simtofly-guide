@@ -1348,6 +1348,8 @@
       
         
       
+        
+      
     
     
     
@@ -1408,6 +1410,34 @@
     
   
     Drone Arms but Won't Take Off
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../troubleshooting/mavros-connected-false/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MAVROS Shows connected: false
   
 
     
@@ -1904,7 +1934,7 @@
 </span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>sim_vehicle.py<span class="w"> </span>-v<span class="w"> </span>ArduCopter<span class="w"> </span>--map<span class="w"> </span>--console
 </span></code></pre></div>
 <p><strong>Terminal 2, MAVROS:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>ros2<span class="w"> </span>launch<span class="w"> </span>mavros<span class="w"> </span>apm.launch<span class="w"> </span>fcu_url:<span class="o">=</span>udp://:14550@127.0.0.1:14555
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>ros2<span class="w"> </span>launch<span class="w"> </span>mavros<span class="w"> </span>apm.launch<span class="w"> </span>namespace:<span class="o">=</span>mavros<span class="w"> </span>fcu_url:<span class="o">=</span>udp://:14550@127.0.0.1:14555
 </span></code></pre></div>
 <p><strong>Terminal 3, your node:</strong></p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>ros2<span class="w"> </span>run<span class="w"> </span>drone_control<span class="w"> </span>telemetry_node

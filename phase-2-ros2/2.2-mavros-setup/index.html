@@ -1359,6 +1359,8 @@
       
         
       
+        
+      
     
     
     
@@ -1419,6 +1421,34 @@
     
   
     Drone Arms but Won't Take Off
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../troubleshooting/mavros-connected-false/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MAVROS Shows connected: false
   
 
     
@@ -1788,10 +1818,11 @@
 <hr />
 <h2 id="start-mavros">Start MAVROS<a class="headerlink" href="#start-mavros" title="Permanent link">&para;</a></h2>
 <p><strong>Terminal 2:</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>ros2<span class="w"> </span>launch<span class="w"> </span>mavros<span class="w"> </span>apm.launch<span class="w"> </span>fcu_url:<span class="o">=</span>udp://:14550@127.0.0.1:14555
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>ros2<span class="w"> </span>launch<span class="w"> </span>mavros<span class="w"> </span>apm.launch<span class="w"> </span>namespace:<span class="o">=</span>mavros<span class="w"> </span>fcu_url:<span class="o">=</span>udp://:14550@127.0.0.1:14555
 </span></code></pre></div>
 <ul>
 <li><code>apm.launch</code> is the launch file with ArduPilot settings</li>
+<li><code>namespace:=mavros</code> puts all topics under <code>/mavros</code>. Before MAVROS 2.15.1 this was the default. Without it, newer versions publish <code>/state</code> instead of <code>/mavros/state</code></li>
 <li><code>udp://:14550</code> is the port MAVROS listens on. <code>sim_vehicle.py</code> starts MAVProxy, and MAVProxy forwards the drone data to this port</li>
 </ul>
 <p>MAVROS prints a lot of <code>Plugin ... created</code> lines. The line that matters is:</p>
@@ -1941,11 +1972,12 @@
 <hr />
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
 <h3 id="connected-false-or-no-heartbeat-line"><code>connected: false</code>, or no HEARTBEAT line<a class="headerlink" href="#connected-false-or-no-heartbeat-line" title="Permanent link">&para;</a></h3>
-<p>Check that SITL is running and that only one MAVROS is running. An old MAVROS left in another terminal keeps port 14550 busy:</p>
+<p>Check that SITL is running and that only one MAVROS is running. An old MAVROS left in another terminal also listens on port 14550, and then only one of the two gets the data:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>pgrep<span class="w"> </span>-af<span class="w"> </span>mavros_node
 </span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>ss<span class="w"> </span>-lunp<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="m">14550</span>
 </span></code></pre></div>
 <p>Close the old one with Ctrl+C in its terminal and start again.</p>
+<p>Still <code>false</code>? See <a href="../../troubleshooting/mavros-connected-false/">MAVROS Shows connected: false</a> for all causes we tested.</p>
 <h3 id="every-node-appears-twice-in-ros2-node-list">Every node appears twice in <code>ros2 node list</code><a class="headerlink" href="#every-node-appears-twice-in-ros2-node-list" title="Permanent link">&para;</a></h3>
 <p>Two MAVROS are running. This happened during our own testing, and the results could not be trusted until the old one was stopped. Use the same check as above.</p>
 <h3 id="arming-returns-successfalse">Arming returns <code>success=False</code><a class="headerlink" href="#arming-returns-successfalse" title="Permanent link">&para;</a></h3>
